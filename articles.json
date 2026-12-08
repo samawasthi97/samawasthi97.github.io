@@ -1,5 +1,105 @@
 {
- "linkedin": [],
+ "linkedin": [
+  {
+   "t": "The Forward Deployed Engineering Bubble",
+   "u": "https://www.linkedin.com/pulse/forward-deployed-engineering-bubble-sam-awasthi-bozbc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "The economic and architectural limits of tech's hottest operating model, and how to build a deployment engine that compounds value instead of consuming it. Imagine sitting in the boardroom of an enterprise AI vendor in l",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGdScy-A2QyWA/article-cover_image-shrink_720_1280/B56aI8.pDQJoAQ-/0/1796319384001?e=2147483647&v=beta&t=Dh_W0wSTCMkqvl81hO0p_5ueOBOU1xmhgqg4mJ5Hp3M"
+  },
+  {
+   "t": "When LEO Beats Fiber and Microwave Backhaul: Economics of the Last Tower",
+   "u": "https://www.linkedin.com/pulse/when-leo-beats-fiber-microwave-backhaul-economics-last-sam-awasthi-6mlvc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Why the most economical network is not always the one with the lowest bandwidth price, and how to identify the financial crossover points where satellite connectivity becomes the better infrastructure investment. A telec",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFy7BrfBf4Qtw/article-cover_image-shrink_720_1280/B56aIQWbu_KoAQ-/0/1795570646232?e=2147483647&v=beta&t=ImW60U_ATUPd5Yp4RAYsZOnz5hvhwAbOdYYSs8S8YE8"
+  },
+  {
+   "t": "Clean Routing, Dead Cells: Engineering Timing Survivability in Satellite-Connected 5G",
+   "u": "https://www.linkedin.com/pulse/clean-routing-dead-cells-engineering-timing-5g-sam-awasthi-cku1c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Why transport availability does not guarantee radio availability, how clock errors propagate through hybrid networks, and a practical framework for engineering synchronization survivability. A cellular tower can have com",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEiASBgZuVC8A/article-cover_image-shrink_720_1280/B56aIQWWbXKUAQ-/0/1795570624455?e=2147483647&v=beta&t=EqiFCPprGwBTQV0-Ea7SjGrxmCjw2uusrmzYKzB8CiA"
+  },
+  {
+   "t": "The Latency Lie: Why Average RTT Fails Satellite Service Assurance",
+   "u": "https://www.linkedin.com/pulse/latency-lie-why-average-rtt-fails-satellite-service-sam-awasthi-wajwc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "How tail latency, transport behavior, network scheduling, and application-level service objectives should redefine the way we engineer and purchase satellite connectivity. A network can maintain 99.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGvDTckujUUzw/article-cover_image-shrink_720_1280/B56aIQWS5FGUAQ-/0/1795570610027?e=2147483647&v=beta&t=wXi0iHsOF2e7JfxmHdIiUxNnZM8i-QHrR1AZupa_aF8"
+  },
+  {
+   "t": "The Living WAN: Engineering Self-Adaptive Hybrid Networks",
+   "u": "https://www.linkedin.com/pulse/living-wan-engineering-self-adaptive-hybrid-networks-sam-awasthi-f2nvc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Why the next generation of hybrid connectivity must optimize for application survival, not merely network availability. Availability Is Not Usability A wide area network can report every interface up, every routing adjac",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQH6NPujgRuYbQ/article-cover_image-shrink_720_1280/B56aIQWP70KUAQ-/0/1795570597869?e=2147483647&v=beta&t=wAVB26cWZM-5bB4vYFp_dqmok4lyhAlsEIvMqsIHDmo"
+  },
+  {
+   "t": "The Backhaul Paradox: Carrier-Grade 5G Over Infrastructure in Motion",
+   "u": "https://www.linkedin.com/pulse/backhaul-paradox-carrier-grade-5g-over-infrastructure-sam-awasthi-lbosc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Why the next frontier in satellite-cellular convergence is not simply extending coverage, but preserving predictable network behavior over an inherently unpredictable transport underlay. A cellular site can boast pristin",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQH7xezFFEl12w/article-cover_image-shrink_720_1280/B56aIQWNT9IwAY-/0/1795570587174?e=2147483647&v=beta&t=ukbHUmPmcmOIGccm-DW21qQKLmHTXeXBGLMLzha3yV8"
+  },
+  {
+   "t": "Deception at Scale: Architecting Dynamic Canary Pipelines in Kubernetes",
+   "u": "https://www.linkedin.com/pulse/deception-scale-architecting-dynamic-canary-pipelines-sam-awasthi-ye5ic",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Most organizations invest heavily in preventing attackers from obtaining credentials. Far fewer deliberately engineer what happens when an adversary goes looking for credentials they were never supposed to find.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHH_Ru-qFJfTQ/article-cover_image-shrink_720_1280/B56aG9i7iZJoAQ-/0/1794181413244?e=2147483647&v=beta&t=KYokI2jTzEuzLZn1Ex2fr3sImgXdj5z430VUg6bOO6Q"
+  },
+  {
+   "t": "Preventing BOLA Across Microservices and AI Agents",
+   "u": "https://www.linkedin.com/pulse/preventing-bola-across-microservices-ai-agents-sam-awasthi-fcffc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Many financial services platforms process millions of daily API requests with mature infrastructure—TLS encryption, OAuth 2.0, JWT validation, API gateways, Web Application Firewalls (WAFs), rate limiting, and SIEM monit",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHZC-pYfmmLyQ/article-cover_image-shrink_720_1280/B56aG9g7hLHgAQ-/0/1794180888933?e=2147483647&v=beta&t=hO0i9g2sU1VyR17VruVoW7y4lx724VCeFpfZA5ymAA8"
+  },
+  {
+   "t": "Why SIEM Logs Are Not Incident Responders",
+   "u": "https://www.linkedin.com/pulse/why-siem-logs-incident-responders-sam-awasthi-zz4yc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Introduction A firewall reports an allowed DNS transaction. A SIEM records a successful connection to an approved resolver.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEJMcrG1jXPGg/article-cover_image-shrink_720_1280/B56aG9f2CVJEAQ-/0/1794180604304?e=2147483647&v=beta&t=kVFRzQvKk79esFnrz0exL_rUEdtIk85ow-RIUPWXC80"
+  }
+ ],
  "medium": [
   {
    "t": "4 Tips for Networking at Conventions",
