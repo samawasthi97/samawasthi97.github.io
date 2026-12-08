@@ -1,0 +1,2 @@
+# Paste new LinkedIn article links here, one per line.
+# Committing this file triggers the Update articles workflow, which adds them to the site.
