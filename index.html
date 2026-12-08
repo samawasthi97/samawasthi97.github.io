@@ -653,6 +653,8 @@ section{scroll-margin-top:64px}
 .pod canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
 .pod .btn{padding:8px 14px;font-size:12px;color:var(--paper);border-color:var(--dark-line);background:transparent}
 .no3d .pod{display:none}
+.recs{scroll-snap-type:none;scrollbar-width:none}
+.recs::-webkit-scrollbar{display:none}
 @media(max-width:760px){.cre-intro{grid-template-columns:1fr}.pod{width:150px;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;width:auto}.pod .pv{width:150px}}
 </style>
 
@@ -795,8 +797,8 @@ section{scroll-margin-top:64px}
       </div>
       <div class="r-side">
         <div class="cardx"><div class="mono mute">Education</div>
-          <h3>B.S. Economics</h3>
-          <p>The University of Texas at Austin · Austin, TX · 08/2016 – 05/2020 · Cum Laude</p>
+          <h3>The University of Texas at Austin</h3>
+          <p>B.S. Economics · Austin, TX · 08/2016 – 05/2020 · Cum Laude</p>
           <p class="mute">Minors in Computer Science and Business Administration. University Distinction (2016–19), Academic Excellence (2017–18), Dean's List (2020).</p></div>
         <div class="cardx"><div class="mono mute">Certifications</div>
           <ul class="certs">
@@ -1371,7 +1373,7 @@ section{scroll-margin-top:64px}
   (function(){
     var tr=$('#recs-track');if(!tr)return;
     var paused=false,userPaused=false,vis=true,timer=null;
-    function by(d){var c=tr.querySelector('.rec');tr.scrollBy({left:d*(c?c.offsetWidth:360),behavior:reduce?'auto':'smooth'})}
+    function by(d){hold=performance.now()+2500;wasRun=false;var c=tr.querySelector('.rec');tr.scrollBy({left:d*(c?c.offsetWidth:360),behavior:reduce?'auto':'smooth'})}
     var p=$('#recPrev'),n=$('#recNext'),pl=$('#recPlay');
     if(p)p.addEventListener('click',function(){by(-1)});
     if(n)n.addEventListener('click',function(){by(1)});
@@ -1381,11 +1383,19 @@ section{scroll-margin-top:64px}
     ['pointerleave','focusout'].forEach(function(ev){tr.addEventListener(ev,function(){paused=false})});
     tr.addEventListener('touchend',function(){setTimeout(function(){paused=false},4000)},{passive:true});
     if('IntersectionObserver' in window)new IntersectionObserver(function(en){vis=en[0].isIntersecting}).observe(tr);
-    function tick(){
-      if(paused||userPaused||!vis||reduce||document.hidden)return;
-      var c=tr.querySelector('.rec'),w=c?c.offsetWidth:360;
-      if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-6)tr.scrollTo({left:0,behavior:'smooth'});else tr.scrollBy({left:w,behavior:'smooth'});
+    var pos=0,lastT=0,wasRun=false,hold=0,looped=false;
+    function frame(now){
+      requestAnimationFrame(frame);
+      var dt=Math.min(.05,(now-(lastT||now))/1000);lastT=now;
+      var run=!(paused||userPaused||!vis||reduce||document.hidden||now<hold);
+      if(!run){wasRun=false;return}
+      if(!wasRun){pos=tr.scrollLeft;wasRun=true}
+      pos+=45*dt;
+      if(looped){var half=tr.scrollWidth/2;if(pos>=half)pos-=half}
+      else if(pos>=tr.scrollWidth-tr.clientWidth)pos=0;
+      tr.scrollLeft=Math.round(pos);
     }
+    requestAnimationFrame(frame);
     function rel(s){s=(s||'').toLowerCase();
       if(/client/.test(s))return'Client';if(/studied/.test(s))return'Studied together';if(/mentor/.test(s))return'Mentor';
       if(/managed sam|manages sam|was sam.s manager/.test(s))return'Managed Sam directly';
@@ -1394,16 +1404,17 @@ section{scroll-margin-top:64px}
     function dt(s){var m=(s||'').match(/^([A-Z][a-z]{2})[a-z]* \d{1,2}, (\d{4})/);return m?m[1]+' '+m[2]:''}
     function build(list){
       if(!list||!list.length)return;
-      tr.innerHTML=list.map(function(r){
+      var htm=list.map(function(r){
         var paras=String(r.x||'').split(/\n\s*\n/).map(function(x){return'<p>'+esc(x.trim())+'</p>'}).join('');
         var meta=[rel(r.r),dt(r.r)].filter(Boolean).join(' · ');
         return'<figure class="rec"><blockquote class="full" tabindex="0">'+paras+'</blockquote><figcaption><b>'+esc(r.n)+'</b><span class="rt">'+esc(r.h||'')+'</span><span class="mono">'+esc(meta)+'</span></figcaption></figure>'}).join('');
+      tr.innerHTML=htm+htm.split('<figure class="rec">').join('<figure class="rec" aria-hidden="true">').split('tabindex="0"').join('tabindex="-1"');looped=true;
       var cnt=$('#recCount');if(cnt)cnt.textContent=list.length+' recommendations';
       tr.scrollLeft=0;
     }
     var f=window.fetch&&location.protocol!=='file:'?fetch('recommendations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}):Promise.resolve(null);
     f.then(build);
-    timer=setInterval(tick,7000);
+
   })();
 
   /* Calendly: paste your scheduling link below and the "Book a call" button appears */
