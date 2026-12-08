@@ -25,7 +25,7 @@ jobs:
       - name: Fetch Medium feed and LinkedIn article metadata
         run: |
           python3 - <<"PY"
-          import json, os, re, html, urllib.request, xml.etree.ElementTree as ET
+          import json, os, re, html, urllib.request, urllib.parse, xml.etree.ElementTree as ET
           from email.utils import parsedate_to_datetime
 
           UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
@@ -89,9 +89,36 @@ jobs:
                       return html.unescape(m.group(1)).strip()
               return ""
 
-          if os.path.exists("linkedin-articles.txt"):
+          # Auto-discover public LinkedIn article (pulse) URLs, no manual pasting needed
+          def discover():
+              found = []
+              q = "site%3Alinkedin.com%2Fpulse+%22saksham+awasthi%22"
+              srcs = [
+                  "https://www.linkedin.com/in/sawasthi97/",
+                  "https://www.linkedin.com/in/sawasthi97/recent-activity/articles/",
+                  "https://html.duckduckgo.com/html/?q=" + q,
+                  "https://www.bing.com/search?count=50&q=" + q,
+                  "https://search.brave.com/search?q=" + q,
+              ]
+              for s in srcs:
+                  try:
+                      page = urllib.parse.unquote(get(s))
+                  except Exception as e:
+                      print("discover blocked:", s.split("?")[0], e)
+                      continue
+                  hits = re.findall(r"https://(?:www\.|[a-z]{2}\.)?linkedin\.com/pulse/[A-Za-z0-9_\-]+", page)
+                  print("discover", s.split("?")[0], len(hits))
+                  for h in hits:
+                      h = re.sub(r"https://(?:[a-z]{2}\.)?linkedin\.com", "https://www.linkedin.com", h)
+                      if "awasthi" in h and norm(h) not in {norm(x) for x in found}:
+                          found.append(h)
+              return found
+
+          listed = [l.strip() for l in open("linkedin-articles.txt")] if os.path.exists("linkedin-articles.txt") else []
+          urls = listed + discover()
+          if True:
               have = {norm(x["u"]) for x in data["linkedin"]}
-              for line in open("linkedin-articles.txt"):
+              for line in urls:
                   url = line.strip()
                   if not url or url.startswith("#") or norm(url) in have:
                       continue
