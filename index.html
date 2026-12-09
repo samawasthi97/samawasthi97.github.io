@@ -656,6 +656,25 @@ section{scroll-margin-top:64px}
 .recs{scroll-snap-type:none;scrollbar-width:none}
 .recs::-webkit-scrollbar{display:none}
 @media(max-width:760px){.cre-intro{grid-template-columns:1fr}.pod{width:150px;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;width:auto}.pod .pv{width:150px}}
+
+/* hero update: name block, summary highlights, roles/open-to strip, stat bar */
+.hero-id{position:absolute;z-index:3;top:56px;left:clamp(16px,2.4vw,32px);pointer-events:none;max-width:min(34%,420px)}
+.hero-id .hi{font-family:var(--f-display);font-weight:700;font-size:clamp(32px,4.6vw,66px);line-height:.98;letter-spacing:-.02em;color:var(--ink)}
+.hero-id .hi em{font-style:normal;color:var(--accent)}
+.hero-id .tag{margin-top:16px;font-size:clamp(13px,1.15vw,16px);line-height:1.45;color:#3a3d42;max-width:30ch}
+.hero-id .loc{margin-top:14px}
+.lede .hl{color:var(--accent);font-weight:500}
+.latest.latest2{grid-template-columns:1.45fr 1fr}
+.latest2 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.latest2 .chips span{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:6px 9px;background:var(--paper);white-space:nowrap}
+.latest2 .lt-open .v{font-size:15px;line-height:1.5;font-weight:400;color:#3a3d42}
+.latest2>.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);padding:0;border-left:0;border-top:1px solid var(--line)}
+.latest2 .stats>div{padding:20px clamp(16px,2vw,28px);border-left:1px solid var(--line);min-width:0}
+.latest2 .stats>div:first-child{border-left:0}
+.latest2 .stat-n{font-family:var(--f-display);font-weight:700;font-size:clamp(30px,3.4vw,48px);line-height:1;letter-spacing:-.01em}
+.latest2 .stat-n i{font-style:normal;color:var(--accent)}
+.latest2 .stats .mono{display:block;margin-top:10px;font-size:10.5px;line-height:1.5}
+@media(max-width:760px){.hero-id{top:46px;max-width:62%}.hero-id .tag{display:none}.latest.latest2{grid-template-columns:1fr}.latest2>.lt-open{border-left:0;border-top:1px solid var(--line)}.latest2>.stats{grid-template-columns:1fr 1fr}.latest2 .stats>div:nth-child(3){border-left:0}.latest2 .stats>div:nth-child(n+3){border-top:1px solid var(--line)}}
 </style>
 
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -681,7 +700,7 @@ section{scroll-margin-top:64px}
 
   <div class="stage" id="heroStage">
     <canvas id="c-hero" aria-hidden="true"></canvas>
-    <span class="corner tl hint">Click a glowing panel to jump to a section</span>
+    <span class="corner tl hint">Click a glowing panel to jump to a section</span><div class="hero-id" aria-hidden="true"><div class="hi">Hi, I'm<br><em>Sam</em><br>Awasthi.</div><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
     <div id="tip" aria-hidden="true"><span></span></div>
   </div>
 
@@ -701,7 +720,7 @@ section{scroll-margin-top:64px}
       <div class="role">Solutions engineer.<br>Forward deployed.<br><em>Built for the deal and the deployment.</em></div>
     </div>
     <div>
-      <p class="lede">Principal security solutions engineer who runs the full technical sales cycle: discovery, architecture, live demos, competitive evaluations, RFPs, and the deployment after the signature. Eight years across identity, data security, AI security, and telecom, with the numbers to show for it.</p>
+      <p class="lede">Solutions and security engineer with <span class="hl">8 years</span> across identity, data security, AI security, and telecom. I run the technical side of the deal, from discovery and live demos to RFPs and the deployment after the signature. I grew a partner network from <span class="hl">10 to 300+</span> vendors, cut resolution time by <span class="hl">89%</span>, and won <span class="hl">4 of 12</span> technical RFPs.</p>
       <div class="hero-ctas">
         <a class="btn" href="#work">See the case studies ↗</a>
         <a class="btn ghost" href="#resume">Resume and experience →</a>
@@ -709,11 +728,10 @@ section{scroll-margin-top:64px}
     </div>
   </div>
 
-  <div class="latest">
-    <div><span class="mono mute">Now</span><div class="v">Principal Security Solutions Engineer</div></div>
-    <div><span class="mono mute">Strengths</span><div class="v">Discovery, demos, POCs, RFPs, deployment</div></div>
-    <div><span class="mono mute">Results</span><div class="v">4 of 12 RFPs won · CSAT 7.1 → 9.7 · MTTR −89%</div></div>
-    <div><span class="mono mute">Open to</span><div class="v">Solutions engineering, FDE, GTM engineering, AI security</div></div>
+  <div class="latest latest2">
+    <div class="lt-roles"><span class="mono mute">Roles I'm built for</span><div class="chips"><span>Sales Engineer</span><span>Pre-Sales</span><span>Solutions Engineer</span><span>Solutions Architect</span><span>Solutions Consultant</span><span>Forward Deployed Engineer</span><span>GTM Engineer</span><span>Technical Account Manager</span><span>Customer Success</span></div></div>
+    <div class="lt-open"><span class="mono mute">Open to</span><div class="v">Customer-facing technical roles across security, AI, and identity, from pre-sales and solutions to forward deployed, GTM, and customer success. Remote, hybrid, or on-site.</div></div>
+    <div class="stats"><div><div class="stat-n">8<i>+</i> yrs</div><span class="mono mute">Identity, data security, AI security &amp; telecom</span></div><div><div class="stat-n">10 → 300<i>+</i></div><span class="mono mute">Partner vendors, grown with a repeatable onboarding model</span></div><div><div class="stat-n">−89%</div><span class="mono mute">Mean time to resolution</span></div><div><div class="stat-n">7.1 → 9.7</div><span class="mono mute">CSAT, a 37% satisfaction lift</span></div></div>
   </div>
 </div>
 
