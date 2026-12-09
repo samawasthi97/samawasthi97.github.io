@@ -2031,4 +2031,36 @@ section{scroll-margin-top:64px}
 </script>
 
 <script>(function(){var s=document.querySelector('#expertise .skills'),l=document.querySelector('#expertise .legend');if(!s||!l)return;var b=l.querySelectorAll('span');for(var i=0;i<b.length;i++){(function(el,k){el.setAttribute('role','button');el.tabIndex=0;function t(){var on=s.getAttribute('data-f')===k;s.setAttribute('data-f',on?'':k);for(var j=0;j<b.length;j++)b[j].classList.toggle('on',!on&&b[j]===el)}el.addEventListener('click',t);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})})(b[i],['p','h','l'][i])}})();</script>
+<script id="count-up">(function(){
+try{
+if(!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+var SEL='.latest2 .stat-n,#work .case .big,#work .case .pts li b,.sh-stats .chip',DUR=1400,seen=new WeakSet();
+var st=document.createElement('style');st.textContent=SEL+'{font-variant-numeric:tabular-nums}';document.head.appendChild(st);
+function fmt(v,dec,comma){var s=v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec,useGrouping:!!comma});return s}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);run(e.target)})},{threshold:.4});
+function init(el){
+ if(seen.has(el))return;seen.add(el);
+ try{
+  var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),n,items=[];
+  while((n=w.nextNode())){
+   if(n.parentElement&&n.parentElement.closest('small'))continue;
+   var parts=n.nodeValue.split(/(\d[\d,]*(?:\.\d+)?)/);if(parts.length<2)continue;
+   var nums=[];
+   for(var i=1;i<parts.length;i+=2){var raw=parts[i],dec=(raw.split('.')[1]||'').length,v=parseFloat(raw.replace(/,/g,''));var year=dec===0&&raw.indexOf(',')<0&&v>=1900&&v<=2100;nums.push({i:i,v:v,dec:dec,comma:raw.indexOf(',')>=0,skip:year})}
+   items.push({n:n,parts:parts,nums:nums,orig:n.nodeValue});
+  }
+  if(!items.length)return;
+  el.__cu={items:items,txt:el.textContent};
+  el.setAttribute('aria-label',el.textContent.replace(/\s+/g,' ').trim());
+  draw(el,0);io.observe(el);
+ }catch(err){restore(el)}
+}
+function draw(el,p){var e=1-Math.pow(1-p,3);el.__cu.items.forEach(function(it){var a=it.parts.slice();it.nums.forEach(function(k){a[k.i]=(k.skip||p>=1)?it.parts[k.i]:fmt(k.v*e,k.dec,k.comma)});it.n.nodeValue=a.join('')})}
+function restore(el){if(el.__cu)el.__cu.items.forEach(function(it){it.n.nodeValue=it.orig})}
+function run(el){var s=performance.now();(function tick(t){var p=Math.min(1,(t-s)/DUR);draw(el,p);if(p<1)requestAnimationFrame(tick);else restore(el)})(s)}
+function scan(root){if(root.matches&&root.matches(SEL))init(root);if(root.querySelectorAll)root.querySelectorAll(SEL).forEach(init)}
+scan(document);
+new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){if(x.nodeType===1)scan(x)})})}).observe(document.body,{childList:true,subtree:true});
+}catch(e){}
+})();</script>
 </body></html>
