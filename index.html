@@ -675,6 +675,21 @@ section{scroll-margin-top:64px}
 .latest2 .stat-n i{font-style:normal;color:var(--accent)}
 .latest2 .stats .mono{display:block;margin-top:10px;font-size:10.5px;line-height:1.5}
 @media(max-width:760px){.hero-id{top:46px;max-width:62%}.hero-id .tag{display:none}.latest.latest2{grid-template-columns:1fr}.latest2>.lt-open{border-left:0;border-top:1px solid var(--line)}.latest2>.stats{grid-template-columns:1fr 1fr}.latest2 .stats>div:nth-child(3){border-left:0}.latest2 .stats>div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* about: compact */
+#about .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;padding-bottom:18px;margin-bottom:22px}
+#about .sec-head h2{font-size:clamp(28px,3.2vw,44px);white-space:nowrap}
+#about .sec-head p{font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:var(--ink);max-width:48ch;justify-self:auto;margin:0}
+#about .pillar{display:grid;grid-template-columns:72px 1fr;column-gap:16px;align-content:start;padding:18px clamp(16px,1.8vw,24px) 20px}
+#about .pillar .cv{grid-row:1/3;width:72px;height:72px;border:1px solid var(--line)}
+#about .pillar .body{display:contents}
+#about .pillar .n{grid-column:2;align-self:end;gap:8px}
+#about .pillar h3{grid-column:2;align-self:start;font-size:24px;line-height:1.1}
+#about .pillar p{grid-column:1/-1;margin:14px 0 0;font-size:15px;line-height:1.5}
+#about .pillar ul{grid-column:1/-1;margin:12px 0 0;padding:0}
+#about .about.blk{display:block;margin-top:22px;padding:0}
+#about .about.blk .bio p{max-width:112ch;font-size:clamp(15px,1.25vw,17px);line-height:1.6;margin:0}
+@media(max-width:900px){#about .sec-head{display:block}#about .sec-head h2{white-space:normal}#about .sec-head p{margin-top:12px}}
 </style>
 
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -740,7 +755,7 @@ section{scroll-margin-top:64px}
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow mono has"><span class="sym" data-sym="trishul" aria-hidden="true"></span>One identity</div><h2 class="display">Engineer. Strategize. Create.</h2></div>
-      <p>Three practices that feed each other. The engineering earns trust, the strategy turns it into outcomes, and the creative work keeps the ideas worth communicating.</p>
+      <p>I translate complexity into outcomes: for enterprise security teams, for partners, for new ventures, and sometimes for a room of strangers with a microphone.</p>
     </div>
     <div class="pillars">
       <article class="pillar" data-sheet="pillar:eng" role="button" tabindex="0">
@@ -748,8 +763,8 @@ section{scroll-margin-top:64px}
         <div class="body">
           <div class="n mono mute"><span>Technologist</span><span>Core</span></div>
           <h3>Engineer</h3>
-          <p>Security, AI, and cloud systems, designed to hold up in enterprise environments and explained in plain language.</p>
-          <ul><li class="chip">Cybersecurity</li><li class="chip">AI agents</li><li class="chip">Cloud</li><li class="chip">Automation</li></ul>
+          <p>Security, AI, and identity architecture that holds up in enterprise review: discovery, POCs, live demos, RFPs, and the deployment after the signature.</p>
+          <ul><li class="chip">Pre-sales</li><li class="chip">AI security</li><li class="chip">Identity</li></ul>
         </div>
       </article>
       <article class="pillar" data-sheet="pillar:str" role="button" tabindex="0">
@@ -757,29 +772,25 @@ section{scroll-margin-top:64px}
         <div class="body">
           <div class="n mono mute"><span>Strategist &amp; builder</span><span>Commercial</span></div>
           <h3>Strategize</h3>
-          <p>Growth, partnerships, and operations. From technical discovery to revenue, and from a first idea to a company.</p>
-          <ul><li class="chip">Consulting</li><li class="chip">Partnerships</li><li class="chip">Ventures</li><li class="chip">Energy</li><li class="chip">Program leadership</li></ul>
+          <p>I've sold it, scaled the partner channel behind it, and built ventures from a first idea to a company. Partners, accounts, and go-to-market, from both sides of the table.</p>
+          <ul><li class="chip">GTM</li><li class="chip">Partnerships</li><li class="chip">Ventures</li></ul>
         </div>
       </article>
       <article class="pillar" data-sheet="pillar:cre" role="button" tabindex="0">
         <div class="cv"><canvas id="c-cre" aria-hidden="true"></canvas></div>
         <div class="body">
-          <div class="n mono mute"><span>Writer, storyteller &amp; performer</span><span>Expression</span></div>
+          <div class="n mono mute"><span>Writer &amp; performer</span><span>Expression</span></div>
           <h3>Create</h3>
-          <p>Storytelling in every form: essays, scripts, stand-up, hosting, modeling, and dance. A second body of work with its own home on this site.</p>
-          <ul><li class="chip">Writing</li><li class="chip">Storytelling</li><li class="chip">Comedy</li><li class="chip">Hosting</li><li class="chip">Modeling</li><li class="chip">Dance</li></ul>
+          <p>Essays, scripts, stand-up, hosting, modeling, and dance. The stage sharpens how I explain, listen, and read a room, which is most of the job in front of a buyer.</p>
+          <ul><li class="chip">Writing</li><li class="chip">Comedy</li><li class="chip">Hosting</li></ul>
         </div>
       </article>
     </div>
 
     <div class="about blk">
-      <div class="bio-l"><p class="big">I translate complexity into outcomes: for enterprise security teams, for partners, for new ventures, and sometimes for a room of strangers with a microphone.</p></div>
-      <div class="bio">
-        <p>My career started in network and solutions architecture and moved into enterprise cybersecurity and consulting: data loss prevention, encryption, and centralized management for large accounts, and a partner network scaled from ten vendors to more than three hundred.</p>
-        <p>Today I consult independently on security and AI, build energy ventures, and write, tell stories, and perform on the side. The disciplines look unrelated. In practice each one trains the others: engineering teaches precision, sales teaches listening, ventures teach consequences, and comedy teaches timing.</p>
-      </div>
+      <div class="bio"><p>Network and solutions architecture first, then enterprise security and consulting: data loss prevention, encryption, and centralized management for large accounts, and a partner network scaled from ten vendors to over three hundred. Today I consult independently on security and AI and build energy ventures. Engineering taught me precision, sales taught me listening, ventures taught me consequences, comedy taught me timing.</p></div>
     </div>
-    <div class="inner">
+<div class="inner">
       <div class="inner-t mind-sq" id="mind">
         <div class="eyebrow mono has"><span class="sym" data-sym="lotus" aria-hidden="true"></span>Mindset</div>
         <h3 class="display">Faith, with a skeptic&rsquo;s habits.</h3>
