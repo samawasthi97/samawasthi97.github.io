@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style id="hero-fit">@media (min-width:761px){.stage .hero-id{max-width:none;top:clamp(56px,10%,84px)}.stage .hero-id .hi{font-size:var(--hi-fs,clamp(46px,6.5vw,104px))!important;white-space:nowrap}.stage .hero-id .hi .ln{display:inline-block}.stage .hero-cap{right:auto!important;left:clamp(16px,2.4vw,32px);bottom:24px;text-align:left!important;max-width:var(--cap-w,300px)!important}.stage .hero-cap .tag{margin:0!important}}</style></head><body>
 <title>Sam Awasthi | Cybersecurity, AI &amp; Solutions Engineering</title>
 <meta name="description" content="Sam Awasthi is a solutions and security engineer for AI, identity, and infrastructure companies: pre-sales architecture, customer-facing engineering, and AI security. Based in Dallas, Texas. Open to solutions engineering, forward deployed, and consulting work.">
 <meta name="author" content="Sam Awasthi">
@@ -783,7 +783,7 @@ section{scroll-margin-top:64px}
 
   <div class="stage" id="heroStage">
     <canvas id="c-hero" aria-hidden="true"></canvas>
-    <span class="corner tl hint">Click a glowing panel to jump to a section</span><div class="hero-id" aria-hidden="true"><div class="hi">Hi, I'm<br><em>Sam</em><br>Awasthi.</div></div><div class="hero-cap" aria-hidden="true"><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
+    <span class="corner tl hint">Click a glowing panel to jump to a section</span><div class="hero-id" aria-hidden="true"><div class="hi"><span class="ln">Hi, I'm</span><br><em class="ln">Sam</em><br><span class="ln">Awasthi</span></div></div><div class="hero-cap" aria-hidden="true"><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
     <div id="tip" aria-hidden="true"><span></span></div>
   </div>
 
@@ -799,11 +799,11 @@ section{scroll-margin-top:64px}
 
   <div class="hero-copy">
     <div>
-      <p class="mono mute" style="margin-bottom:14px">Solutions Engineering · Forward Deployed · GTM · AI Security</p>
-      <div class="role">Solutions engineer.<br>Forward deployed.<br><em>Built for the deal and the deployment.</em></div>
+      <p class="mono mute" style="margin-bottom:14px">Sales Engineering · Solutions · Forward Deployed · GTM · Customer Success</p>
+      <div class="role">Sell it. Scope it.<br>Deploy it. Keep it.<br><em>Built for the deal, the deployment, and the long run.</em></div>
     </div>
     <div>
-      <p class="lede">I’m the engineer in the room when the stakes are real. I started in the field, troubleshooting <span class="hl">4G/5G and carrier-grade networks</span> for U.S. government data centers, moved into <span class="hl">Fortune 100</span> data security at Trellix, and now design identity and AI-agent security. I scope the problem, prove it in a POC, win the deal, and stay through the deployment.</p>
+      <p class="lede">I’m the engineer in the room when the stakes are real. I started in the field, troubleshooting <span class="hl">4G/5G and carrier-grade networks</span> for U.S. government data centers. Then I took that field-engineering instinct into a startup and scaled fast, building the <span class="hl">GTM and forward-deployed motions</span> that grew a partner network from 10 to 300+ vendors and supported $1.6M+ in annualized revenue. <span class="hl">Fortune 100</span> data security at Trellix came next, and now I design identity and AI-agent security. I scope the problem, prove it in a POC, win the deal, and stay through the deployment.</p>
       <div class="hero-ctas">
         <a class="btn" href="#work">See the case studies ↗</a>
         <a class="btn ghost" href="#resume">Resume and experience →</a>
@@ -1887,6 +1887,7 @@ section{scroll-margin-top:64px}
   }
 
   var hero=make('c-hero',buildCore,{shadow:true,floor:-3.2,z:9.6,cy:.8,ly:-.1,fov:32,fitW:1.5,yaw:0});
+  (function(){var E=hero,stage=document.getElementById('heroStage');if(!E||!stage)return;var hid=stage.querySelector('.hero-id'),hi=hid.querySelector('.hi'),cap=stage.querySelector('.hero-cap'),lns=hi.querySelectorAll('.ln');function layout(){var W=stage.clientWidth,H=stage.clientHeight;if(!W||!H)return;if(W<=760){stage.style.removeProperty('--hi-fs');stage.style.removeProperty('--cap-w');E.cam.clearViewOffset();E.cam.updateProjectionMatrix();return}var fs=parseFloat(getComputedStyle(hi).fontSize)||60,em=0;for(var i=0;i<lns.length;i++)em=Math.max(em,lns[i].getBoundingClientRect().width/fs);var pad=parseFloat(getComputedStyle(hid).left)||24,top=hid.offsetTop,capH=cap?cap.offsetHeight:0;var fH=Math.min(170,(H-top-capH-36)/(3*0.94));var D=1.04*Math.min(H,W/1.5),G=Math.max(20,W*0.02);var cen=(W-D)/2,need=pad+em*fH+G,left,f;if(cen>=need){left=cen;f=fH}else{left=Math.min(need,W-D-6);f=Math.min(fH,Math.max(34,(left-G-pad)/em))}var shift=Math.max(0,left-cen);stage.style.setProperty('--hi-fs',f.toFixed(1)+'px');stage.style.setProperty('--cap-w',Math.max(180,left-G-pad).toFixed(0)+'px');if(shift>0.5)E.cam.setViewOffset(W,H,-shift,0,W,H);else E.cam.clearViewOffset();E.cam.updateProjectionMatrix()}layout();if(window.ResizeObserver)new ResizeObserver(layout).observe(stage);addEventListener('resize',layout);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);addEventListener('load',layout)})();
   make('c-eng',buildLattice,{z:7.2,fov:32});
   make('c-str',buildGraph,{z:7.4,fov:32});
   make('c-cre',buildKnot,{z:7.6,fov:32});
