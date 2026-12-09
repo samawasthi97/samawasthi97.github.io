@@ -690,6 +690,55 @@ section{scroll-margin-top:64px}
 #about .about.blk{display:block;margin-top:22px;padding:0}
 #about .about.blk .bio p{max-width:112ch;font-size:clamp(15px,1.25vw,17px);line-height:1.6;margin:0}
 @media(max-width:900px){#about .sec-head{display:block}#about .sec-head h2{white-space:normal}#about .sec-head p{margin-top:12px}}
+
+/* batch2: expertise matrix, soon states, speaking */
+#expertise .skills{display:grid;grid-template-columns:repeat(3,1fr);border:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+#expertise .skill{display:block;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+#expertise .skill>div{padding:14px 18px}
+#expertise .skill>div:first-child{border-right:0;padding-bottom:8px;font-size:15px}
+#expertise .skill>div+div{padding-top:0}
+#expertise .skill ul{gap:5px}
+#expertise .tech{font-size:12px;padding:3px 8px;gap:6px;transition:opacity .2s}
+#expertise .tech::before{width:6px;height:6px}
+#expertise .skills[data-f="p"] .tech:not(.p),#expertise .skills[data-f="h"] .tech:not(.h),#expertise .skills[data-f="l"] .tech:not(.l){opacity:.2}
+#expertise .legend span{cursor:pointer;user-select:none;padding:4px 9px;border:1px solid transparent}
+#expertise .legend span.on{border-color:var(--ink);color:var(--ink)}
+@media(max-width:1000px){#expertise .skills{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){#expertise .skills{grid-template-columns:1fr}}
+#projects .soon-box{display:flex;align-items:center;gap:16px;padding:clamp(28px,4vw,48px);border:1px dashed var(--line);background:var(--panel)}
+#projects .soon-box i{width:12px;height:12px;background:var(--accent);flex:0 0 auto}
+#projects .soon-box b{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(24px,3vw,38px);letter-spacing:-.01em}
+.creative .tile.soon{cursor:default}
+.creative .tile.soon::after{display:none}
+.creative .tile.soon:hover{background:transparent}
+.creative .tile.soon:hover h3{color:inherit}
+.creative .tile.soon .tb{padding:20px 24px 22px;gap:8px}
+#speaking .talks2{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--panel)}
+#speaking .tk-col{padding:clamp(18px,2.4vw,28px);min-width:0}
+#speaking .tk-col+.tk-col{border-left:1px solid var(--line)}
+#speaking .tk-col h3{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:20px}
+#speaking ul.tk{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
+#speaking ul.tk li{padding:12px 0;border-bottom:1px solid var(--line)}
+#speaking ul.tk li:last-child{border-bottom:0;padding-bottom:0}
+#speaking ul.tk b{display:block;font-weight:500;font-size:16px;line-height:1.3}
+#speaking ul.tk span{display:block;font-size:14px;line-height:1.5;color:var(--mute);margin-top:3px}
+#speaking .tk-bar{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:14px clamp(18px,2.4vw,28px);border-top:1px solid var(--line);background:var(--paper)}
+#speaking .tk-fmts{display:flex;flex-wrap:wrap;gap:6px 20px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+#speaking .tk-fmts em{font-style:normal;color:var(--mute)}
+@media(max-width:800px){#speaking .talks2{grid-template-columns:1fr}#speaking .tk-col+.tk-col{border-left:0;border-top:1px solid var(--line)}}
+/* batch3: POC case studies */
+#work .filters{display:none}
+#work .cases{grid-template-columns:repeat(3,1fr)}
+#work .case.poc{cursor:default;min-height:0}
+#work .case.poc::after{display:none}
+#work .case.poc:hover{background:var(--panel)}
+#work .case.poc:hover .big{color:inherit}
+#work .case.poc .meta{align-items:baseline}
+#work .case.poc .fmt{text-align:right}
+#work .pts{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+#work .pts li{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:baseline;font-size:13.5px;line-height:1.4;color:rgb(74,77,83)}
+#work .pts b{font-family:var(--f-display);font-weight:700;font-size:16px;color:var(--ink);white-space:nowrap}
+@media(max-width:1000px){#work .cases{grid-template-columns:1fr}}
 </style>
 
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -779,7 +828,7 @@ section{scroll-margin-top:64px}
       <article class="pillar" data-sheet="pillar:cre" role="button" tabindex="0">
         <div class="cv"><canvas id="c-cre" aria-hidden="true"></canvas></div>
         <div class="body">
-          <div class="n mono mute"><span>Writer &amp; performer</span><span>Expression</span></div>
+          <div class="n mono mute"><span>Storyteller &amp; performer</span><span>Expression</span></div>
           <h3>Create</h3>
           <p>Essays, scripts, stand-up, hosting, modeling, and dance. The stage sharpens how I explain, listen, and read a room, which is most of the job in front of a buyer.</p>
           <ul><li class="chip">Writing</li><li class="chip">Comedy</li><li class="chip">Hosting</li></ul>
@@ -854,7 +903,7 @@ section{scroll-margin-top:64px}
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow mono has"><span class="sym" data-sym="yantra" aria-hidden="true"></span>Professional</div><h2 class="display">Expertise</h2></div>
-      <p>Organized by domain, with a marker for how deep each one runs, so nothing is presented as more established than it is.</p>
+      <p>Organized by domain. Tap a marker to spotlight how deep each one runs.</p>
     </div>
     <div class="legend mono">
       <span><i style="background:var(--accent)"></i>Professional experience</span>
@@ -889,7 +938,7 @@ section{scroll-margin-top:64px}
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow mono has"><span class="sym" data-sym="chakra" aria-hidden="true"></span>Professional</div><h2 class="display">Work &amp; case studies</h2></div>
-      <p>Evidence of what I have delivered. Case studies prove professional results; projects, further down, show what I build on my own. Client details are withheld.</p>
+      <p>Three enterprise POCs I owned end to end, from signed success criteria to the commercial decision. Customer names are withheld; more write-ups are on the way.</p>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Filter case studies">
       <button aria-pressed="true" data-f="all">All</button>
@@ -901,56 +950,59 @@ section{scroll-margin-top:64px}
       <button aria-pressed="false" data-f="consulting">Consulting</button>
     </div>
     <div class="cases" id="cases">
-      <article class="case" data-cat="security" data-sheet="case:0" role="button" tabindex="0">
+      <article class="case poc"><div class="meta mono"><span>Renewal defense</span><span class="fmt">Federal defense agency</span></div><div class="big">$3.5M<small>ARR renewal secured</small></div><h3>Proving a DLP suite works before the renewal decision</h3><p>A six-week, 500-endpoint evaluation against criteria the customer signed before testing. Every mandatory exfiltration scenario was blocked without disrupting mission-critical workflows.</p><ul class="pts"><li><b>−83%</b><span>non-actionable incidents, 2,112 → 360 per 14 days</span></li><li><b>60/60</b><span>mandatory prohibited transfers blocked</span></li><li><b>12 → 5 min</b><span>median incident triage time</span></li></ul><div class="foot"><span>Endpoint DLP · Device Control · Discover</span><span>6 wks · 500 endpoints</span></div></article>
+      <article class="case poc"><div class="meta mono"><span>Competitive win</span><span class="fmt">Federal technology contractor</span></div><div class="big">75% → 95%<small>recoveries inside 45 minutes</small></div><h3>Recovering encrypted devices after a mass Windows outage</h3><p>After the July 2024 outage, the customer doubted its incumbent recovery workflow at scale. I ran a four-week, 100-device bake-off in which their own technicians executed every recovery.</p><ul class="pts"><li><b>5 → 1</b><span>recoveries needing escalation, out of 20</span></li><li><b>30/30</b><span>unauthorized offline-access attempts denied</span></li><li><b>500 hrs</b><span>technician capacity released per 1,000-endpoint outage (estimate)</span></li></ul><div class="foot"><span>Drive Encryption · ePO · DETech</span><span>4 wks · 100 endpoints</span></div></article>
+      <article class="case poc"><div class="meta mono"><span>Regulated enterprise</span><span class="fmt">Financial institution</span></div><div class="big">98.4%<small>PII detection recall</small></div><h3>Locking down customer PII without blocking approved work</h3><p>Tuned custom classification against a 1,000-sample labeled corpus with a held-out acceptance set, while keeping approved department-head transfers working and fully auditable.</p><ul class="pts"><li><b>8% → 1.6%</b><span>false-positive rate on 500 negatives</span></li><li><b>100/100</b><span>prohibited transfers blocked; 30/30 approved succeeded</span></li><li><b>130/130</b><span>enforcement and exception events with audit evidence</span></li></ul><div class="foot"><span>PII classification · Enforcement · Exceptions</span><span>200 endpoints · 5 wks</span></div></article>
+      <article class="case" hidden data-cat="security" data-sheet="case:0" role="button" tabindex="0">
         <div class="meta mono"><span>Security engineering</span></div>
         <div class="big">16.9 → 1.8<small>days, security incident MTTR</small></div>
         <h3>Reducing security incident MTTR</h3>
         <p>Cut the mean time to resolve enterprise security incidents from 16.9 to 1.8 days by changing process and tooling.</p>
         <div class="foot"><span>Impact: 89% faster resolution</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="success" data-sheet="case:1" role="button" tabindex="0">
+      <article class="case" hidden data-cat="success" data-sheet="case:1" role="button" tabindex="0">
         <div class="meta mono"><span>Customer success</span></div>
         <div class="big">7.1 → 9.7<small>enterprise satisfaction score</small></div>
         <h3>Improving enterprise customer satisfaction</h3>
         <p>Raised enterprise satisfaction from 7.1 to 9.7 out of 10 by fixing how problems were escalated, tracked, and closed.</p>
         <div class="foot"><span>Impact: +37% satisfaction</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="bizdev" data-sheet="case:2" role="button" tabindex="0">
+      <article class="case" hidden data-cat="bizdev" data-sheet="case:2" role="button" tabindex="0">
         <div class="meta mono"><span>Business development</span></div>
         <div class="big">10 → 300+<small>vendors onboarded</small></div>
         <h3>Scaling a vendor and partner network</h3>
         <p>Grew a partner network from 10 to 300+ vendors with a repeatable onboarding model.</p>
         <div class="foot"><span>Impact: 30x network growth</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="security tpm" data-sheet="case:3" role="button" tabindex="0">
+      <article class="case" hidden data-cat="security tpm" data-sheet="case:3" role="button" tabindex="0">
         <div class="meta mono"><span>Security · Program mgmt</span></div>
         <div class="big">Framework<small>escalation and root cause analysis</small></div>
         <h3>Enterprise incident escalation and RCA framework</h3>
         <p>A defined path from first report to root cause, so serious incidents reach the right people and the fix sticks.</p>
         <div class="foot"><span>Impact: clearer, faster escalation</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="consulting" data-sheet="case:4" role="button" tabindex="0">
+      <article class="case" hidden data-cat="consulting" data-sheet="case:4" role="button" tabindex="0">
         <div class="meta mono"><span>Consulting</span></div>
         <div class="big">+13%<small>procurement efficiency</small></div>
         <h3>Improving procurement efficiency</h3>
         <p>A focused process improvement that made purchasing measurably faster.</p>
         <div class="foot"><span>Impact: 13% more efficient</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="success" data-sheet="case:5" role="button" tabindex="0">
+      <article class="case" hidden data-cat="success" data-sheet="case:5" role="button" tabindex="0">
         <div class="meta mono"><span>Customer success</span></div>
         <div class="big">−30%<small>support calls</small></div>
         <h3>Reducing support calls through portal improvements</h3>
         <p>Cut support call volume by 30% because customers could find and do more on their own through the portal.</p>
         <div class="foot"><span>Impact: 30% fewer calls</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="solutions consulting" data-sheet="case:6" role="button" tabindex="0">
+      <article class="case" hidden data-cat="solutions consulting" data-sheet="case:6" role="button" tabindex="0">
         <div class="meta mono"><span>Solutions · Consulting</span></div>
         <div class="big">Lessons<small>solar product, unsuccessful MVP</small></div>
         <h3>Validating solar integration requirements</h3>
         <p>Validated integration requirements for a solar product, and documented what an unsuccessful MVP taught about integration and commercial fit.</p>
         <div class="foot"><span>Impact: validated requirements, honest lessons</span><span class="open">Open ↗</span></div>
       </article>
-      <article class="case" data-cat="bizdev" data-sheet="case:7" role="button" tabindex="0">
+      <article class="case" hidden data-cat="bizdev" data-sheet="case:7" role="button" tabindex="0">
         <div class="meta mono"><span>Business development</span></div>
         <div class="big">Engagement<small>channel and enterprise partners</small></div>
         <h3>Improving channel and enterprise partner engagement</h3>
@@ -958,10 +1010,7 @@ section{scroll-margin-top:64px}
         <div class="foot"><span>Impact: partners signed to active</span><span class="open">Open ↗</span></div>
       </article>
     </div>
-    <div class="anat" aria-label="Every case study follows the same structure">
-      <div><b>Problem</b>What was broken</div><div><b>Role</b>What I owned</div><div><b>Constraints</b>What limited us</div><div><b>Method</b>How I approached it</div><div><b>Implementation</b>What shipped</div><div><b>Outcome</b>Measured results</div><div><b>Lessons</b>What transfers</div>
-    </div>
-    <p class="note mono mute">Full write-ups with diagrams and sanitized artifacts are being added case by case. Illustrative examples will always be labeled as such.</p>
+    <p class="note mono mute">Customer names withheld. More case studies coming soon.</p>
   </div>
 </section>
 
@@ -970,33 +1019,9 @@ section{scroll-margin-top:64px}
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow mono has"><span class="sym" data-sym="kalash" aria-hidden="true"></span>Professional</div><h2 class="display">Projects &amp; ventures</h2></div>
-      <p>What I build on my own and what I am building commercially. Each entry will link to a demo, repository, architecture diagram, and lessons learned as it matures.</p>
+      
     </div>
-    <div class="two">
-      <div>
-        <h3>Technical projects</h3>
-        <p class="mute">Hands-on builds across security, AI, and data.</p>
-        <ul class="rows">
-          <li class="rowbtn" data-sheet="row:T1" role="button" tabindex="0"><span class="i">T1</span><span class="t">Autonomous AI career agent<span class="d">An agent that finds, qualifies, and prepares applications.</span></span><span class="pill dev">Building</span></li>
-          <li class="rowbtn" data-sheet="row:T2" role="button" tabindex="0"><span class="i">T2</span><span class="t">AI-driven remediation and risk prioritization<span class="d">Ranking what to fix first, with reasoning attached.</span></span><span class="pill">Project</span></li>
-          <li class="rowbtn" data-sheet="row:T3" role="button" tabindex="0"><span class="i">T3</span><span class="t">Detection engineering and automation lab<span class="d">Rules, pipelines, and response playbooks.</span></span><span class="pill">Project</span></li>
-          <li class="rowbtn" data-sheet="row:T4" role="button" tabindex="0"><span class="i">T4</span><span class="t">Cloud posture and identity analysis toolkit<span class="d">Reading misconfiguration and over-permissioned identities.</span></span><span class="pill">Project</span></li>
-          <li class="rowbtn" data-sheet="row:T5" role="button" tabindex="0"><span class="i">T5</span><span class="t">Support and incident intelligence dashboard<span class="d">Patterns across tickets and escalations.</span></span><span class="pill">Project</span></li>
-          <li class="rowbtn" data-sheet="row:T6" role="button" tabindex="0"><span class="i">T6</span><span class="t">Energy analytics and procurement automation<span class="d">Turning usage and market data into decisions.</span></span><span class="pill">Project</span></li>
-          <li class="rowbtn" data-sheet="row:T7" role="button" tabindex="0"><span class="i">T7</span><span class="t">Agentic workflow and orchestration<span class="d">Multi-step agents that hand work to each other.</span></span><span class="pill">Project</span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Commercial ventures</h3>
-        <p class="mute">Companies and practices, with honest status.</p>
-        <ul class="rows">
-          <li class="rowbtn" data-sheet="row:V1" role="button" tabindex="0"><span class="i">V1</span><span class="t">Power Analytica<span class="d">Energy consulting, analytics, and software for commercial energy teams.</span></span><span class="pill live">Active</span></li>
-          <li class="rowbtn" data-sheet="row:V2" role="button" tabindex="0"><span class="i">V2</span><span class="t">Clutch City Power<span class="d">A Texas retail electricity provider build, working toward ERCOT and PUCT qualification.</span></span><span class="pill dev">In development</span></li>
-          <li class="rowbtn" data-sheet="row:V3" role="button" tabindex="0"><span class="i">V3</span><span class="t">Independent security &amp; technology consulting<span class="d">Engagements for clients and partners.</span></span><span class="pill live">Active</span></li>
-          <li class="rowbtn" data-sheet="row:V4" role="button" tabindex="0"><span class="i">V4</span><span class="t">Experiments<span class="d">Product ideas added here once they become substantial.</span></span><span class="pill">Ongoing</span></li>
-        </ul>
-      </div>
-    </div>
+    <div class="soon-box" role="status"><i aria-hidden="true"></i><b>Coming soon</b></div>
   </div>
 </section>
 
@@ -1053,7 +1078,7 @@ section{scroll-margin-top:64px}
       <div class="cre-t">
         <div class="eyebrow mono has"><span class="sym" data-sym="damaru" aria-hidden="true"></span>Creative</div>
         <h2 class="big-title"><span>Writer.</span><span class="o">Storyteller.</span><span>Performer. Host.</span></h2>
-        <p class="lede">The other half of the work: stories on the page, jokes on the mic, rooms to host, and movement in front of the camera. An emerging body of work, shown as it grows.</p>
+        <p class="lede">Coming soon.</p>
       </div>
       <div class="pod">
         <div class="pv"><canvas id="c-pod" tabindex="0" aria-label="A small robot asleep in a glass pod, the idea lab. Press Enter to open the idea lab."></canvas></div>
@@ -1062,12 +1087,12 @@ section{scroll-margin-top:64px}
       </div>
     </div>
     <div class="tiles">
-      <article class="tile" data-sheet="cre:writing" role="button" tabindex="0"><div class="tb"><div class="st mono"><span>Writer &amp; storyteller</span><span class="pill o">Emerging</span></div><h3>Writing</h3><p>Essays, satire, scripts, and film and television concepts.</p><span class="go mono">Read samples →</span></div></article>
-      <article class="tile" data-sheet="cre:standup" role="button" tabindex="0"><div class="tb"><div class="st mono"><span>Stand-up comedian</span><span class="pill o">Emerging</span></div><h3>Stand-up</h3><p>A five-minute set, shorter clips, and original bits.</p><span class="go mono">Watch the set →</span></div></article>
-      <article class="tile" data-sheet="cre:hosting" role="button" tabindex="0"><div class="tb"><div class="st mono"><span>Host &amp; emcee</span><span class="pill o">Emerging</span></div><h3>Hosting</h3><p>Stage introductions, crowd work, and moderated conversations.</p><span class="go mono">See the reel →</span></div></article>
-      <article class="tile" data-sheet="cre:modeling" role="button" tabindex="0"><div class="tb"><div class="st mono"><span>Model</span><span class="pill o">Emerging</span></div><h3>Modeling</h3><p>Digitals, editorial portraits, and commercial looks.</p><span class="go mono">View portfolio →</span></div></article>
-      <article class="tile" data-sheet="cre:dance" role="button" tabindex="0"><div class="tb"><div class="st mono"><span>Dancer &amp; performer</span><span class="pill o">Emerging</span></div><h3>Dance</h3><p>Short, well-filmed performances across styles.</p><span class="go mono">Watch dance →</span></div></article>
-      <article class="tile" data-sheet="cre:speaking" role="button" tabindex="0"><div class="tb"><div class="st mono"><span>Speaker &amp; presenter</span><span class="pill o">Open for booking</span></div><h3>Speaking</h3><p>Talks and workshops on technology and entrepreneurship.</p><span class="go mono">Talk topics ↓</span></div></article>
+      <article class="tile soon" aria-label="Writing, coming soon"><div class="tb"><div class="st mono"><span class="pill o">Coming soon</span></div><h3>Writing</h3></div></article>
+      <article class="tile soon" aria-label="Stand-up, coming soon"><div class="tb"><div class="st mono"><span class="pill o">Coming soon</span></div><h3>Stand-up</h3></div></article>
+      <article class="tile soon" aria-label="Hosting, coming soon"><div class="tb"><div class="st mono"><span class="pill o">Coming soon</span></div><h3>Hosting</h3></div></article>
+      <article class="tile soon" aria-label="Modeling, coming soon"><div class="tb"><div class="st mono"><span class="pill o">Coming soon</span></div><h3>Modeling</h3></div></article>
+      <article class="tile soon" aria-label="Dance, coming soon"><div class="tb"><div class="st mono"><span class="pill o">Coming soon</span></div><h3>Dance</h3></div></article>
+      <article class="tile soon" aria-label="Speaking, coming soon"><div class="tb"><div class="st mono"><span class="pill o">Coming soon</span></div><h3>Speaking</h3></div></article>
     </div>
   </div>
 </section>
@@ -1077,31 +1102,9 @@ section{scroll-margin-top:64px}
   <div class="wrap">
     <div class="sec-head">
       <div><div class="eyebrow mono has"><span class="sym" data-sym="shankh" aria-hidden="true"></span>Speaking &amp; media</div><h2 class="display">Talks</h2></div>
-      <p>A speaker kit that grows with each appearance: bio, topics, formats, headshots, a reel, and a booking form. Event history and audience feedback will be added over time.</p>
+      
     </div>
-    <div class="talks">
-      <div>
-        <h3>Topics</h3>
-        <ul class="rows">
-          <li class="rowbtn" data-sheet="talk:A" role="button" tabindex="0"><span class="i">A</span><span class="t">AI agent identity and security<span class="d">What changes when software acts on someone's behalf.</span></span><span></span></li>
-          <li class="rowbtn" data-sheet="talk:B" role="button" tabindex="0"><span class="i">B</span><span class="t">From reactive remediation to continuous assurance<span class="d">Moving security from fire drills to a steady state.</span></span><span></span></li>
-          <li class="rowbtn" data-sheet="talk:C" role="button" tabindex="0"><span class="i">C</span><span class="t">Consultative enterprise selling<span class="d">Discovery that earns a technical buyer's trust.</span></span><span></span></li>
-          <li class="rowbtn" data-sheet="talk:D" role="button" tabindex="0"><span class="i">D</span><span class="t">Technical storytelling<span class="d">Making complex systems memorable.</span></span><span></span></li>
-          <li class="rowbtn" data-sheet="talk:E" role="button" tabindex="0"><span class="i">E</span><span class="t">Technology and entrepreneurship<span class="d">Where the two meet and where they collide.</span></span><span></span></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Formats</h3>
-        <div class="fmts mono">
-          <div><span>Keynote</span><span class="mute">30–45 min</span></div>
-          <div><span>Panel &amp; fireside</span><span class="mute">Guest or moderator</span></div>
-          <div><span>Workshop</span><span class="mute">Half or full day</span></div>
-          <div><span>Podcast &amp; interview</span><span class="mute">Guest</span></div>
-          <div><span>Hosting &amp; emcee</span><span class="mute">Events</span></div>
-        </div>
-        <div class="hero-ctas"><a class="btn" href="#contact" data-intent="speaking">Book Sam ↗</a></div>
-      </div>
-    </div>
+    <div class="talks2"><div class="tk-col"><h3>Technical &amp; professional</h3><ul class="tk"><li><b>AI agent identity and execution risk</b><span>Machine identities, poisoned tools, and agent supply chains: threat-modeling software that acts on someone&rsquo;s behalf.</span></li><li><b>Data security that doesn&rsquo;t sample</b><span>Why sampling misses the $10M exposure and how to close it, including RAG and Copilot leakage.</span></li><li><b>Discovery that wins technical buyers</b><span>Counterfactual discovery, POCs with written exit criteria, and deployments that hold after the signature.</span></li><li><b>Forward deployed engineering</b><span>Building a deployment engine that compounds value instead of consuming it.</span></li></ul></div><div class="tk-col"><h3>Mind &amp; meaning</h3><ul class="tk"><li><b>Acting despite anxiety, rejection, and expectation</b><span>What to do while the feeling is still there: social anxiety, rejection, and the pull of other people&rsquo;s expectations.</span></li><li><b>Faith, with a skeptic&rsquo;s habits</b><span>Holding belief and doubt together, respecting ideas beyond your own, and finding meaning in community.</span></li><li><b>Family, culture, and communication</b><span>Talking across generations and expectations in immigrant and traditional households.</span></li><li><b>The craft of story and humor</b><span>Structure, flawed characters, and timing: why people remember stories and the people who make them laugh.</span></li></ul></div><div class="tk-bar"><div class="tk-fmts"><span>Keynote <em>30–45 min</em></span><span>Panel &amp; fireside</span><span>Workshop <em>half or full day</em></span><span>Podcast &amp; interview</span><span>Hosting &amp; emcee</span></div><a class="btn" href="#contact" data-intent="speaking">Book Sam ↗</a></div></div>
   </div>
 </section>
 
@@ -1963,4 +1966,5 @@ section{scroll-margin-top:64px}
 })();
 </script>
 
+<script>(function(){var s=document.querySelector('#expertise .skills'),l=document.querySelector('#expertise .legend');if(!s||!l)return;var b=l.querySelectorAll('span');for(var i=0;i<b.length;i++){(function(el,k){el.setAttribute('role','button');el.tabIndex=0;function t(){var on=s.getAttribute('data-f')===k;s.setAttribute('data-f',on?'':k);for(var j=0;j<b.length;j++)b[j].classList.toggle('on',!on&&b[j]===el)}el.addEventListener('click',t);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})})(b[i],['p','h','l'][i])}})();</script>
 </body></html>
