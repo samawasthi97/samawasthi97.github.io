@@ -98,6 +98,578 @@
    ],
    "s": "Introduction A firewall reports an allowed DNS transaction. A SIEM records a successful connection to an approved resolver.",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEJMcrG1jXPGg/article-cover_image-shrink_720_1280/B56aG9f2CVJEAQ-/0/1794180604304?e=2147483647&v=beta&t=kVFRzQvKk79esFnrz0exL_rUEdtIk85ow-RIUPWXC80"
+  },
+  {
+   "t": "Threat-Informed Exposure Management: Integrating EPSS, Reachability, and Identity into Patch Prioritization",
+   "u": "https://www.linkedin.com/pulse/threat-informed-exposure-management-integrating-epss-identity-sam-daenc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "The Vulnerability Nobody Wanted to Patch Many times, two vulnerabilities compete for the same emergency maintenance window. The first carries a CVSS score of 9.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEZhmVqVFws1Q/article-cover_image-shrink_720_1280/B56aG9cIWoH4AQ-/0/1794179630750?e=2147483647&v=beta&t=h0Q-OQK3WXHa-HI88b_XjzLB3A2ZWmAoJExNlc4rPdQ"
+  },
+  {
+   "t": "Securing the Software Supply Chain: Cryptographic Release Authorization in Modern CI/CD",
+   "u": "https://www.linkedin.com/pulse/securing-software-supply-chain-cryptographic-release-modern-awasthi-noxmc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "The Software Can Be Authentic and Still Be Malicious Normally, a malicious software package that passes its vulnerability scan carries valid cryptographic provenance, originates from a legitimate GitHub repository, and w",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFzjq0_CS5yeg/article-cover_image-shrink_720_1280/B56aG9TBtxKkAQ-/0/1794177244260?e=2147483647&v=beta&t=E0BagUbWETXhzk95G4gdKy43l_8FMglhhceoLpE2w88"
+  },
+  {
+   "t": "Continuous Purple Teaming: Engineering Defense Against Environment Drift",
+   "u": "https://www.linkedin.com/pulse/continuous-purple-teaming-engineering-defense-against-sam-awasthi-pykxc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Consider an ordinary Tuesday in an enterprise environment. At 9:00 AM, endpoint engineering deploys an updated EDR policy.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQH6x8Kgk4ybPA/article-cover_image-shrink_720_1280/B56aG0Lnl3LMAQ-/0/1794024307287?e=2147483647&v=beta&t=YE8cu4FGb_qblKyuLta3UR0nCyReScpSOmq6yabVlqw"
+  },
+  {
+   "t": "Quantifying Cyber Risk for Leadership: Aligning Technical Vulnerability with Business Impact",
+   "u": "https://www.linkedin.com/pulse/quantifying-cyber-risk-leadership-aligning-technical-business-sam-z1n4c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "Consider two enterprise cybersecurity programs. Organization A operates a mature stack, processes millions of events, maintains 97% endpoint coverage, meets 94% of patching SLAs, and achieves a 40% year-over-year reducti",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEBNoLs1a6lig/article-cover_image-shrink_720_1280/B56aG0Kbz6LAAQ-/0/1794023996924?e=2147483647&v=beta&t=BgURQGaeMtZM_pWIsO9GJ-HOYjSy8Bo0hHTZ9Vy_yaQ"
+  },
+  {
+   "t": "The Risk Compiler: Translating Security Intent into Machine-Enforceable Policy",
+   "u": "https://www.linkedin.com/pulse/risk-compiler-translating-security-intent-policy-sam-awasthi-cjinc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "An organization can spend eighteen months drafting comprehensive security policies, six months on executive approvals, and millions on governance processes, only to discover that a developer can provision an unrestricted",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEDCKU-FW7LRA/article-cover_image-shrink_720_1280/B56aG0JQZJIwAQ-/0/1794023688013?e=2147483647&v=beta&t=3rQCkUJI9o8DbGYiIt1w7mkM-FGJMUd5D4gcOp2EDT4"
+  },
+  {
+   "t": "Designing a Programmable Enterprise Security Fabric",
+   "u": "https://www.linkedin.com/pulse/designing-programmable-enterprise-security-fabric-sam-awasthi-2j0gc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "The typical mature enterprise operates across three cloud providers, two on-premises data centers, 15,000 endpoints, hundreds of SaaS applications, and a distributed workforce. Its security stack is robust: Microsoft Ent",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFGfDhsMiP_qw/article-cover_image-shrink_720_1280/B56aG0IRtgKAAQ-/0/1794023431282?e=2147483647&v=beta&t=paAhhnzxHQ6D7GwdUaq0xvXSdupKeJUxwHfO8UybjHM"
+  },
+  {
+   "t": "Re-Engineering BGP and DNS Defense at Scale",
+   "u": "https://www.linkedin.com/pulse/re-engineering-bgp-dns-defense-scale-sam-awasthi-48czc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "You Cannot Secure Traffic That Never Reaches You Imagine an enterprise with a mature cybersecurity program. Its endpoints are hardened, its firewalls are segmented, its identity infrastructure enforces phishing-resistant",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEi4PaTInDO4w/article-cover_image-shrink_720_1280/B56aG0HZWHGUAQ-/0/1794023200381?e=2147483647&v=beta&t=oIl54-TprI9pkqiLjHTIsPqbm5KVnBW0UpuXn5KSoNk"
+  },
+  {
+   "t": "Forensic Accountability for Autonomous AI Agents",
+   "u": "https://www.linkedin.com/pulse/forensic-accountability-autonomous-ai-agents-sam-awasthi-fddkc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "An engineer asks an AI coding assistant to fix a failing authentication test. Twenty minutes later, a cloud credential has been accessed, an unexpected infrastructure API call has occurred, and a dataset has been transfe",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEIzdeSwsMeHA/article-cover_image-shrink_720_1280/B56aGAU.LrG4AQ-/0/1793154343925?e=2147483647&v=beta&t=1kMGJbhiNk8q78nhMkh8IEgI0Q1ma6X72UQOCcnvqr4"
+  },
+  {
+   "t": "Traceable Execution: Architecting Forensic Integrity for Agentic Systems",
+   "u": "https://www.linkedin.com/pulse/traceable-execution-architecting-forensic-integrity-agentic-awasthi-i12hc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "The next consequential security failure will likely involve zero stolen credentials, malicious code, or external threat actors. Instead, it will feature a fully authenticated AI agent executing entirely legitimate permis",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGDCmpc9EoBJA/article-cover_image-shrink_720_1280/B56aGATDdRKAAQ-/0/1793153841251?e=2147483647&v=beta&t=aJ0YfuNpjB7r24ETvoAHo1M1cpGnyjurrVfpXLgKwT8"
+  },
+  {
+   "t": "The Remediation Mirage: Why Engineering Teams Are Drowning in Security Debt",
+   "u": "https://www.linkedin.com/pulse/remediation-mirage-why-engineering-teams-drowning-security-awasthi-iuenc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "The Remediation Bottleneck Modern cybersecurity has grown remarkably comfortable with a peculiar inefficiency. Enterprises spend millions building sophisticated stacks that monitor endpoints, scan applications, inventory",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEyfYSaGhw8ww/article-cover_image-shrink_720_1280/B56aGARwDKKIAQ-/0/1793153499717?e=2147483647&v=beta&t=tb4WckQroA_gjLV_TWwhaihnAlWGMpyiKjsJNUWWFNo"
+  },
+  {
+   "t": "Testing security vendor promises 12 ways expose gaps ai sam",
+   "u": "https://www.linkedin.com/pulse/testing-security-vendor-promises-12-ways-expose-gaps-ai-sam-awasthi-ymc1c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Ai security blind spot why your inventory failing sam",
+   "u": "https://www.linkedin.com/pulse/ai-security-blind-spot-why-your-inventory-failing-sam-awasthi-r6jvc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Shape autonomous risk re engineering application security sam",
+   "u": "https://www.linkedin.com/pulse/shape-autonomous-risk-re-engineering-application-security-sam-awasthi-1wqzc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Workload centric zero trust why multi cloud fails without sam",
+   "u": "https://www.linkedin.com/pulse/workload-centric-zero-trust-why-multi-cloud-fails-without-sam-awasthi-rnpuc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Post authentication blind spot securing sessions against sam",
+   "u": "https://www.linkedin.com/pulse/post-authentication-blind-spot-securing-sessions-against-sam-awasthi-an8vc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Engineering defensible ai security evaluations why teams sam",
+   "u": "https://www.linkedin.com/pulse/engineering-defensible-ai-security-evaluations-why-teams-sam-awasthi-vgwac",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Delegation gap governing ai agentic execution sam",
+   "u": "https://www.linkedin.com/pulse/delegation-gap-governing-ai-agentic-execution-sam-awasthi-bddkc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Reversibility engineering governing consequences ai sam",
+   "u": "https://www.linkedin.com/pulse/reversibility-engineering-governing-consequences-ai-sam-awasthi-rizrc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Hardening enterprise rag architectures architectural control",
+   "u": "https://www.linkedin.com/pulse/hardening-enterprise-rag-architectures-architectural-control-awasthi-6vzfc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Death deterministic cloud security your ai agent",
+   "u": "https://www.linkedin.com/pulse/death-deterministic-cloud-security-your-ai-agent-saksham-awasthi-zuyec",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "How poisoned tools apis agent supply chains turn identity",
+   "u": "https://www.linkedin.com/pulse/how-poisoned-tools-apis-agent-supply-chains-turn-identity-awasthi-7gorc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Cutting through alert fatigue",
+   "u": "https://www.linkedin.com/pulse/cutting-through-alert-fatigue-saksham-awasthi-n6zqc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Your rag pipeline trust boundary hardening enterprise",
+   "u": "https://www.linkedin.com/pulse/your-rag-pipeline-trust-boundary-hardening-enterprise-saksham-awasthi-ihfjc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Security data contract solving soc telemetry cost crisis",
+   "u": "https://www.linkedin.com/pulse/security-data-contract-solving-soc-telemetry-cost-crisis-awasthi-gpf5c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Threat modeling machine identities securing workloads",
+   "u": "https://www.linkedin.com/pulse/threat-modeling-machine-identities-securing-workloads-saksham-awasthi-3kbme",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "14 day enterprise data security assessment playbook shadow",
+   "u": "https://www.linkedin.com/pulse/14-day-enterprise-data-security-assessment-playbook-shadow-awasthi-nzcxc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Anatomy machine breach how audit saas to iaas",
+   "u": "https://www.linkedin.com/pulse/anatomy-machine-breach-how-audit-saas-to-iaas-saksham-awasthi-g4j5c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Sampling vs deterministic dspm closing 10m data",
+   "u": "https://www.linkedin.com/pulse/sampling-vs-deterministic-dspm-closing-10m-data-saksham-awasthi-4nnjc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Ai prompt exfiltration matrix securing copilot rag",
+   "u": "https://www.linkedin.com/pulse/ai-prompt-exfiltration-matrix-securing-copilot-rag-saksham-awasthi-7m0jc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Programmable money model designing tokenized banking",
+   "u": "https://www.linkedin.com/pulse/programmable-money-model-designing-tokenized-banking-saksham-awasthi-fhzcc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Evolving login time security architecting zero trust runtime",
+   "u": "https://www.linkedin.com/pulse/evolving-login-time-security-architecting-zero-trust-runtime-awasthi-puefc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Building quantum resilient financial infrastructure pki",
+   "u": "https://www.linkedin.com/pulse/building-quantum-resilient-financial-infrastructure-pki-awasthi-jdsgc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Shadow pipeline digital governance defending data against",
+   "u": "https://www.linkedin.com/pulse/shadow-pipeline-digital-governance-defending-data-against-awasthi-bm0kc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Self defending transactions future instant payment security",
+   "u": "https://www.linkedin.com/pulse/self-defending-transactions-future-instant-payment-security-awasthi-hjc8c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Future ai data center design",
+   "u": "https://www.linkedin.com/pulse/future-ai-data-center-design-saksham-awasthi-uiupc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Modernizing payment data integrity beyond iso 20022 security",
+   "u": "https://www.linkedin.com/pulse/modernizing-payment-data-integrity-beyond-iso-20022-security-awasthi-tbmlc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Quantum decryption tax preparing enterprise network security",
+   "u": "https://www.linkedin.com/pulse/quantum-decryption-tax-preparing-enterprise-network-security-awasthi-1ddzc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Why traditional k 12 cybersecurity broken governance flaws",
+   "u": "https://www.linkedin.com/pulse/why-traditional-k-12-cybersecurity-broken-governance-flaws-awasthi-ijrmf",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Executive blueprint prioritizing digital safety minors",
+   "u": "https://www.linkedin.com/pulse/executive-blueprint-prioritizing-digital-safety-minors-awasthi-rtzec",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Securing autonomous edge why ai agents need llm firewall",
+   "u": "https://www.linkedin.com/pulse/securing-autonomous-edge-why-ai-agents-need-llm-firewall-awasthi-u2q0c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Future ngfw 20262035 strategic forecast roadmap trust",
+   "u": "https://www.linkedin.com/pulse/future-ngfw-20262035-strategic-forecast-roadmap-trust-awasthi-9cnmc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Economic impact next gen software firewalls",
+   "u": "https://www.linkedin.com/pulse/economic-impact-next-gen-software-firewalls-saksham-awasthi-ld1xc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "2026 dns threat report how modern actors exploit identity",
+   "u": "https://www.linkedin.com/pulse/2026-dns-threat-report-how-modern-actors-exploit-identity-awasthi-fzotc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Ultimate guide layer 7 ddos resilience",
+   "u": "https://www.linkedin.com/pulse/ultimate-guide-layer-7-ddos-resilience-saksham-awasthi-ad26c",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "2026 state exploitation mitigating systemic risk edge",
+   "u": "https://www.linkedin.com/pulse/2026-state-exploitation-mitigating-systemic-risk-edge-saksham-awasthi-ip2nc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Ideal framework new operating model identity security",
+   "u": "https://www.linkedin.com/pulse/ideal-framework-new-operating-model-identity-security-saksham-awasthi-brnrc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "2025 state threat intelligence report",
+   "u": "https://www.linkedin.com/pulse/2025-state-threat-intelligence-report-saksham-awasthi-lrocc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Ai escape velocity credential sprawl new paradigm security",
+   "u": "https://www.linkedin.com/pulse/ai-escape-velocity-credential-sprawl-new-paradigm-security-awasthi-vc9bc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Attackers dont need zero days why misconfiguration ultimate",
+   "u": "https://www.linkedin.com/pulse/attackers-dont-need-zero-days-why-misconfiguration-ultimate-awasthi-zj6lc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Death perimeter security why identity real attack surface",
+   "u": "https://www.linkedin.com/pulse/death-perimeter-security-why-identity-real-attack-surface-awasthi-etegc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "2026 ciso survey why 99 companies have ir plans 73 still",
+   "u": "https://www.linkedin.com/pulse/2026-ciso-survey-why-99-companies-have-ir-plans-73-still-awasthi-pxndc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
+  },
+  {
+   "t": "Gartners 2026 top 6 cybersecurity trends governance",
+   "u": "https://www.linkedin.com/pulse/gartners-2026-top-6-cybersecurity-trends-governance-saksham-awasthi-sxmdc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Latest"
+   ],
+   "s": "",
+   "img": ""
   }
  ],
  "medium": [
