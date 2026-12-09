@@ -729,16 +729,35 @@ section{scroll-margin-top:64px}
 /* batch3: POC case studies */
 #work .filters{display:none}
 #work .cases{grid-template-columns:repeat(3,1fr)}
-#work .case.poc{cursor:default;min-height:0}
-#work .case.poc::after{display:none}
-#work .case.poc:hover{background:var(--panel)}
-#work .case.poc:hover .big{color:inherit}
+#work .case.poc{cursor:pointer;min-height:0}
 #work .case.poc .meta{align-items:baseline}
 #work .case.poc .fmt{text-align:right}
 #work .pts{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 #work .pts li{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:baseline;font-size:13.5px;line-height:1.4;color:rgb(74,77,83)}
 #work .pts b{font-family:var(--f-display);font-weight:700;font-size:16px;color:var(--ink);white-space:nowrap}
 @media(max-width:1000px){#work .cases{grid-template-columns:1fr}}
+
+/* batch4: hero name + caption, clickable POCs */
+.hero-id{max-width:min(54%,660px)}
+.hero-id .hi{font-size:clamp(46px,6.5vw,104px);line-height:.94}
+.hero-cap{position:absolute;z-index:3;right:clamp(16px,3vw,48px);bottom:24px;text-align:right;max-width:min(320px,34%);pointer-events:none}
+.hero-cap .tag{margin:0 0 0 auto;font-size:clamp(13px,1.1vw,15.5px);line-height:1.45;color:#3a3d42}
+.hero-cap .loc{margin-top:10px}
+@media(max-width:700px){.hero-id .hi{font-size:clamp(40px,13vw,68px)}.hero-cap{left:16px;right:16px;max-width:none;text-align:left;bottom:14px}.hero-cap .tag{margin-left:0}}
+
+/* batch5: experience timeline */
+.roles.tl{position:relative;border-top:0;margin:10px 0 0}
+.roles.tl::before{content:"";position:absolute;left:4px;top:22px;bottom:22px;width:1px;background:linear-gradient(var(--accent),var(--ink) 14%,var(--line) 70%)}
+.roles.tl li{display:grid;grid-template-columns:1fr auto;gap:3px 16px;align-items:start;padding:15px 0 17px 40px;border-bottom:0;position:relative}
+.roles.tl li::before{content:"";position:absolute;left:0;top:22px;width:9px;height:9px;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink);transition:background .2s,box-shadow .2s}
+.roles.tl li:first-child::before{background:var(--accent);box-shadow:0 0 0 4px rgba(255,90,20,.18)}
+.roles.tl li:hover::before{background:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.roles.tl .tl-when{grid-column:1/-1;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.roles.tl li:first-child .tl-when{color:var(--accent)}
+.roles.tl .t{font-size:17px;font-weight:500;line-height:1.3;transition:color .2s}
+.roles.tl li:hover .t{color:var(--accent)}
+.roles.tl .d{margin-top:4px}
+.roles.tl .pill{align-self:center}
 </style>
 
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -764,7 +783,7 @@ section{scroll-margin-top:64px}
 
   <div class="stage" id="heroStage">
     <canvas id="c-hero" aria-hidden="true"></canvas>
-    <span class="corner tl hint">Click a glowing panel to jump to a section</span><div class="hero-id" aria-hidden="true"><div class="hi">Hi, I'm<br><em>Sam</em><br>Awasthi.</div><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
+    <span class="corner tl hint">Click a glowing panel to jump to a section</span><div class="hero-id" aria-hidden="true"><div class="hi">Hi, I'm<br><em>Sam</em><br>Awasthi.</div></div><div class="hero-cap" aria-hidden="true"><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
     <div id="tip" aria-hidden="true"><span></span></div>
   </div>
 
@@ -784,7 +803,7 @@ section{scroll-margin-top:64px}
       <div class="role">Solutions engineer.<br>Forward deployed.<br><em>Built for the deal and the deployment.</em></div>
     </div>
     <div>
-      <p class="lede">Solutions and security engineer with <span class="hl">8 years</span> across identity, data security, AI security, and telecom. I run the technical side of the deal, from discovery and live demos to RFPs and the deployment after the signature. I grew a partner network from <span class="hl">10 to 300+</span> vendors, cut resolution time by <span class="hl">89%</span>, and won <span class="hl">4 of 12</span> technical RFPs.</p>
+      <p class="lede">I’m the engineer in the room when the stakes are real. I started in the field, troubleshooting <span class="hl">4G/5G and carrier-grade networks</span> for U.S. government data centers, moved into <span class="hl">Fortune 100</span> data security at Trellix, and now design identity and AI-agent security. I scope the problem, prove it in a POC, win the deal, and stay through the deployment.</p>
       <div class="hero-ctas">
         <a class="btn" href="#work">See the case studies ↗</a>
         <a class="btn ghost" href="#resume">Resume and experience →</a>
@@ -799,6 +818,25 @@ section{scroll-margin-top:64px}
   </div>
 </div>
 
+<!-- RECOMMENDATIONS -->
+<section id="recs" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow mono has"><span class="sym" data-sym="namaste" aria-hidden="true"></span>Recommendations</div><h2 class="display">What others say</h2></div>
+      <p>Every recommendation on my LinkedIn profile, in full, from clients, colleagues, and mentors.</p>
+    </div>
+    <div class="recs-bar"><div class="recs-l"><a class="btn ghost" href="https://www.linkedin.com/in/sawasthi97/details/recommendations/" target="_blank" rel="noopener">All on LinkedIn ↗</a><span class="mono mute" id="recCount"></span></div><div class="recs-nav"><button type="button" id="recPlay" aria-pressed="false" aria-label="Pause automatic scrolling">Pause</button><button type="button" id="recPrev" aria-label="Previous recommendation">←</button><button type="button" id="recNext" aria-label="Next recommendation">→</button></div></div>
+    <div class="recs" id="recs-track" tabindex="0" aria-label="Recommendations from LinkedIn">
+      <figure class="rec"><blockquote>He was pragmatic about execution, giving us clear implementation options rather than a heavy checklist. We shipped scoped access controls and governance guardrails in under three weeks, drastically cutting our data exposure footprint.</blockquote><figcaption><b>Aishwarya Shukla</b><span>Director, Data Sciences at Target</span><span class="mono">Client · Oct 2026</span></figcaption></figure>
+      <figure class="rec"><blockquote>He communicates complex security concepts in a clear and actionable way, making him a valuable partner for both technical and non-technical stakeholders.</blockquote><figcaption><b>Gagan Shori</b><span>CSO, Global Partner Cyber Security</span><span class="mono">Mentor · Mar 2026</span></figcaption></figure>
+      <figure class="rec"><blockquote>Sam is one of the most high-agency people I've worked with. He's highly independent, takes ownership, and figures out what needs to get done.</blockquote><figcaption><b>Suket Shah</b><span>Ads and Marketing at Phoebe, ex-Google</span><span class="mono">Studied together · Sep 2026</span></figcaption></figure>
+      <figure class="rec"><blockquote>He analyzes problems carefully, identifies root causes efficiently, and implements practical, effective solutions.</blockquote><figcaption><b>Anurag Srivastava</b><span>Enterprise Solutions Architect at Toyota Financial Services</span><span class="mono">Senior colleague · Sep 2026</span></figcaption></figure>
+      <figure class="rec"><blockquote>He studies systems, incentives, and long-term impact, and that depth allows him to contribute strategically, often in ways that shift the direction of a conversation or a project.</blockquote><figcaption><b>Mukul Awasthi</b><span>Global Technology &amp; AI Transformation Executive</span><span class="mono">Managed Sam · Feb 2026</span></figcaption></figure>
+      <figure class="rec"><blockquote>He is a dedicated and committed professional who consistently puts the customer first.</blockquote><figcaption><b>Erick Salinas</b><span>Security Engineer, DLP and endpoint security</span><span class="mono">Senior colleague · Feb 2026</span></figcaption></figure>
+      <figure class="rec"><blockquote>He has a natural ability to break down complicated problems and communicate solutions clearly, which made working with him both effective and enjoyable.</blockquote><figcaption><b>Shelly Sharma</b><span>Product Support Engineering, Technical Support Delivery Leader</span><span class="mono">Senior colleague · Feb 2026</span></figcaption></figure>
+    </div>
+  </div>
+</section>
 <!-- ONE IDENTITY: about + resume + mindset -->
 <section id="about">
   <div class="wrap">
@@ -836,9 +874,7 @@ section{scroll-margin-top:64px}
       </article>
     </div>
 
-    <div class="about blk">
-      <div class="bio"><p>Network and solutions architecture first, then enterprise security and consulting: data loss prevention, encryption, and centralized management for large accounts, and a partner network scaled from ten vendors to over three hundred. Today I consult independently on security and AI and build energy ventures. Engineering taught me precision, sales taught me listening, ventures taught me consequences, comedy taught me timing.</p></div>
-    </div>
+    
 <div class="inner">
       <div class="inner-t mind-sq" id="mind">
         <div class="eyebrow mono has"><span class="sym" data-sym="lotus" aria-hidden="true"></span>Mindset</div>
@@ -859,17 +895,16 @@ section{scroll-margin-top:64px}
       <div class="sub-head"><div><div class="eyebrow mono has"><span class="sym" data-sym="feather" aria-hidden="true"></span>Resume</div><h3>Experience &amp; credentials</h3></div><p>The record in short form. Open any role for the detail, or ask for the full PDF.</p></div>
     <div class="resume">
       <div class="r-main">
-        <p class="r-sum">Solutions and security engineer across enterprise security, identity, networking, and technical sales. I run the full pre-sales lifecycle, from discovery and architecture to live demos, competitive evaluations, and RFPs, and I stay through deployment. Recent results: enterprise CSAT from 7.1 to 9.7, MTTR down 89%, and 4 of 12 technical RFPs won.</p>
         <div class="sh-h" style="margin-top:6px">Experience</div>
-        <ul class="rows roles">
-          <li class="rowbtn" data-sheet="role:0" role="button" tabindex="0"><span class="t">Principal Security Solutions Engineer – Identity, AI &amp; Cyber Risk<span class="d">Insignia Consultancy Solutions · Dallas, TX · Hybrid · 02/2026 – Present</span></span><span class="pill live">Current</span></li>
-          <li class="rowbtn" data-sheet="role:1" role="button" tabindex="0"><span class="t">Enterprise Designated Security Engineer (Data Security)<span class="d">McAfee · Dallas, TX · Hybrid · 05/2023 – 02/2026</span></span><span class="pill">Role</span></li>
-          <li class="rowbtn" data-sheet="role:2" role="button" tabindex="0"><span class="t">Sr. Solutions Architect – Sales, Business Development &amp; Partner Operations<span class="d">True Power · Houston, TX · On-site · 07/2022 – 05/2023</span></span><span class="pill">Role</span></li>
-          <li class="rowbtn" data-sheet="role:3" role="button" tabindex="0"><span class="t">Enterprise Account Executive<span class="d">True Power · Houston, TX · On-site · 08/2021 – 07/2022</span></span><span class="pill">Role</span></li>
-          <li class="rowbtn" data-sheet="role:4" role="button" tabindex="0"><span class="t">Network Solutions &amp; Delivery Architect<span class="d">CED Systems · Lyndhurst, NJ · Hybrid · 01/2021 – 08/2021</span></span><span class="pill">Role</span></li>
-          <li class="rowbtn" data-sheet="role:5" role="button" tabindex="0"><span class="t">Forward Deployed Network Engineer<span class="d">CED Systems · Lyndhurst, NJ · Hybrid · 05/2020 – 01/2021</span></span><span class="pill">Role</span></li>
-          <li class="rowbtn" data-sheet="role:6" role="button" tabindex="0"><span class="t">Security Solutions Engineer<span class="d">InnoEye Technologies · Austin, TX · Remote · 05/2018 – 05/2020</span></span><span class="pill">Role</span></li>
-          <li class="rowbtn" data-sheet="role:7" role="button" tabindex="0"><span class="t">Delivery, Pre-Sales &amp; Technical Support Engineer (internship)<span class="d">Modak Solutions LLC · Dallas-Fort Worth, TX · On-site · 11/2014 – 04/2016</span></span><span class="pill">Intern</span></li>
+        <ul class="rows roles tl">
+          <li class="rowbtn" data-sheet="role:0" role="button" tabindex="0"><span class="tl-when">02/2026 – Present</span><span class="t">Principal Security Solutions Engineer – Identity, AI &amp; Cyber Risk<span class="d">Insignia Consultancy Solutions · Dallas, TX · Hybrid</span></span><span class="pill live">Current</span></li>
+          <li class="rowbtn" data-sheet="role:1" role="button" tabindex="0"><span class="tl-when">05/2023 – 02/2026</span><span class="t">Enterprise Designated Security Engineer (Data Security)<span class="d">McAfee · Dallas, TX · Hybrid</span></span><span class="pill">Role</span></li>
+          <li class="rowbtn" data-sheet="role:2" role="button" tabindex="0"><span class="tl-when">07/2022 – 05/2023</span><span class="t">Sr. Solutions Architect – Sales, Business Development &amp; Partner Operations<span class="d">True Power · Houston, TX · On-site</span></span><span class="pill">Role</span></li>
+          <li class="rowbtn" data-sheet="role:3" role="button" tabindex="0"><span class="tl-when">08/2021 – 07/2022</span><span class="t">Enterprise Account Executive<span class="d">True Power · Houston, TX · On-site</span></span><span class="pill">Role</span></li>
+          <li class="rowbtn" data-sheet="role:4" role="button" tabindex="0"><span class="tl-when">01/2021 – 08/2021</span><span class="t">Network Solutions &amp; Delivery Architect<span class="d">CED Systems · Lyndhurst, NJ · Hybrid</span></span><span class="pill">Role</span></li>
+          <li class="rowbtn" data-sheet="role:5" role="button" tabindex="0"><span class="tl-when">05/2020 – 01/2021</span><span class="t">Forward Deployed Network Engineer<span class="d">CED Systems · Lyndhurst, NJ · Hybrid</span></span><span class="pill">Role</span></li>
+          <li class="rowbtn" data-sheet="role:6" role="button" tabindex="0"><span class="tl-when">05/2018 – 05/2020</span><span class="t">Security Solutions Engineer<span class="d">InnoEye Technologies · Austin, TX · Remote</span></span><span class="pill">Role</span></li>
+          <li class="rowbtn" data-sheet="role:7" role="button" tabindex="0"><span class="tl-when">11/2014 – 04/2016</span><span class="t">Delivery, Pre-Sales &amp; Technical Support Engineer (internship)<span class="d">Modak Solutions LLC · Dallas-Fort Worth, TX · On-site</span></span><span class="pill">Intern</span></li>
         </ul>
         <div class="acts"><button class="btn accent" type="button" data-intent="hire" data-msg="I would like a copy of your full resume (PDF).">Request full resume (PDF) →</button><a class="btn ghost" href="https://www.linkedin.com/in/sawasthi97/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
       </div>
@@ -915,6 +950,12 @@ section{scroll-margin-top:64px}
         <li class="tech p">DLP</li><li class="tech p">Encryption</li><li class="tech p">Endpoint security</li><li class="tech p">Incident response &amp; RCA</li><li class="tech p">Identity &amp; access management</li><li class="tech p">Okta, SSO, SCIM, MFA</li><li class="tech p">Third-party risk (TPRM)</li><li class="tech p">NIST CSF &amp; ISO 27001</li><li class="tech p">PCI DSS, SOX, HIPAA</li><li class="tech p">Risk management</li><li class="tech h">Detection &amp; remediation</li></ul></div></div>
       <div class="skill"><div>AI &amp; automation</div><div><ul>
         <li class="tech h">LLMs</li><li class="tech h">AI agents</li><li class="tech h">Prompt engineering</li><li class="tech h">Python</li><li class="tech h">APIs</li><li class="tech l">Workflow orchestration</li></ul></div></div>
+      <div class="skill"><div>Telecom &amp; carrier networks</div><div><ul>
+        <li class="tech p">4G/5G</li><li class="tech p">Carrier-grade IP &amp; routing</li><li class="tech p">Transport &amp; backhaul</li><li class="tech p">WAN architecture</li><li class="tech p">Traffic engineering &amp; QoS</li><li class="tech p">Secure overlays</li><li class="tech h">Hybrid cloud networking</li></ul></div></div>
+      <div class="skill"><div>Wireless, RF &amp; satellite</div><div><ul>
+        <li class="tech p">Private wireless</li><li class="tech p">Microwave &amp; point-to-point</li><li class="tech p">mmWave fixed wireless</li><li class="tech p">RF &amp; antenna troubleshooting</li><li class="tech p">Fiber &amp; hybrid connectivity</li><li class="tech h">LEO &amp; satellite</li><li class="tech h">Edge compute</li></ul></div></div>
+      <div class="skill"><div>Carrier &amp; connectivity markets</div><div><ul>
+        <li class="tech p">MNOs &amp; Tier-1 carriers</li><li class="tech p">Tower companies</li><li class="tech p">Broadcasters</li><li class="tech p">Maritime &amp; aviation</li><li class="tech p">Rural broadband</li></ul></div></div>
       <div class="skill"><div>Cloud &amp; infrastructure</div><div><ul>
         <li class="tech h">AWS</li><li class="tech h">Azure</li><li class="tech l">GCP</li><li class="tech h">Linux</li><li class="tech h">Networking</li><li class="tech l">Docker</li><li class="tech l">Kubernetes</li></ul></div></div>
       <div class="skill"><div>Software &amp; DevOps</div><div><ul>
@@ -950,9 +991,9 @@ section{scroll-margin-top:64px}
       <button aria-pressed="false" data-f="consulting">Consulting</button>
     </div>
     <div class="cases" id="cases">
-      <article class="case poc"><div class="meta mono"><span>Renewal defense</span><span class="fmt">Federal defense agency</span></div><div class="big">$3.5M<small>ARR renewal secured</small></div><h3>Proving a DLP suite works before the renewal decision</h3><p>A six-week, 500-endpoint evaluation against criteria the customer signed before testing. Every mandatory exfiltration scenario was blocked without disrupting mission-critical workflows.</p><ul class="pts"><li><b>−83%</b><span>non-actionable incidents, 2,112 → 360 per 14 days</span></li><li><b>60/60</b><span>mandatory prohibited transfers blocked</span></li><li><b>12 → 5 min</b><span>median incident triage time</span></li></ul><div class="foot"><span>Endpoint DLP · Device Control · Discover</span><span>6 wks · 500 endpoints</span></div></article>
-      <article class="case poc"><div class="meta mono"><span>Competitive win</span><span class="fmt">Federal technology contractor</span></div><div class="big">75% → 95%<small>recoveries inside 45 minutes</small></div><h3>Recovering encrypted devices after a mass Windows outage</h3><p>After the July 2024 outage, the customer doubted its incumbent recovery workflow at scale. I ran a four-week, 100-device bake-off in which their own technicians executed every recovery.</p><ul class="pts"><li><b>5 → 1</b><span>recoveries needing escalation, out of 20</span></li><li><b>30/30</b><span>unauthorized offline-access attempts denied</span></li><li><b>500 hrs</b><span>technician capacity released per 1,000-endpoint outage (estimate)</span></li></ul><div class="foot"><span>Drive Encryption · ePO · DETech</span><span>4 wks · 100 endpoints</span></div></article>
-      <article class="case poc"><div class="meta mono"><span>Regulated enterprise</span><span class="fmt">Financial institution</span></div><div class="big">98.4%<small>PII detection recall</small></div><h3>Locking down customer PII without blocking approved work</h3><p>Tuned custom classification against a 1,000-sample labeled corpus with a held-out acceptance set, while keeping approved department-head transfers working and fully auditable.</p><ul class="pts"><li><b>8% → 1.6%</b><span>false-positive rate on 500 negatives</span></li><li><b>100/100</b><span>prohibited transfers blocked; 30/30 approved succeeded</span></li><li><b>130/130</b><span>enforcement and exception events with audit evidence</span></li></ul><div class="foot"><span>PII classification · Enforcement · Exceptions</span><span>200 endpoints · 5 wks</span></div></article>
+      <article class="case poc" data-sheet="poc:0" role="button" tabindex="0"><div class="meta mono"><span>Renewal defense</span><span class="fmt">Federal defense agency</span></div><div class="big">$3.5M<small>ARR renewal secured</small></div><h3>Proving a DLP suite works before the renewal decision</h3><p>A six-week, 500-endpoint evaluation against criteria the customer signed before testing. Every mandatory exfiltration scenario was blocked without disrupting mission-critical workflows.</p><ul class="pts"><li><b>−83%</b><span>non-actionable incidents, 2,112 → 360 per 14 days</span></li><li><b>60/60</b><span>mandatory prohibited transfers blocked</span></li><li><b>12 → 5 min</b><span>median incident triage time</span></li></ul><div class="foot"><span>6 wks · 500 endpoints</span><span class="open">Full POC ↗</span></div></article>
+      <article class="case poc" data-sheet="poc:1" role="button" tabindex="0"><div class="meta mono"><span>Competitive win</span><span class="fmt">Federal technology contractor</span></div><div class="big">75% → 95%<small>recoveries inside 45 minutes</small></div><h3>Recovering encrypted devices after a mass Windows outage</h3><p>After the July 2024 outage, the customer doubted its incumbent recovery workflow at scale. I ran a four-week, 100-device bake-off in which their own technicians executed every recovery.</p><ul class="pts"><li><b>5 → 1</b><span>recoveries needing escalation, out of 20</span></li><li><b>30/30</b><span>unauthorized offline-access attempts denied</span></li><li><b>500 hrs</b><span>technician capacity released per 1,000-endpoint outage (estimate)</span></li></ul><div class="foot"><span>4 wks · 100 endpoints</span><span class="open">Full POC ↗</span></div></article>
+      <article class="case poc" data-sheet="poc:2" role="button" tabindex="0"><div class="meta mono"><span>Regulated enterprise</span><span class="fmt">Financial institution</span></div><div class="big">98.4%<small>PII detection recall</small></div><h3>Locking down customer PII without blocking approved work</h3><p>Tuned custom classification against a 1,000-sample labeled corpus with a held-out acceptance set, while keeping approved department-head transfers working and fully auditable.</p><ul class="pts"><li><b>8% → 1.6%</b><span>false-positive rate on 500 negatives</span></li><li><b>100/100</b><span>prohibited transfers blocked; 30/30 approved succeeded</span></li><li><b>130/130</b><span>enforcement and exception events with audit evidence</span></li></ul><div class="foot"><span>200 endpoints · 5 wks</span><span class="open">Full POC ↗</span></div></article>
       <article class="case" hidden data-cat="security" data-sheet="case:0" role="button" tabindex="0">
         <div class="meta mono"><span>Security engineering</span></div>
         <div class="big">16.9 → 1.8<small>days, security incident MTTR</small></div>
@@ -1025,25 +1066,6 @@ section{scroll-margin-top:64px}
   </div>
 </section>
 
-<!-- RECOMMENDATIONS -->
-<section id="recs" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow mono has"><span class="sym" data-sym="namaste" aria-hidden="true"></span>Recommendations</div><h2 class="display">What others say</h2></div>
-      <p>Every recommendation on my LinkedIn profile, in full, from clients, colleagues, and mentors.</p>
-    </div>
-    <div class="recs-bar"><div class="recs-l"><a class="btn ghost" href="https://www.linkedin.com/in/sawasthi97/details/recommendations/" target="_blank" rel="noopener">All on LinkedIn ↗</a><span class="mono mute" id="recCount"></span></div><div class="recs-nav"><button type="button" id="recPlay" aria-pressed="false" aria-label="Pause automatic scrolling">Pause</button><button type="button" id="recPrev" aria-label="Previous recommendation">←</button><button type="button" id="recNext" aria-label="Next recommendation">→</button></div></div>
-    <div class="recs" id="recs-track" tabindex="0" aria-label="Recommendations from LinkedIn">
-      <figure class="rec"><blockquote>He was pragmatic about execution, giving us clear implementation options rather than a heavy checklist. We shipped scoped access controls and governance guardrails in under three weeks, drastically cutting our data exposure footprint.</blockquote><figcaption><b>Aishwarya Shukla</b><span>Director, Data Sciences at Target</span><span class="mono">Client · Oct 2026</span></figcaption></figure>
-      <figure class="rec"><blockquote>He communicates complex security concepts in a clear and actionable way, making him a valuable partner for both technical and non-technical stakeholders.</blockquote><figcaption><b>Gagan Shori</b><span>CSO, Global Partner Cyber Security</span><span class="mono">Mentor · Mar 2026</span></figcaption></figure>
-      <figure class="rec"><blockquote>Sam is one of the most high-agency people I've worked with. He's highly independent, takes ownership, and figures out what needs to get done.</blockquote><figcaption><b>Suket Shah</b><span>Ads and Marketing at Phoebe, ex-Google</span><span class="mono">Studied together · Sep 2026</span></figcaption></figure>
-      <figure class="rec"><blockquote>He analyzes problems carefully, identifies root causes efficiently, and implements practical, effective solutions.</blockquote><figcaption><b>Anurag Srivastava</b><span>Enterprise Solutions Architect at Toyota Financial Services</span><span class="mono">Senior colleague · Sep 2026</span></figcaption></figure>
-      <figure class="rec"><blockquote>He studies systems, incentives, and long-term impact, and that depth allows him to contribute strategically, often in ways that shift the direction of a conversation or a project.</blockquote><figcaption><b>Mukul Awasthi</b><span>Global Technology &amp; AI Transformation Executive</span><span class="mono">Managed Sam · Feb 2026</span></figcaption></figure>
-      <figure class="rec"><blockquote>He is a dedicated and committed professional who consistently puts the customer first.</blockquote><figcaption><b>Erick Salinas</b><span>Security Engineer, DLP and endpoint security</span><span class="mono">Senior colleague · Feb 2026</span></figcaption></figure>
-      <figure class="rec"><blockquote>He has a natural ability to break down complicated problems and communicate solutions clearly, which made working with him both effective and enjoyable.</blockquote><figcaption><b>Shelly Sharma</b><span>Product Support Engineering, Technical Support Delivery Leader</span><span class="mono">Senior colleague · Feb 2026</span></figcaption></figure>
-    </div>
-  </div>
-</section>
 <!-- INSIGHTS -->
 <section id="insights" style="padding-top:0">
   <div class="wrap">
@@ -1392,9 +1414,49 @@ section{scroll-margin-top:64px}
     var t=$('h3',el).textContent,d=$('p',el).textContent;
     return genericHTML({k:'Writing category',status:'Opening soon',t:t,s:d,inc:['Long-form analysis','Frameworks and templates','Technical tutorials','Downloadable checklists'],intent:'consulting',msg:'A topic I would like to see covered under "'+t+'": ',cta:'Suggest a topic'});
   }
+  var POCS=[
+    {k:'Renewal defense',who:'Federal defense agency',t:'DLP renewal defense',big:'$3.5M',bigl:'ARR renewal secured',scope:'6 weeks · 500 endpoints · ~10 TB scanned',
+     s:'The renewal depended on proof, not a demo: could the DLP suite stop prohibited transfers of sensitive operational data across the whole fleet without interrupting mission workflows? The sponsor, DLP admin, SOC lead, and AE agreed the pass/fail criteria before a single test ran.',
+     viz:[['Non-actionable incidents per 14 days',100,17,'2,112','360'],['Median incident triage time',100,42,'12 min','5 min'],['Mandatory transfers blocked (of 60)',90,100,'54','60']],
+     crit:[['Endpoint reporting','≥98% of 500','495/500'],['Prohibited blocked','60 of 60','60/60'],['Authorized workflows','≥98 of 100','99/100'],['Critical failures','0','0'],['Performance','Within tolerance','Met']],
+     run:[['Week 1','Baselined 14 days of DLP incidents and ePO health; locked the test cohort.'],['Week 2','Repaired agent reporting gaps and staged revised policies with endpoint engineering.'],['Week 3','Ran USB, browser, email, and exception tests; the customer’s engineers reproduced each one.'],['Week 4','Tuned classifications against SOC dispositions to cut noise, then re-ran the full suite.'],['Week 5','Scanned approved repositories with DLP Discover; data owners confirmed the findings.'],['Week 6','Presented the technical and economic evidence for the renewal.']],
+     own:[['Decision criteria','Before testing, asked the sponsor: if we prove this, will it satisfy your requirements for recommending renewal? Documented the answer and any conditions.'],['Staged rollout','Monitor-only baseline, then enforcement across 25, 75, 150, 250, and 500 endpoints, on a deliberately messy mix of devices and OS builds.'],['Honest tuning','Fewer alerts were never treated as proof of better protection. Every change was followed by a full regression run.']],
+     find:[['Alert noise','Too many non-actionable incidents: policy analysis and SOC-disposition tuning.'],['Unclassified data','Sensitive files in uninventoried repositories: Discover scans and owner-led remediation.'],['Coverage gaps','Agents not reporting: repaired before any enforcement claim was made.']],
+     tags:'Endpoint DLP · Device Control · DLP Discover · ePO · Active Directory · Incident Manager'},
+    {k:'Competitive win',who:'Federal technology contractor',t:'Mass-outage recovery',big:'75% → 95%',bigl:'recoveries inside 45 minutes',scope:'4 weeks · 100 devices',
+     s:'After the July 2024 global Windows outage, the customer questioned whether its BitLocker recovery workflow could handle a widespread failure. We tested the real problem: recovering encrypted machines that cannot boot, with the customer’s own helpdesk running every recovery.',
+     viz:[['Recoveries within 45 minutes (of 20)',75,95,'15','19'],['Recoveries needing escalation (of 20)',100,20,'5','1']],
+     crit:[['Devices encrypted','100 of 100','100/100'],['Controlled recoveries','20 of 20','20/20'],['Offline access denied','30 of 30','30/30'],['Within 45 minutes','≥19 of 20','19/20'],['Data loss','0','0'],['App or boot impact','0','0']],
+     run:[['Week 1','Baselined the existing BitLocker recovery: key escrow, authorization time, escalations, hardware patterns.'],['Week 2','Staged the Drive Encryption rollout, 10 to 40 to 100 devices, expanding only after each stage passed.'],['Week 3','Recreated Windows boot failures on isolated devices; the customer’s helpdesk recovered each one with DETech WinPE.'],['Week 4','Analyzed timing and telemetry; security and endpoint leadership made the technical call.']],
+     own:[['Scoped the claim','Not “this prevents the next outage” but “a tested way to recover protected data when Windows cannot boot.” That kept it credible.'],['Fair comparison','Same failure classes on comparable devices, existing workflow against proposed. The test measured process, not blame.'],['Customer-run','Their technicians executed every recovery while I observed, timed, and documented dependencies.'],['Business case','30 minutes saved per recovery; across 1,000 endpoints, about 500 technician hours (roughly $37.5K) per comparable outage. A modeled estimate, not a measurement.']],
+     find:[['Slow credentials','Delays clustered in credential retrieval and authorization: standardize helpdesk approval and keep recovery material reachable.'],['Hardware variance','Some firmware and storage combinations needed more help: certify them before rollout.'],['Preparedness','Recovery only works with accessible media and credentials: run drills and audit access.']],
+     tags:'Drive Encryption · ePO · DETech WinPE · Directory/IAM · 5 hardware profiles'},
+    {k:'Regulated enterprise',who:'Financial institution',t:'PII without friction',big:'98.4%',bigl:'PII detection recall',scope:'5 weeks · 200 endpoints · 1,000 labeled samples',
+     s:'The institution needed accurate custom PII classification, ordinary users blocked from unauthorized destinations, and department heads still able to complete approved transfers, with audit evidence for every decision. Acceptance ran on a held-out, labeled corpus.',
+     viz:[['PII detection recall',91,98.4,'91%','98.4%'],['False-positive rate',100,20,'8%','1.6%'],['Prohibited transfers blocked (of 100)',92,100,'92','100']],
+     crit:[['PII recall','≥98% on 500 positives','98.4%'],['False positives','≤2% on 500 negatives','1.6%'],['Prohibited blocked','100 of 100','100/100'],['Approved succeeded','30 of 30','30/30'],['Audit evidence','130 events traceable','130/130'],['User disruption','0','0']],
+     run:[['Week 1','Baselined rules and built the labeled test corpus; data owners validated ground truth.'],['Week 2','Tuned custom classification and regex; the DLP team reviewed errors.'],['Week 3','Tested ordinary-user blocks and privileged exceptions with identity owners.'],['Week 4','Validated incident evidence, approvals, performance, and policy integrity with SOC and compliance.'],['Week 5','Readout and rollout architecture; the sponsor issued a technical Go.']],
+     own:[['Hard negatives','The 1,000-sample corpus included look-alikes (nine-digit numbers that are not SSNs, account-number-like values), with a held-out set so tuning could not overfit.'],['Blocked, not alerted','The customer’s engineer verified each prohibited transfer was actually stopped, not merely logged.'],['Scoped exceptions','Department heads could send approved data to approved destinations; the same user sending elsewhere was still blocked.'],['No theater','A justification prompt was never passed off as two-person approval.']],
+     find:[['False positives','Generic patterns over-matched: tighten with context and retest on the held-out set.'],['Missing approvals','Some permitted transfers lacked approval evidence: improve correlation and tighten exception governance.']],
+     tags:'PII classification · DLP Endpoint · DLP Discover · Incident Manager · ePO'}
+  ];
+  function pocHTML(i){
+    var c=POCS[i];if(!c)return null;
+    function li(rows,res){return rows.map(function(r){return '<li><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span>'+(res&&r[2]?'<em class="ok">'+esc(r[2])+'</em>':'')+'</li>'}).join('')}
+    var viz=c.viz.map(function(v){return '<div class="viz"><div class="vrow"><span class="mono mute">Before</span><div class="bar"><i data-w="'+v[1]+'"></i></div><b>'+esc(v[3])+'</b></div><div class="vrow"><span class="mono">After</span><div class="bar"><i class="a" data-w="'+v[2]+'"></i></div><b>'+esc(v[4])+'</b></div><p class="mono mute lab">'+esc(v[0])+'</p></div>'}).join('');
+    var html='<div class="sh-k mono mute">'+esc(c.k)+' · '+esc(c.who)+'</div><h3 class="sh-t">'+esc(c.t)+'</h3><p class="sh-s">'+esc(c.s)+'</p><div class="big-out">'+esc(c.big)+' · '+esc(c.bigl)+'</div>'+
+      '<div class="sh-h">Before and after</div>'+viz+
+      '<div class="sh-h">Pass/fail criteria, agreed before testing</div><ul class="list">'+li(c.crit,true)+'</ul>'+
+      '<div class="sh-h">How it ran · '+esc(c.scope)+'</div><ul class="list">'+li(c.run)+'</ul>'+
+      '<div class="sh-h">What I owned</div><ul class="list">'+li(c.own)+'</ul>'+
+      '<div class="sh-h">What the data told us</div><ul class="list">'+li(c.find)+'</ul>'+
+      '<div class="sh-h">Stack</div><p class="mono mute" style="font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;line-height:1.7">'+esc(c.tags)+'</p><p class="mono mute" style="margin-top:12px;font-size:11.5px">Customer name withheld.</p>'+
+      '<div class="acts"><button class="btn accent" type="button" data-intent="hire" data-msg="I read the POC write-up on your site and want to talk about running something similar: ">Run a POC like this with me →</button></div>';
+    return {html:html,m:null};
+  }
   function openFor(key){
     var p=key.split(':'),k=p[0],id=p[1],r=null;
-    if(k==='mind')r=mindHTML(+id);else if(k==='role')r=roleHTML(+id);else if(k==='case')r=caseHTML(+id);else if(k==='pillar')r=pillarHTML(id);else if(k==='cre')r=creHTML(id);
+    if(k==='mind')r=mindHTML(+id);else if(k==='role')r=roleHTML(+id);else if(k==='case')r=caseHTML(+id);else if(k==='poc')r=pocHTML(+id);else if(k==='pillar')r=pillarHTML(id);else if(k==='cre')r=creHTML(id);
     else if(k==='studio')r=genericHTML({k:'Creative incubator',status:'Open for collaboration',t:'The idea lab',s:'The robot asleep in the pod beside the Creative heading is the incubator: sketches, scripts, bits, and concepts start here before they turn into pieces. Pitch something and we can build it together.',inc:['Script and series concepts','Comedy and sketch development','Hosting and event formats','Visual and modeling collaborations'],intent:'creative',msg:'I have an idea I would like to incubate with you: ',cta:'Pitch a collaboration'});
     else if(k==='row')r=rowHTML(id);else if(k==='talk')r=talkHTML(id);else if(k==='cat')r=catHTML(id);
     if(r)openSheet(r.html,r.m);
