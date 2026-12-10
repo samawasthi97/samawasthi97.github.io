@@ -887,6 +887,7 @@ section{scroll-margin-top:64px}
       </div>
       <div class="verse" id="verse">
         <div class="v-top"><span class="mono mute">Verse of the day</span><span class="mono" id="vref"></span></div>
+        <p class="mono mute" id="vnature" title="Worked out in your browser from the moon's phase and the sun's position, using Indian sunrise as the reference. Panchang dates can differ by a day between regions." style="margin:-6px 0 0;font-size:11px;line-height:1.7;letter-spacing:.03em;text-transform:none"></p>
         <p class="sa" id="vsa" lang="sa"></p>
         <p class="tr mono" id="vtr"></p>
         <p class="mean" id="vmean"></p>
@@ -1950,8 +1951,58 @@ section{scroll-margin-top:64px}
     {r:'Brihadaranyaka Upanishad 1.3.28',sa:'असतो मा सद्गमय',tr:'asato mā sad gamaya',m:'Lead me from the unreal to the real, from darkness to light.'},
     {r:'Rig Veda 1.89.1',sa:'आ नो भद्राः क्रतवो यन्तु विश्वतः',tr:'ā no bhadrāḥ kratavo yantu viśvataḥ',m:'Let noble thoughts come to us from every side.'}
   ];
-  var day=Math.floor((Date.now()-new Date(new Date().getFullYear(),0,0))/864e5),vi=day%V.length;
-  function showV(anim){var v=V[vi];$('#vref').textContent=v.r;$('#vsa').textContent=v.sa;$('#vtr').textContent=v.tr;$('#vmean').textContent=v.m;
+  /* today's verse follows the character of the day: weekday ruler, lunar tithi, solstices and equinoxes, all computed in the browser */
+  [["karma","uplift","endure","asato","noble"]].forEach(function(K){K.forEach(function(k,i){if(V[i])V[i].k=k})});
+  [
+    ["gayatri","Rig Veda 3.62.10","ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्","oṃ bhūr bhuvaḥ svaḥ tat savitur vareṇyaṃ bhargo devasya dhīmahi dhiyo yo naḥ pracodayāt","We meditate on the radiant light of the divine Sun. May it awaken and guide our understanding."],
+    ["surya","Bhagavad Gita 15.12","यदादित्यगतं तेजो जगद्भासयतेऽखिलम् । यच्चन्द्रमसि यच्चाग्नौ तत्तेजो विद्धि मामकम् ॥","yad ādityagataṃ tejo jagad bhāsayate 'khilam | yac candramasi yac cāgnau tat tejo viddhi māmakam","The light of the sun that illumines the whole world, the light in the moon and in fire: know it to be one radiance."],
+    ["mrityunjaya","Rig Veda 7.59.12","ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥","oṃ tryambakaṃ yajāmahe sugandhiṃ puṣṭi-vardhanam | urvārukam iva bandhanān mṛtyor mukṣīya māmṛtāt","We honor the three-eyed one, fragrant and nourishing. Like a ripe fruit freed from its stem, may we be freed from the fear of death and held in what is deathless."],
+    ["karpura","Shiva prayer (traditional)","कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम् । सदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि ॥","karpūragauraṃ karuṇāvatāraṃ saṃsārasāraṃ bhujagendrahāram | sadā vasantaṃ hṛdayāravinde bhavaṃ bhavānīsahitaṃ namāmi","Pure as camphor, compassion itself, the essence of the world: I bow to the one who dwells always in the lotus of the heart."],
+    ["rise","Bhagavad Gita 2.3","क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते । क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥","klaibyaṃ mā sma gamaḥ pārtha naitat tvayy upapadyate | kṣudraṃ hṛdaya-daurbalyaṃ tyaktvottiṣṭha parantapa","Do not give in to weakness; it does not suit you. Shake off this small-heartedness and rise."],
+    ["mundaka","Mundaka Upanishad 3.2.4","नायमात्मा बलहीनेन लभ्यो न च प्रमादात्तपसो वाप्यलिङ्गात्","nāyam ātmā balahīnena labhyo na ca pramādāt tapaso vāpy aliṅgāt","The Self is not reached by the weak, by the careless, or by discipline without a clear aim."],
+    ["satya","Taittiriya Upanishad 1.11.1","सत्यं वद । धर्मं चर ।","satyaṃ vada | dharmaṃ cara","Speak what is true. Live by what is right."],
+    ["jnana","Bhagavad Gita 4.38","न हि ज्ञानेन सदृशं पवित्रमिह विद्यते","na hi jñānena sadṛśaṃ pavitram iha vidyate","Nothing in this world purifies like true knowledge."],
+    ["gurustotra","Guru Stotra (traditional)","गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः । गुरुः साक्षात् परं ब्रह्म तस्मै श्रीगुरवे नमः ॥","gurur brahmā gurur viṣṇuḥ gurur devo maheśvaraḥ | guruḥ sākṣāt paraṃ brahma tasmai śrī-gurave namaḥ","The teacher is Brahma, Vishnu and Shiva; the teacher is the supreme reality made visible. Bow to the one who shows you the way."],
+    ["devi","Devi Mahatmya (Devi Stuti)","या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता । नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥","yā devī sarvabhūteṣu śakti-rūpeṇa saṃsthitā | namas tasyai namas tasyai namas tasyai namo namaḥ","To the Goddess who lives in every being as power: I bow to her, again and again."],
+    ["matr","Taittiriya Upanishad 1.11.2","मातृदेवो भव । पितृदेवो भव । आचार्यदेवो भव ।","mātṛdevo bhava | pitṛdevo bhava | ācāryadevo bhava","Hold your mother as divine. Hold your father as divine. Hold your teacher as divine."],
+    ["tamaso","Brihadaranyaka Upanishad 1.3.28","तमसो मा ज्योतिर्गमय","tamaso mā jyotir gamaya","From darkness, lead me to light."],
+    ["purna","Isha Upanishad, invocation","पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते । पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥","pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate | pūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate","That is whole, this is whole. From wholeness comes wholeness; take wholeness from wholeness, and wholeness remains."],
+    ["yukta","Bhagavad Gita 6.17","युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥","yuktāhāra-vihārasya yukta-ceṣṭasya karmasu | yukta-svapnāvabodhasya yogo bhavati duḥkha-hā","For one who is balanced in eating and rest, in work, in sleep and waking, yoga ends sorrow."],
+    ["vakratunda","Ganesha prayer (traditional)","वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ । निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥","vakratuṇḍa mahākāya sūryakoṭisamaprabha | nirvighnaṃ kuru me deva sarvakāryeṣu sarvadā","O Ganesha, mighty and radiant as a million suns, remove the obstacles from all my work, always."],
+    ["samatva","Bhagavad Gita 2.48","योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥","yoga-sthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanañjaya | siddhy-asiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate","Act from a steady centre, let go of attachment, and stay even in success and failure. This evenness is what yoga means."],
+    ["tyaga","Bhagavad Gita 12.12","श्रेयो हि ज्ञानमभ्यासाज्ज्ञानाद्ध्यानं विशिष्यते । ध्यानात्कर्मफलत्यागस्त्यागाच्छान्तिरनन्तरम् ॥","śreyo hi jñānam abhyāsāj jñānād dhyānaṃ viśiṣyate | dhyānāt karma-phala-tyāgas tyāgāc chāntir anantaram","Knowledge beats mechanical practice, meditation beats knowledge, and letting go of the fruits of action beats meditation. From that letting go, peace follows at once."]
+  ].forEach(function(a){V.push({k:a[0],r:a[1],sa:a[2],tr:a[3],m:a[4]})});
+
+  function dayCharacter(now){
+    var rad=Math.PI/180,mod=function(a,n){return((a%n)+n)%n},J=function(ms){return ms/864e5+2440587.5};
+    var sunL=function(ms){var n=J(ms)-2451545,g=(357.528+0.9856003*n)*rad;return mod(280.460+0.9856474*n+1.915*Math.sin(g)+0.020*Math.sin(2*g),360)};
+    var moonL=function(ms){var T=(J(ms)-2451545)/36525,s=function(a,b){return Math.sin((a+b*T)*rad)};return mod(218.32+481267.881*T+6.29*s(135.0,477198.87)-1.27*s(259.3,-413335.36)+0.66*s(235.7,890534.22)+0.21*s(269.9,954397.74)-0.19*s(357.5,35999.05)-0.11*s(186.5,966404.03),360)};
+    var tt=function(ms){return Math.floor(mod(moonL(ms)-sunL(ms),360)/12)+1};
+    var Y=now.getFullYear(),M=now.getMonth(),D=now.getDate(),base=Date.UTC(Y,M,D);
+    /* tithi (one of 30 lunar days) sampled at Indian sunrise, midday and evening of the calendar date, so dates line up with Indian panchangs */
+    var sr=tt(base+36e5),md=tt(base+6.5*36e5),nt=tt(base+14.5*36e5);
+    var anyOf=function(a,s){return a.some(function(t){return s.indexOf(t)>-1})};
+    var wd=now.getDay(),wax=md<=15;
+    var a=new Date(Y,M,D).getTime(),b=new Date(Y,M,D+1).getTime(),la=sunL(a),lb=sunL(b),ay=23.853+(Y-2000)*0.01397,sa=mod(la-ay,360),sb=mod(lb-ay,360),sp=null;
+    if(Math.floor(la/90)!==Math.floor(lb/90)){sp=[["March equinox: day and night in balance","samatva"],["June solstice: the sun at its highest","surya"],["September equinox: day and night in balance","samatva"],["December solstice: the longest night, after which the light returns","tamaso"]][Math.floor(lb/90)]}
+    else if(Math.floor(sa/30)===8&&Math.floor(sb/30)===9)sp=["Makar Sankranti: the sun turns north","gayatri"];
+    else if(anyOf([sr,md,nt],[30]))sp=["Amavasya: new moon, the darkest night","tamaso",1];
+    else if(anyOf([sr,md,nt],[15]))sp=["Purnima: full moon, wholeness at its peak","purna",1];
+    else if(anyOf([sr,md],[11,26]))sp=["Ekadashi: a day of fasting and turning inward","yukta"];
+    else if(anyOf([nt],[13,28]))sp=["Pradosh: Shiva's twilight","karpura"];
+    else if(anyOf([sr,md],[12,27]))sp=["Dwadashi: the day to break the fast and let go","tyaga"];
+    else if(anyOf([md],[4,19]))sp=["Chaturthi: Ganesha's tithi, for clearing obstacles","vakratunda"];
+    else if(anyOf([md,nt],[8,23]))sp=["Ashtami: the Devi's tithi, for strength","devi"];
+    var DAYS=[["Sunday","Surya's day: light, vitality, clarity","gayatri","surya"],["Monday","Soma's day: the mind, the moon, Shiva","mrityunjaya","karpura"],["Tuesday","Mangala's day: courage and discipline","rise","mundaka"],["Wednesday","Budha's day: intellect, speech, learning","noble","satya"],["Thursday","Guru's day: wisdom and teachers","jnana","gurustotra"],["Friday","Shukra's day: the Devi, grace, abundance","devi","matr"],["Saturday","Shani's day: karma, endurance, equanimity","karma","endure"]];
+    var TN=["Pratipada","Dwitiya","Tritiya","Chaturthi","Panchami","Shashthi","Saptami","Ashtami","Navami","Dashami","Ekadashi","Dwadashi","Trayodashi","Chaturdashi","Purnima"];
+    var d=DAYS[wd],moon=(md<=15?"Shukla ":"Krishna ")+(md===30?"Amavasya":TN[(md-1)%15])+" · "+(wax?"waxing":"waning")+" moon";
+    return {key:sp?sp[1]:d[wax?2:3],html:(sp?'<b style="color:var(--green-ink,#0f7a4c);font-weight:600">'+sp[0]+"</b><br>":"")+d[0]+" · "+d[1]+((sp&&sp[2])?"":"<br>"+moon)};
+  }
+  var day=Math.floor((Date.now()-new Date(new Date().getFullYear(),0,0))/864e5),vi=day%V.length,todayIdx=vi,natureHTML="";
+  try{var dc=dayCharacter(new Date());for(var q=0;q<V.length;q++){if(V[q].k===dc.key){vi=todayIdx=q;natureHTML=dc.html;break}}}catch(e){}
+  function paintNature(){var el=$('#vnature');if(!el)return;if(!natureHTML){el.textContent="";return}
+    if(vi===todayIdx){el.innerHTML=natureHTML}else{el.textContent="More from the collection · today's verse is "+V[todayIdx].r}}
+  function showV(anim){var v=V[vi];paintNature();$('#vref').textContent=v.r;$('#vsa').textContent=v.sa;$('#vtr').textContent=v.tr;$('#vmean').textContent=v.m;
     if(anim&&!reduce){var el=$('#verse');el.classList.remove('v-fade');void el.offsetWidth;el.classList.add('v-fade')}}
   if($('#verse')){showV(false);$('#vnext').addEventListener('click',function(){vi=(vi+1)%V.length;showV(true)})}
 
