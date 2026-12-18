@@ -114,12 +114,38 @@ jobs:
                           found.append(h)
               return found
 
+          RULES = [
+              ("Telecom & satellite", r"satellite|\bleo\b|\b5g\b|backhaul|telecom|cellular|latency|\brtt\b"),
+              ("AI security", r"\bai\b|agent|\bllm|\brag\b|prompt|copilot|\bmcp\b|autonomous"),
+              ("Identity", r"identity|credential|authenticat|zero trust|session|token|entitlement|privileged"),
+              ("Network security", r"network|\bdns\b|\bbgp\b|firewall|ngfw|ddos|\bwan\b|segmentation"),
+              ("Data security", r"\bdata\b|dspm|\bdlp\b|encrypt|privacy|exfiltrat"),
+              ("Cloud security", r"cloud|kubernetes|container|ci/cd|supply chain|saas|iaas|workload|devsecops"),
+              ("Security operations", r"\bsoc\b|siem|incident|alert|detection|telemetry|purple team|remediation|vulnerab|patch"),
+              ("Threat intelligence", r"threat|exploit|adversar|attacker|ransomware|malware"),
+              ("Quantum & crypto", r"quantum|cryptograph|\bpki\b"),
+              ("Fintech & payments", r"payment|banking|fintech|tokeniz|financial"),
+              ("Governance", r"governance|compliance|policy|regulat|audit|accountab"),
+              ("Education", r"k-12|school|education|minors|students"),
+              ("Infrastructure", r"data center|infrastructure"),
+              ("Strategy", r"strategy|gtm|go-to-market|economic|roi\b|market|forecast|executive|leadership|operating model|pricing|business"),
+          ]
+          
+          def classify(text):
+              t = text.lower()
+              tags = [name for name, pat in RULES if re.search(pat, t)]
+              return tags[:2] or ["Strategy"]
+          
           listed = [l.strip() for l in open("linkedin-articles.txt")] if os.path.exists("linkedin-articles.txt") else []
           urls = listed + discover()
           if True:
               have = {norm(x["u"]) for x in data["linkedin"]}
+              new_items = []
               for line in urls:
-                  url = line.strip()
+                  raw = line.strip()
+                  url, _, hint = raw.partition(" | ")
+                  url = url.strip()
+                  hint = hint.strip()
                   if not url or url.startswith("#") or norm(url) in have:
                       continue
                   title = desc = img = d = ""
@@ -131,13 +157,33 @@ jobs:
                       d = (meta(page, "article:published_time") or "")[:10]
                   except Exception as e:
                       print("LinkedIn fetch blocked for", url, e)
+                  if hint:
+                      title = hint
                   if not title:
                       slug = norm(url).rsplit("/", 1)[-1]
                       slug = re.sub(r"-saksham-awasthi(-[a-z0-9]{4,6})?$|-awasthi(-[a-z0-9]{4,6})?$|-[a-z0-9]{5}$", "", slug, count=1)
                       title = slug.replace("-", " ").strip().capitalize()
                   title = re.sub(r"\s*\|\s*LinkedIn\s*$", "", title)
-                  data["linkedin"].append({"t": title, "u": url, "d": d, "rt": "", "g": ["Latest"], "s": desc[:220], "img": img})
+                  new_items.append({"t": title, "u": url, "d": d, "rt": "", "g": classify(title + " " + desc), "s": desc[:220], "img": img})
                   have.add(norm(url))
+              data["linkedin"] = new_items + data["linkedin"]
+              import time
+              tries = 0
+              for e in data["linkedin"]:
+                  if not e.get("img") and not e.get("s") and tries < 8:
+                      tries += 1
+                      try:
+                          time.sleep(2)
+                          pg = get(e["u"])
+                          t2 = re.sub(r"\s*\|\s*LinkedIn\s*$", "", meta(pg, "og:title"))
+                          if t2:
+                              e["t"] = t2
+                              e["s"] = meta(pg, "og:description")[:220]
+                              e["img"] = meta(pg, "og:image")
+                      except Exception:
+                          pass
+                  if not e.get("g") or e["g"] == ["Latest"]:
+                      e["g"] = classify(e["t"] + " " + e.get("s", ""))
               print("linkedin entries:", len(data["linkedin"]))
 
           json.dump(data, open(path, "w"), indent=1, ensure_ascii=False)
