@@ -359,11 +359,11 @@
     "AI security",
     "Data security"
    ],
-   "s": "",
-   "img": ""
+   "s": "Consider a standard enterprise workflow: a financial services firm deploys an internal AI assistant to help relationship managers query accounts, summarize correspondence, and draft communications via Retrieval-Augmented",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHjAwT1F8Xwrg/article-cover_image-shrink_720_1280/B56aE.O0pOGkAQ-/0/1792045435699?e=2147483647&v=beta&t=_A55ZbEUySSA1BzgwkL1kEfeDmmCNfvTJ7TZpVagpWM"
   },
   {
-   "t": "Death deterministic cloud security your ai agent",
+   "t": "The Death of Deterministic Cloud Security: Your AI Agent Is Not an Application",
    "u": "https://www.linkedin.com/pulse/death-deterministic-cloud-security-your-ai-agent-saksham-awasthi-zuyec",
    "d": "",
    "rt": "",
@@ -371,11 +371,11 @@
     "AI security",
     "Cloud security"
    ],
-   "s": "",
-   "img": ""
+   "s": "Software’s mechanical obedience may ultimately lead to a Pandora’s box of programmatic hijacking. Code breaks, contains bugs, and falls victim to credential theft, API abuse, or supply-chain exploits.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQH0Do-QiObDXA/article-cover_image-shrink_720_1280/B56aETuzMfJ4AQ-/0/1791332398083?e=2147483647&v=beta&t=geTv8Uwo9rI_LXcv3iIlZiNZADQuQCnlM7IXOt6HiYM"
   },
   {
-   "t": "How poisoned tools apis agent supply chains turn identity",
+   "t": "How Poisoned Tools, APIs, and Agent Supply Chains Turn Identity Into Execution Risk",
    "u": "https://www.linkedin.com/pulse/how-poisoned-tools-apis-agent-supply-chains-turn-identity-awasthi-7gorc",
    "d": "",
    "rt": "",
@@ -383,33 +383,33 @@
     "AI security",
     "Identity"
    ],
-   "s": "",
-   "img": ""
+   "s": "An emerging security problem around AI agents is currently being framed with vocabulary too small for the scope of the threat. We continue to default to the term prompt injection.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQF4a5buwaCubQ/article-cover_image-shrink_720_1280/B56aENS.maKYAU-/0/1791224441532?e=2147483647&v=beta&t=tPKWofEPZ-alOFZko0eByZ8D3WN5CD1dz03ig-h-tVc"
   },
   {
-   "t": "Cutting through alert fatigue",
+   "t": "Cutting Through Alert Fatigue",
    "u": "https://www.linkedin.com/pulse/cutting-through-alert-fatigue-saksham-awasthi-n6zqc",
    "d": "",
    "rt": "",
    "g": [
     "Security operations"
    ],
-   "s": "",
-   "img": ""
+   "s": "Modern cybersecurity has a quiet failure mode. Dashboards stay green, scanners run nonstop, and SOCs consume a constant firehose of data.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQE0WqKEXUgMbQ/article-cover_image-shrink_720_1280/B56aENAU9oKQAY-/0/1791219552347?e=2147483647&v=beta&t=2sK0ecU4qAa_KhzW2olBhrpwGE0Nw_rqtyud70kc7LA"
   },
   {
-   "t": "Your rag pipeline trust boundary hardening enterprise",
+   "t": "Your RAG Pipeline Is a Trust Boundary: Hardening Enterprise Retrieval Against Indirect Prompt Injection",
    "u": "https://www.linkedin.com/pulse/your-rag-pipeline-trust-boundary-hardening-enterprise-saksham-awasthi-ihfjc",
    "d": "",
    "rt": "",
    "g": [
     "AI security"
    ],
-   "s": "",
-   "img": ""
+   "s": "At 02:13, the security dashboard reflects total nominal operation. There are no active malware alerts, impossible travel anomalies, suspicious PowerShell execution trees, non-standard database logins, endpoint detection ",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQG_v6nvdM_gYw/article-cover_image-shrink_720_1280/B56aDzin6aJwAU-/0/1790792335285?e=2147483647&v=beta&t=ZTQniLtRCGkgk4VPASy28a4DX5GrtJHkyqB5IH9-830"
   },
   {
-   "t": "Security data contract solving soc telemetry cost crisis",
+   "t": "The Security Data Contract: Solving the SOC Telemetry Cost & Visibility Crisis",
    "u": "https://www.linkedin.com/pulse/security-data-contract-solving-soc-telemetry-cost-crisis-awasthi-gpf5c",
    "d": "",
    "rt": "",
@@ -417,11 +417,11 @@
     "Data security",
     "Security operations"
    ],
-   "s": "",
-   "img": ""
+   "s": "There is an insidious class of security failure that never triggers an alarm. No ransomware note appears.",
+   "img": "https://media.licdn.com/dms/image/v2/D4E12AQEMXY2WD_tf7A/article-cover_image-shrink_720_1280/B4EaDRoS7rHAAU-/0/1790223396874?e=2147483647&v=beta&t=JjvynmkvUj6m9Uv0u5nCxqPUOBAb6YEJftAwVR3d_Mg"
   },
   {
-   "t": "Threat modeling machine identities securing workloads",
+   "t": "Threat Modeling Machine Identities: Securing Workloads, Tokens, and AI Agents",
    "u": "https://www.linkedin.com/pulse/threat-modeling-machine-identities-securing-workloads-saksham-awasthi-3kbme",
    "d": "",
    "rt": "",
@@ -429,19 +429,19 @@
     "Cloud security",
     "Threat intelligence"
    ],
-   "s": "",
-   "img": ""
+   "s": "Securing the perimeter requires continuous discovery, explicit privilege scope, and automated enforcement, not just a secrets vault. Industry implementation suffered from a fatal assumption.",
+   "img": "https://media.licdn.com/dms/image/v2/D4E12AQGh5Gy5Q1n0xQ/article-cover_image-shrink_720_1280/B4EaDGE_HMIYAU-/0/1790029591291?e=2147483647&v=beta&t=1mLGhQvq50eInMdzDbouFF1HJg4U62VoquWsPu5iyi8"
   },
   {
-   "t": "14 day enterprise data security assessment playbook shadow",
+   "t": "14-Day Enterprise Data Security Assessment Playbook: Quantifying the Shadow Risk of M&A",
    "u": "https://www.linkedin.com/pulse/14-day-enterprise-data-security-assessment-playbook-shadow-awasthi-nzcxc",
    "d": "",
    "rt": "",
    "g": [
     "Data security"
    ],
-   "s": "",
-   "img": ""
+   "s": "Acquisitions inherit implicit trust, not isolated networks. Organizations take on unmanaged identities, legacy service accounts, unreviewed OAuth grants, decaying access controls, abandoned cloud storage, nested Active D",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFq1z5OWL1uzQ/article-cover_image-shrink_720_1280/B56aCn89ZHHIAQ-/0/1789524170533?e=2147483647&v=beta&t=1CUJEq8d4Udt8WWwJUeZUBbs7QUdqxvqe3Gac4-ZoVw"
   },
   {
    "t": "Anatomy machine breach how audit saas to iaas",
