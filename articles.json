@@ -1,12 +1,45 @@
 {
  "linkedin": [
   {
+   "t": "Who Sells to the Machine? Enterprise GTM When AI Agents Evaluate Software",
+   "u": "https://www.linkedin.com/pulse/who-sells-machine-enterprise-gtm-when-ai-agents-evaluate-sam-awasthi-veisc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Strategy"
+   ],
+   "s": "What happens when your first technical buyer is no longer human? Inside a $50 billion enterprise, an autonomous procurement agent is assembling a shortlist of identity governance vendors. Grounded in the company's live a",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHJ-T25Qrc_9w/article-cover_image-shrink_720_1280/B56aI9EvOXG4AQ-/0/1796320982335?e=2147483647&v=beta&t=o5_uEzAprKEL-2_6uzeoFEYPHRRq_3PnZ9rh8ogwm_Q"
+  },
+  {
+   "t": "The Exception Economy: Automation Leaves Humans the Hardest Work",
+   "u": "https://www.linkedin.com/pulse/exception-economy-automation-leaves-humans-hardest-work-sam-awasthi-rxgoc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Strategy"
+   ],
+   "s": "The invisible operational consequences of automating everything except the edge cases. In an AI-native enterprise, the most consequential employee is the person responsible for the 5% of transactions automation cannot re",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEUuikc8H1BfA/article-cover_image-shrink_720_1280/B56aI9D59BJoAQ-/0/1796320763953?e=2147483647&v=beta&t=g1NIalF971-sDM-Y7K3-ZI3rnOzHxQzVGo-dLxkc1JI"
+  },
+  {
+   "t": "When AI Works, Who Gets Paid?",
+   "u": "https://www.linkedin.com/pulse/when-ai-works-who-gets-paid-sam-awasthi-h88bc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "Strategy"
+   ],
+   "s": "The missing measurement layer behind outcome-based enterprise software. An enterprise deploys an AI customer service agent.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGWQhp4SbLIew/article-cover_image-shrink_720_1280/B56aI9CYE6KQAQ-/0/1796320363092?e=2147483647&v=beta&t=7huZHTubhmhZhKwgBYMMHGWqV5XnSJqJmjBdJu60SHA"
+  },
+  {
    "t": "The Forward Deployed Engineering Bubble",
    "u": "https://www.linkedin.com/pulse/forward-deployed-engineering-bubble-sam-awasthi-bozbc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Strategy"
    ],
    "s": "The economic and architectural limits of tech's hottest operating model, and how to build a deployment engine that compounds value instead of consuming it. Imagine sitting in the boardroom of an enterprise AI vendor in l",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQGdScy-A2QyWA/article-cover_image-shrink_720_1280/B56aI8.pDQJoAQ-/0/1796319384001?e=2147483647&v=beta&t=Dh_W0wSTCMkqvl81hO0p_5ueOBOU1xmhgqg4mJ5Hp3M"
@@ -17,7 +50,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Telecom & satellite",
+    "Strategy"
    ],
    "s": "Why the most economical network is not always the one with the lowest bandwidth price, and how to identify the financial crossover points where satellite connectivity becomes the better infrastructure investment. A telec",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQFy7BrfBf4Qtw/article-cover_image-shrink_720_1280/B56aIQWbu_KoAQ-/0/1795570646232?e=2147483647&v=beta&t=ImW60U_ATUPd5Yp4RAYsZOnz5hvhwAbOdYYSs8S8YE8"
@@ -28,7 +62,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Telecom & satellite",
+    "Infrastructure"
    ],
    "s": "Why transport availability does not guarantee radio availability, how clock errors propagate through hybrid networks, and a practical framework for engineering synchronization survivability. A cellular tower can have com",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEiASBgZuVC8A/article-cover_image-shrink_720_1280/B56aIQWWbXKUAQ-/0/1795570624455?e=2147483647&v=beta&t=EqiFCPprGwBTQV0-Ea7SjGrxmCjw2uusrmzYKzB8CiA"
@@ -39,7 +74,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Telecom & satellite",
+    "Infrastructure"
    ],
    "s": "How tail latency, transport behavior, network scheduling, and application-level service objectives should redefine the way we engineer and purchase satellite connectivity. A network can maintain 99.",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQGvDTckujUUzw/article-cover_image-shrink_720_1280/B56aIQWS5FGUAQ-/0/1795570610027?e=2147483647&v=beta&t=wXi0iHsOF2e7JfxmHdIiUxNnZM8i-QHrR1AZupa_aF8"
@@ -50,7 +86,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Telecom & satellite",
+    "Network security"
    ],
    "s": "Why the next generation of hybrid connectivity must optimize for application survival, not merely network availability. Availability Is Not Usability A wide area network can report every interface up, every routing adjac",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQH6NPujgRuYbQ/article-cover_image-shrink_720_1280/B56aIQWP70KUAQ-/0/1795570597869?e=2147483647&v=beta&t=wAVB26cWZM-5bB4vYFp_dqmok4lyhAlsEIvMqsIHDmo"
@@ -61,7 +98,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Telecom & satellite"
    ],
    "s": "Why the next frontier in satellite-cellular convergence is not simply extending coverage, but preserving predictable network behavior over an inherently unpredictable transport underlay. A cellular site can boast pristin",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQH7xezFFEl12w/article-cover_image-shrink_720_1280/B56aIQWNT9IwAY-/0/1795570587174?e=2147483647&v=beta&t=ukbHUmPmcmOIGccm-DW21qQKLmHTXeXBGLMLzha3yV8"
@@ -72,7 +109,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Cloud security",
+    "Threat intelligence"
    ],
    "s": "Most organizations invest heavily in preventing attackers from obtaining credentials. Far fewer deliberately engineer what happens when an adversary goes looking for credentials they were never supposed to find.",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQHH_Ru-qFJfTQ/article-cover_image-shrink_720_1280/B56aG9i7iZJoAQ-/0/1794181413244?e=2147483647&v=beta&t=KYokI2jTzEuzLZn1Ex2fr3sImgXdj5z430VUg6bOO6Q"
@@ -83,7 +121,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity",
+    "AI security"
    ],
    "s": "Many financial services platforms process millions of daily API requests with mature infrastructure—TLS encryption, OAuth 2.0, JWT validation, API gateways, Web Application Firewalls (WAFs), rate limiting, and SIEM monit",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQHZC-pYfmmLyQ/article-cover_image-shrink_720_1280/B56aG9g7hLHgAQ-/0/1794180888933?e=2147483647&v=beta&t=hO0i9g2sU1VyR17VruVoW7y4lx724VCeFpfZA5ymAA8"
@@ -94,7 +133,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Security operations"
    ],
    "s": "Introduction A firewall reports an allowed DNS transaction. A SIEM records a successful connection to an approved resolver.",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEJMcrG1jXPGg/article-cover_image-shrink_720_1280/B56aG9f2CVJEAQ-/0/1794180604304?e=2147483647&v=beta&t=kVFRzQvKk79esFnrz0exL_rUEdtIk85ow-RIUPWXC80"
@@ -105,7 +144,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Threat intelligence",
+    "Security operations"
    ],
    "s": "The Vulnerability Nobody Wanted to Patch Many times, two vulnerabilities compete for the same emergency maintenance window. The first carries a CVSS score of 9.",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEZhmVqVFws1Q/article-cover_image-shrink_720_1280/B56aG9cIWoH4AQ-/0/1794179630750?e=2147483647&v=beta&t=h0Q-OQK3WXHa-HI88b_XjzLB3A2ZWmAoJExNlc4rPdQ"
@@ -116,7 +156,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Cloud security"
    ],
    "s": "The Software Can Be Authentic and Still Be Malicious Normally, a malicious software package that passes its vulnerability scan carries valid cryptographic provenance, originates from a legitimate GitHub repository, and w",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQFzjq0_CS5yeg/article-cover_image-shrink_720_1280/B56aG9TBtxKkAQ-/0/1794177244260?e=2147483647&v=beta&t=E0BagUbWETXhzk95G4gdKy43l_8FMglhhceoLpE2w88"
@@ -127,7 +167,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Security operations",
+    "Threat intelligence"
    ],
    "s": "Consider an ordinary Tuesday in an enterprise environment. At 9:00 AM, endpoint engineering deploys an updated EDR policy.",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQH6x8Kgk4ybPA/article-cover_image-shrink_720_1280/B56aG0Lnl3LMAQ-/0/1794024307287?e=2147483647&v=beta&t=YE8cu4FGb_qblKyuLta3UR0nCyReScpSOmq6yabVlqw"
@@ -138,7 +179,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Strategy",
+    "Governance"
    ],
    "s": "Consider two enterprise cybersecurity programs. Organization A operates a mature stack, processes millions of events, maintains 97% endpoint coverage, meets 94% of patching SLAs, and achieves a 40% year-over-year reducti",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEBNoLs1a6lig/article-cover_image-shrink_720_1280/B56aG0Kbz6LAAQ-/0/1794023996924?e=2147483647&v=beta&t=BgURQGaeMtZM_pWIsO9GJ-HOYjSy8Bo0hHTZ9Vy_yaQ"
@@ -149,7 +191,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Governance",
+    "Cloud security"
    ],
    "s": "An organization can spend eighteen months drafting comprehensive security policies, six months on executive approvals, and millions on governance processes, only to discover that a developer can provision an unrestricted",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEDCKU-FW7LRA/article-cover_image-shrink_720_1280/B56aG0JQZJIwAQ-/0/1794023688013?e=2147483647&v=beta&t=3rQCkUJI9o8DbGYiIt1w7mkM-FGJMUd5D4gcOp2EDT4"
@@ -160,7 +203,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Strategy",
+    "Cloud security"
    ],
    "s": "The typical mature enterprise operates across three cloud providers, two on-premises data centers, 15,000 endpoints, hundreds of SaaS applications, and a distributed workforce. Its security stack is robust: Microsoft Ent",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQFGfDhsMiP_qw/article-cover_image-shrink_720_1280/B56aG0IRtgKAAQ-/0/1794023431282?e=2147483647&v=beta&t=paAhhnzxHQ6D7GwdUaq0xvXSdupKeJUxwHfO8UybjHM"
@@ -171,7 +215,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Network security"
    ],
    "s": "You Cannot Secure Traffic That Never Reaches You Imagine an enterprise with a mature cybersecurity program. Its endpoints are hardened, its firewalls are segmented, its identity infrastructure enforces phishing-resistant",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEi4PaTInDO4w/article-cover_image-shrink_720_1280/B56aG0HZWHGUAQ-/0/1794023200381?e=2147483647&v=beta&t=oIl54-TprI9pkqiLjHTIsPqbm5KVnBW0UpuXn5KSoNk"
@@ -182,7 +226,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Governance"
    ],
    "s": "An engineer asks an AI coding assistant to fix a failing authentication test. Twenty minutes later, a cloud credential has been accessed, an unexpected infrastructure API call has occurred, and a dataset has been transfe",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEIzdeSwsMeHA/article-cover_image-shrink_720_1280/B56aGAU.LrG4AQ-/0/1793154343925?e=2147483647&v=beta&t=1kMGJbhiNk8q78nhMkh8IEgI0Q1ma6X72UQOCcnvqr4"
@@ -193,7 +238,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Governance"
    ],
    "s": "The next consequential security failure will likely involve zero stolen credentials, malicious code, or external threat actors. Instead, it will feature a fully authenticated AI agent executing entirely legitimate permis",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQGDCmpc9EoBJA/article-cover_image-shrink_720_1280/B56aGATDdRKAAQ-/0/1793153841251?e=2147483647&v=beta&t=aJ0YfuNpjB7r24ETvoAHo1M1cpGnyjurrVfpXLgKwT8"
@@ -204,106 +250,114 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Security operations",
+    "Strategy"
    ],
    "s": "The Remediation Bottleneck Modern cybersecurity has grown remarkably comfortable with a peculiar inefficiency. Enterprises spend millions building sophisticated stacks that monitor endpoints, scan applications, inventory",
    "img": "https://media.licdn.com/dms/image/v2/D5612AQEyfYSaGhw8ww/article-cover_image-shrink_720_1280/B56aGARwDKKIAQ-/0/1793153499717?e=2147483647&v=beta&t=tb4WckQroA_gjLV_TWwhaihnAlWGMpyiKjsJNUWWFNo"
   },
   {
-   "t": "Testing security vendor promises 12 ways expose gaps ai sam",
+   "t": "Testing the Security Vendor Promises: 12 Ways to Expose the Gaps in AI Security",
    "u": "https://www.linkedin.com/pulse/testing-security-vendor-promises-12-ways-expose-gaps-ai-sam-awasthi-ymc1c",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Strategy"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Ai security blind spot why your inventory failing sam",
+   "t": "The AI Security Blind Spot: Why Your AI Inventory Is Failing Your Enterprise",
    "u": "https://www.linkedin.com/pulse/ai-security-blind-spot-why-your-inventory-failing-sam-awasthi-r6jvc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Governance"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Shape autonomous risk re engineering application security sam",
+   "t": "The Shape of Autonomous Risk: Re-engineering Application Security for MCP and AI Agents",
    "u": "https://www.linkedin.com/pulse/shape-autonomous-risk-re-engineering-application-security-sam-awasthi-1wqzc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Workload centric zero trust why multi cloud fails without sam",
+   "t": "Workload-Centric Zero Trust: Why Multi-Cloud Microsegmentation Fails Without Cryptographic Identity",
    "u": "https://www.linkedin.com/pulse/workload-centric-zero-trust-why-multi-cloud-fails-without-sam-awasthi-rnpuc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity",
+    "Cloud security"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Post authentication blind spot securing sessions against sam",
+   "t": "The Post-Authentication Blind Spot: Securing Sessions Against AiTM and Token Replay",
    "u": "https://www.linkedin.com/pulse/post-authentication-blind-spot-securing-sessions-against-sam-awasthi-an8vc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Engineering defensible ai security evaluations why teams sam",
+   "t": "Engineering Defensible AI Security Evaluations: Why Enterprise AI Security Teams Fail and How to Fix Them",
    "u": "https://www.linkedin.com/pulse/engineering-defensible-ai-security-evaluations-why-teams-sam-awasthi-vgwac",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Governance"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Delegation gap governing ai agentic execution sam",
+   "t": "The Delegation Gap: Governing AI Agentic Execution",
    "u": "https://www.linkedin.com/pulse/delegation-gap-governing-ai-agentic-execution-sam-awasthi-bddkc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Governance"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Reversibility engineering governing consequences ai sam",
+   "t": "Reversibility Engineering: Governing the Consequences of Autonomous AI",
    "u": "https://www.linkedin.com/pulse/reversibility-engineering-governing-consequences-ai-sam-awasthi-rizrc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Governance"
    ],
    "s": "",
    "img": ""
   },
   {
-   "t": "Hardening enterprise rag architectures architectural control",
+   "t": "Hardening Enterprise RAG Architectures: The Architectural Mechanics of Authority and Control",
    "u": "https://www.linkedin.com/pulse/hardening-enterprise-rag-architectures-architectural-control-awasthi-6vzfc",
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Data security"
    ],
    "s": "",
    "img": ""
@@ -670,39 +724,6 @@
    ],
    "s": "",
    "img": ""
-  },
-  {
-   "t": "When AI Works, Who Gets Paid?",
-   "u": "https://www.linkedin.com/pulse/when-ai-works-who-gets-paid-sam-awasthi-h88bc",
-   "d": "",
-   "rt": "",
-   "g": [
-    "Latest"
-   ],
-   "s": "The missing measurement layer behind outcome-based enterprise software. An enterprise deploys an AI customer service agent.",
-   "img": "https://media.licdn.com/dms/image/v2/D5612AQGWQhp4SbLIew/article-cover_image-shrink_720_1280/B56aI9CYE6KQAQ-/0/1796320363092?e=2147483647&v=beta&t=7huZHTubhmhZhKwgBYMMHGWqV5XnSJqJmjBdJu60SHA"
-  },
-  {
-   "t": "The Exception Economy: Automation Leaves Humans the Hardest Work",
-   "u": "https://www.linkedin.com/pulse/exception-economy-automation-leaves-humans-hardest-work-sam-awasthi-rxgoc",
-   "d": "",
-   "rt": "",
-   "g": [
-    "Latest"
-   ],
-   "s": "The invisible operational consequences of automating everything except the edge cases. In an AI-native enterprise, the most consequential employee is the person responsible for the 5% of transactions automation cannot re",
-   "img": "https://media.licdn.com/dms/image/v2/D5612AQEUuikc8H1BfA/article-cover_image-shrink_720_1280/B56aI9D59BJoAQ-/0/1796320763953?e=2147483647&v=beta&t=g1NIalF971-sDM-Y7K3-ZI3rnOzHxQzVGo-dLxkc1JI"
-  },
-  {
-   "t": "Who Sells to the Machine? Enterprise GTM When AI Agents Evaluate Software",
-   "u": "https://www.linkedin.com/pulse/who-sells-machine-enterprise-gtm-when-ai-agents-evaluate-sam-awasthi-veisc",
-   "d": "",
-   "rt": "",
-   "g": [
-    "Latest"
-   ],
-   "s": "What happens when your first technical buyer is no longer human? Inside a $50 billion enterprise, an autonomous procurement agent is assembling a shortlist of identity governance vendors. Grounded in the company's live a",
-   "img": "https://media.licdn.com/dms/image/v2/D5612AQHJ-T25Qrc_9w/article-cover_image-shrink_720_1280/B56aI9EvOXG4AQ-/0/1796320982335?e=2147483647&v=beta&t=o5_uEzAprKEL-2_6uzeoFEYPHRRq_3PnZ9rh8ogwm_Q"
   }
  ],
  "medium": [
