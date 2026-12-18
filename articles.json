@@ -265,8 +265,8 @@
     "AI security",
     "Strategy"
    ],
-   "s": "",
-   "img": ""
+   "s": "A Product Demonstration Is Not Evidence of Protection Consider two security vendors sitting across from the same CISO. The first demonstrates a polished dashboard displaying 4,000 discovered AI applications, 800 connecte",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFspIz7qfiU1A/article-cover_image-shrink_720_1280/B56aGAQSAJI8AQ-/0/1793153114371?e=2147483647&v=beta&t=qesZ7-bmtEDvq3EYt-513TRquyoaaJkVmq2PsSXHqrg"
   },
   {
    "t": "The AI Security Blind Spot: Why Your AI Inventory Is Failing Your Enterprise",
@@ -277,8 +277,8 @@
     "AI security",
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "On paper, the enterprise checked every compliance and security box: sanctioned AI platforms cataloged, traffic filtered through secure web gateways, unsanctioned SaaS pinned down by CASBs, DLP policies strictly enforced,",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEd-6lfgvO6Ag/article-cover_image-shrink_720_1280/B56aGAN2PEHcAQ-/0/1793152476442?e=2147483647&v=beta&t=P-UVKIncTbYWJtiWVaU98QrI5yh2qkDpRvdhYljXwT8"
   },
   {
    "t": "The Shape of Autonomous Risk: Re-engineering Application Security for MCP and AI Agents",
@@ -288,8 +288,8 @@
    "g": [
     "AI security"
    ],
-   "s": "",
-   "img": ""
+   "s": "The Vulnerability Was Found. The Risk Wasn't Understood.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHTGj7CLYxyUA/article-cover_image-shrink_720_1280/B56aFGi_MyHEAQ-/0/1792184939584?e=2147483647&v=beta&t=YkVEWpCQR3rRXkyiCc7K7BfBJvP1QiqDAZUcpV4C9Eg"
   },
   {
    "t": "Workload-Centric Zero Trust: Why Multi-Cloud Microsegmentation Fails Without Cryptographic Identity",
@@ -300,8 +300,8 @@
     "Identity",
     "Cloud security"
    ],
-   "s": "",
-   "img": ""
+   "s": "The Network Is No Longer a Trust Boundary Every day, a seemingly harmless reporting pod or legacy integration endpoint is quietly compromised inside a cluster. The initial impact may appear contained.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHgTiSouWn8gg/article-cover_image-shrink_720_1280/B56aE.UP3_G4AQ-/0/1792046857984?e=2147483647&v=beta&t=FsS7BctzsStnacwGKwdVORyKnM-L-gwANLe8riEFZVU"
   },
   {
    "t": "The Post-Authentication Blind Spot: Securing Sessions Against AiTM and Token Replay",
@@ -311,8 +311,8 @@
    "g": [
     "Identity"
    ],
-   "s": "",
-   "img": ""
+   "s": "The Attacker Doesn't Need Your Password If Your Browser Has Already Authenticated Picture an enterprise where the security team has spent two years modernizing identity infrastructure: Microsoft Entra ID replaces a fragm",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGucWZCco2Ymw/article-cover_image-shrink_720_1280/B56aE.SYPHHkAQ-/0/1792046367952?e=2147483647&v=beta&t=GUftU4iR_qxBXdqSsuLd7R4O--CZ6yC0ltuWOHWEodg"
   },
   {
    "t": "Engineering Defensible AI Security Evaluations: Why Enterprise AI Security Teams Fail and How to Fix Them",
@@ -323,8 +323,8 @@
     "AI security",
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "Every enterprise security team knows this routine: A CISO signs off on a 30-day proof of concept for a new endpoint AI security platform. The vendor deploys cleanly, maps active AI apps, flags a mock threat, and generate",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGL47Imvia1cg/article-cover_image-shrink_720_1280/B56aFGfatQHAAQ-/0/1792184003639?e=2147483647&v=beta&t=aCFglDOeumlLPHAMeAgxstczQlJJmOgvxL4itow7FdU"
   },
   {
    "t": "The Delegation Gap: Governing AI Agentic Execution",
@@ -335,8 +335,8 @@
     "AI security",
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "The Most Dangerous AI Action May Already Be Authorized The average engineer troubleshooting a production database performance regression operates within a fully secured perimeter. Identity is verified via the enterprise ",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGSwmhqxiKewQ/article-cover_image-shrink_720_1280/B56aFGb.UmHEAQ-/0/1792183100958?e=2147483647&v=beta&t=aJqWqtIIahwoq9JE1FeC41E-mBt5RwXG32qIXTqSdJo"
   },
   {
    "t": "Reversibility Engineering: Governing the Consequences of Autonomous AI",
@@ -347,8 +347,8 @@
     "AI security",
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "The Most Dangerous Agent Isn't the One That Breaks Its Rules Imagine an autonomous security operations agent executing a fully legitimate instruction: identify and remediate excessive permissions across cloud infrastruct",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEBmCfd7ltBMw/article-cover_image-shrink_720_1280/B56aE.RIG.IAAQ-/0/1792046039716?e=2147483647&v=beta&t=JebYIyuJwUIcefwql91W-lVMRHXUdnKNulgjKda6vTE"
   },
   {
    "t": "Hardening Enterprise RAG Architectures: The Architectural Mechanics of Authority and Control",
@@ -368,7 +368,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Cloud security"
    ],
    "s": "",
    "img": ""
@@ -379,7 +380,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Identity"
    ],
    "s": "",
    "img": ""
@@ -390,7 +392,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Security operations"
    ],
    "s": "",
    "img": ""
@@ -401,7 +403,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security"
    ],
    "s": "",
    "img": ""
@@ -412,7 +414,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Data security",
+    "Security operations"
    ],
    "s": "",
    "img": ""
@@ -423,7 +426,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Cloud security",
+    "Threat intelligence"
    ],
    "s": "",
    "img": ""
@@ -434,7 +438,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Data security"
    ],
    "s": "",
    "img": ""
@@ -445,7 +449,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Cloud security",
+    "Governance"
    ],
    "s": "",
    "img": ""
@@ -456,7 +461,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Data security"
    ],
    "s": "",
    "img": ""
@@ -467,7 +472,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Data security"
    ],
    "s": "",
    "img": ""
@@ -478,7 +484,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity",
+    "Fintech & payments"
    ],
    "s": "",
    "img": ""
@@ -489,7 +496,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity"
    ],
    "s": "",
    "img": ""
@@ -500,7 +507,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Quantum & crypto",
+    "Fintech & payments"
    ],
    "s": "",
    "img": ""
@@ -511,7 +519,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Data security",
+    "Governance"
    ],
    "s": "",
    "img": ""
@@ -522,7 +531,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Fintech & payments"
    ],
    "s": "",
    "img": ""
@@ -533,7 +542,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Data security"
    ],
    "s": "",
    "img": ""
@@ -544,7 +554,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Data security",
+    "Fintech & payments"
    ],
    "s": "",
    "img": ""
@@ -555,7 +566,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Network security",
+    "Quantum & crypto"
    ],
    "s": "",
    "img": ""
@@ -566,7 +578,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Governance"
    ],
    "s": "",
    "img": ""
@@ -577,7 +589,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Education",
+    "Strategy"
    ],
    "s": "",
    "img": ""
@@ -588,7 +601,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Network security"
    ],
    "s": "",
    "img": ""
@@ -599,7 +613,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Network security",
+    "Strategy"
    ],
    "s": "",
    "img": ""
@@ -610,7 +625,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Network security",
+    "Strategy"
    ],
    "s": "",
    "img": ""
@@ -621,7 +637,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity",
+    "Network security"
    ],
    "s": "",
    "img": ""
@@ -632,7 +649,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Network security"
    ],
    "s": "",
    "img": ""
@@ -643,7 +660,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Threat intelligence"
    ],
    "s": "",
    "img": ""
@@ -654,7 +671,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity",
+    "Strategy"
    ],
    "s": "",
    "img": ""
@@ -665,7 +683,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Threat intelligence"
    ],
    "s": "",
    "img": ""
@@ -676,7 +694,8 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "AI security",
+    "Identity"
    ],
    "s": "",
    "img": ""
@@ -687,7 +706,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Threat intelligence"
    ],
    "s": "",
    "img": ""
@@ -698,7 +717,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Identity"
    ],
    "s": "",
    "img": ""
@@ -709,7 +728,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Strategy"
    ],
    "s": "",
    "img": ""
@@ -720,7 +739,7 @@
    "d": "",
    "rt": "",
    "g": [
-    "Latest"
+    "Governance"
    ],
    "s": "",
    "img": ""
