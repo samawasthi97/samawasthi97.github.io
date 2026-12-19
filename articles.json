@@ -1,6 +1,18 @@
 {
  "linkedin": [
   {
+   "t": "The Enterprise Context War: Why Context Matters More Than Models",
+   "u": "https://www.linkedin.com/pulse/enterprise-context-war-why-matters-more-than-models-sam-awasthi-emhvc",
+   "d": "",
+   "rt": "",
+   "g": [
+    "AI security",
+    "Strategy"
+   ],
+   "s": "The architectural battle to own the business context that makes artificial intelligence useful. Enterprise AI faces a structural contradiction: organizations invest heavily in frontier reasoning models while failing to t",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFwlZES_qypYw/article-cover_image-shrink_720_1280/B56aI9G2Y3G0AQ-/0/1796321535787?e=2147483647&v=beta&t=gyURFpWDCny-4EW1N9EC3bEkPSfLvx8ikTKrl8Akw4I"
+  },
+  {
    "t": "Who Sells to the Machine? Enterprise GTM When AI Agents Evaluate Software",
    "u": "https://www.linkedin.com/pulse/who-sells-machine-enterprise-gtm-when-ai-agents-evaluate-sam-awasthi-veisc",
    "d": "",
@@ -632,7 +644,7 @@
    "img": "https://media.licdn.com/dms/image/v2/D5612AQGEtJZVmD2Pgg/article-cover_image-shrink_720_1280/B56Z9uTNn.KUAQ-/0/1784261962677?e=2147483647&v=beta&t=EVI2o7og2XyuVaoXzRANuWTTABJSevsYxqdM0EiT1zw"
   },
   {
-   "t": "2026 dns threat report how modern actors exploit identity",
+   "t": "2026 DNS Threat Report: How Modern Threat Actors Exploit Infrastructure, Identity, and Human Attention",
    "u": "https://www.linkedin.com/pulse/2026-dns-threat-report-how-modern-actors-exploit-identity-awasthi-fzotc",
    "d": "",
    "rt": "",
@@ -640,33 +652,33 @@
     "Identity",
     "Network security"
    ],
-   "s": "",
-   "img": ""
+   "s": "Modern cyberattacks rarely debut with a brilliant exploit; they begin with the ordinary—a lookalike domain, a rogue ad, or a familiar link. Attackers are no longer just building malicious websites; they are engineering r",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHYEANZzskb9g/article-cover_image-shrink_720_1280/B56Z9MqMDYGUAQ-/0/1783697560947?e=2147483647&v=beta&t=Y85IdUEbrwfsgwksGCY_vVOls190WFXsq-I1rhmFHtM"
   },
   {
-   "t": "Ultimate guide layer 7 ddos resilience",
+   "t": "An Ultimate Guide to Layer 7 DDoS Resilience",
    "u": "https://www.linkedin.com/pulse/ultimate-guide-layer-7-ddos-resilience-saksham-awasthi-ad26c",
    "d": "",
    "rt": "",
    "g": [
     "Network security"
    ],
-   "s": "",
-   "img": ""
+   "s": "Historically, DDoS was a battle of bandwidth: could a network scrub packets before impact? While true for network layers, this framing fails to capture the modern Layer 7 threat, which targets business logic rather than ",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEgH2BqYsK4GA/article-cover_image-shrink_720_1280/B56Z4kInGHKQAQ-/0/1778722702259?e=2147483647&v=beta&t=17zJNzQ9v7dKcLmtYEKCAcT6rblZe-o-uxJSHFPJOVw"
   },
   {
-   "t": "2026 state exploitation mitigating systemic risk edge",
+   "t": "2026 State of Exploitation: Mitigating the Systemic Risk of End-of-Life Edge Devices",
    "u": "https://www.linkedin.com/pulse/2026-state-exploitation-mitigating-systemic-risk-edge-saksham-awasthi-ip2nc",
    "d": "",
    "rt": "",
    "g": [
     "Threat intelligence"
    ],
-   "s": "",
-   "img": ""
+   "s": "VulnCheck analyzed 181 known exploited network edge vulnerabilities added to VulnCheck KEV in 2025. Of those, 42.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFaRd5Tje_qOg/article-cover_image-shrink_720_1280/B56Z4ZjJQmKMAQ-/0/1778545108255?e=2147483647&v=beta&t=-iEDzcHpUTV6N2n7XvyF41gIYN9Ha0xxuG_LOmET-h4"
   },
   {
-   "t": "Ideal framework new operating model identity security",
+   "t": "The IDEAL Framework: A New Operating Model for Identity Security",
    "u": "https://www.linkedin.com/pulse/ideal-framework-new-operating-model-identity-security-saksham-awasthi-brnrc",
    "d": "",
    "rt": "",
@@ -674,22 +686,22 @@
     "Identity",
     "Strategy"
    ],
-   "s": "",
-   "img": ""
+   "s": "Historically a transactional IT function, identity has evolved into the primary control plane for modern security. As it now connects every critical asset from cloud ecosystems to AI agents, it has become the premier tar",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEivr3ZIHgURg/article-cover_image-shrink_720_1280/B56Z3_7SPpH4AQ-/0/1778115229767?e=2147483647&v=beta&t=ZqywAkpQ0yTETh6nLk3TmA3r0iAalkVa0N3Vd4Q3kK0"
   },
   {
-   "t": "2025 state threat intelligence report",
+   "t": "2025 State of Threat Intelligence Report",
    "u": "https://www.linkedin.com/pulse/2025-state-threat-intelligence-report-saksham-awasthi-lrocc",
    "d": "",
    "rt": "",
    "g": [
     "Threat intelligence"
    ],
-   "s": "",
-   "img": ""
+   "s": "Threat intelligence didn’t fail to deliver value; instead, most organizations failed to operationalize it correctly. Long treated as a static SOC function consisting of feeds and dashboards, this model is now outdated.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHBLN07XmB-xQ/article-cover_image-shrink_720_1280/B56Z3hp5nTIUAI-/0/1777607355415?e=2147483647&v=beta&t=qWsx9hS1pA4HrcMKGSep6wFv2hJvCXy6BVyQCjVnzfQ"
   },
   {
-   "t": "Ai escape velocity credential sprawl new paradigm security",
+   "t": "AI and the Escape Velocity of Credential Sprawl: A New Paradigm of Security Risk",
    "u": "https://www.linkedin.com/pulse/ai-escape-velocity-credential-sprawl-new-paradigm-security-awasthi-vc9bc",
    "d": "",
    "rt": "",
@@ -697,30 +709,30 @@
     "AI security",
     "Identity"
    ],
-   "s": "",
-   "img": ""
+   "s": "The modern security perimeter has shifted from firewalls and identity providers to a fragmented, expanding web of API keys, tokens, and secrets scattered across unmanaged systems. We spent years optimizing for password h",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQG4R2UO-dVMYg/article-cover_image-shrink_720_1280/B56Z3gxt9pHAAI-/0/1777592627189?e=2147483647&v=beta&t=p9ozuT3rcutub1OLkAQ-yjxqcdci1wHJYVsOvPOoIGw"
   },
   {
-   "t": "Attackers dont need zero days why misconfiguration ultimate",
+   "t": "Attackers Don't Need Zero-Days: Why Misconfiguration is the Ultimate Breach Vector",
    "u": "https://www.linkedin.com/pulse/attackers-dont-need-zero-days-why-misconfiguration-ultimate-awasthi-zj6lc",
    "d": "",
    "rt": "",
    "g": [
     "Threat intelligence"
    ],
-   "s": "",
-   "img": ""
+   "s": "Security teams spend a lot of time chasing CVEs, zero-days, and patch deadlines. That work is irrelevant in SaaS and cloud environments, where some of the most damaging breaches do not start with an exploit.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGYx6muIA6j6g/article-cover_image-shrink_720_1280/B56Z3CdNZ7GUAI-/0/1777083934013?e=2147483647&v=beta&t=fhwHUaSFZDKEeaSc-t4fEZXhP7cDEUQh5pHhbTqXTpQ"
   },
   {
-   "t": "Death perimeter security why identity real attack surface",
+   "t": "The Death of the Perimeter Security: Why Identity Is the Real Attack Surface",
    "u": "https://www.linkedin.com/pulse/death-perimeter-security-why-identity-real-attack-surface-awasthi-etegc",
    "d": "",
    "rt": "",
    "g": [
     "Identity"
    ],
-   "s": "",
-   "img": ""
+   "s": "For years, security programs were built around a simple assumption: protect the perimeter, and you protect the business. That assumption is no longer valid.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQF9n_z1B6hZjw/article-cover_image-shrink_720_1280/B56Z29ohbsGoAI-/0/1777003010151?e=2147483647&v=beta&t=r6vObsr62E3_KxSAgzAgDTDC3_ZrucsUCtUi3ABboLE"
   },
   {
    "t": "2026 ciso survey why 99 companies have ir plans 73 still",
