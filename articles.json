@@ -444,7 +444,7 @@
    "img": "https://media.licdn.com/dms/image/v2/D5612AQFq1z5OWL1uzQ/article-cover_image-shrink_720_1280/B56aCn89ZHHIAQ-/0/1789524170533?e=2147483647&v=beta&t=1CUJEq8d4Udt8WWwJUeZUBbs7QUdqxvqe3Gac4-ZoVw"
   },
   {
-   "t": "Anatomy machine breach how audit saas to iaas",
+   "t": "The Anatomy of a Machine Breach: How to Audit SaaS-to-IaaS Entitlements",
    "u": "https://www.linkedin.com/pulse/anatomy-machine-breach-how-audit-saas-to-iaas-saksham-awasthi-g4j5c",
    "d": "",
    "rt": "",
@@ -452,22 +452,22 @@
     "Cloud security",
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "For two decades, enterprises have asked the wrong question: Who is this user? Security teams built multi-million-dollar defensive stacks around proving human identity, stacking SSO, MFA, PAM, conditional access, and UEBA",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHoUFJr0Rz5ZQ/article-cover_image-shrink_720_1280/B56aCiBYZFGwAU-/0/1789424668729?e=2147483647&v=beta&t=jb9OgWQAp-lRCqU5rldc9uLbWi5FF3Vgd3Mq9BhTAGc"
   },
   {
-   "t": "Sampling vs deterministic dspm closing 10m data",
+   "t": "Sampling vs. Deterministic DSPM: Closing $10M+ Data Exposures",
    "u": "https://www.linkedin.com/pulse/sampling-vs-deterministic-dspm-closing-10m-data-saksham-awasthi-4nnjc",
    "d": "",
    "rt": "",
    "g": [
     "Data security"
    ],
-   "s": "",
-   "img": ""
+   "s": "The most catastrophic file in an enterprise is rarely the audited production database or the governed data warehouse. It is the unmonitored artifact: a 4 KB private key, a forgotten staging bucket CSV, an archived merger",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEYphXAlkKWcg/article-cover_image-shrink_720_1280/B56aCO.oYLH0AQ-/0/1789105178346?e=2147483647&v=beta&t=qBWKDgP3hX9YnK8JJ42KpLKGrxOIY1ZdHioqEi22Ouk"
   },
   {
-   "t": "Ai prompt exfiltration matrix securing copilot rag",
+   "t": "The AI Prompt Exfiltration Matrix: Securing Copilot and RAG Pipelines",
    "u": "https://www.linkedin.com/pulse/ai-prompt-exfiltration-matrix-securing-copilot-rag-saksham-awasthi-7m0jc",
    "d": "",
    "rt": "",
@@ -475,11 +475,11 @@
     "AI security",
     "Data security"
    ],
-   "s": "",
-   "img": ""
+   "s": "One premise frequently repeated in enterprise AI security discussions is technically accurate yet operationally dangerous: \"Copilot can only show users information they already have permission to access.\" That accurate p",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGShGOCMMthIQ/article-cover_image-shrink_720_1280/B56aCJ2HGFKIAQ-/0/1789019058862?e=2147483647&v=beta&t=ukxyigxFDqYDbUEzrG9d3SWE9D1VaLQE5-guFT3S4tQ"
   },
   {
-   "t": "Programmable money model designing tokenized banking",
+   "t": "Programmable Money Model: Designing Tokenized Commercial Banking",
    "u": "https://www.linkedin.com/pulse/programmable-money-model-designing-tokenized-banking-saksham-awasthi-fhzcc",
    "d": "",
    "rt": "",
@@ -487,22 +487,22 @@
     "Identity",
     "Fintech & payments"
    ],
-   "s": "",
-   "img": ""
+   "s": "Modern banking was built on a core fracture: the system that moved money and the logic that governed it were entirely separate. Ledgers maintained account balances, messaging networks like SWIFT routed instructions, core",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHecelzWSAtzw/article-cover_image-shrink_720_1280/B56aBamxDBHUAQ-/0/1788226507229?e=2147483647&v=beta&t=tP7n2fIwfVwJfkz6KaurkgLJDjebCD0C1vzRTZQDYUY"
   },
   {
-   "t": "Evolving login time security architecting zero trust runtime",
+   "t": "Evolving Login-Time Security: Architecting Zero-Trust Continuous Runtime Authority",
    "u": "https://www.linkedin.com/pulse/evolving-login-time-security-architecting-zero-trust-runtime-awasthi-puefc",
    "d": "",
    "rt": "",
    "g": [
     "Identity"
    ],
-   "s": "",
-   "img": ""
+   "s": "A majority of state-changing operations are executed by autonomous software processes acting long after the human has logged out. Whether background SaaS synchronization, CI/CD pipeline deployments, API gateway fan-outs,",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHlv3Gwl0kx1A/article-cover_image-shrink_720_1280/B56aA8lGpxHAAY-/0/1787722755004?e=2147483647&v=beta&t=MILr7LJxJI_cu96nXwEEzanwCQke4q_PLy_W-EQUEY4"
   },
   {
-   "t": "Building quantum resilient financial infrastructure pki",
+   "t": "Building Quantum-Resilient Financial Infrastructure: Modernizing Root-of-Trust and Enterprise PKI",
    "u": "https://www.linkedin.com/pulse/building-quantum-resilient-financial-infrastructure-pki-awasthi-jdsgc",
    "d": "",
    "rt": "",
@@ -510,11 +510,11 @@
     "Quantum & crypto",
     "Fintech & payments"
    ],
-   "s": "",
-   "img": ""
+   "s": "Post-quantum cryptography (PQC) has evolved from a theoretical mathematical challenge into a complex systems-engineering bottleneck. In financial infrastructure, migrating away from legacy public-key algorithms impacts h",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGyai9SnwqmVA/article-cover_image-shrink_720_1280/B56aA1vyQ1G4AQ-/0/1787608114457?e=2147483647&v=beta&t=si8ZeptRjornz6FyqhbweHLnyqWdG4lrC-UxT5yxARE"
   },
   {
-   "t": "Shadow pipeline digital governance defending data against",
+   "t": "Shadow Pipeline Digital Governance: Defending Enterprise Data Infrastructure Against Agentic Exploitation",
    "u": "https://www.linkedin.com/pulse/shadow-pipeline-digital-governance-defending-data-against-awasthi-bm0kc",
    "d": "",
    "rt": "",
@@ -522,19 +522,19 @@
     "Data security",
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "The primary threat vector in AI security is shifting from model vulnerabilities to the contextual data pipeline. While industry focus remains anchored on prompt injection, jailbreaking, and data poisoning, the transition",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFuD8fSFFBkIw/article-cover_image-shrink_720_1280/B56aAcpnVcIAAY-/0/1787187066464?e=2147483647&v=beta&t=gmOh6wuMTlCAzFB5gVIe6OH3pV2kdLLUJZ6pcoO-9cE"
   },
   {
-   "t": "Self defending transactions future instant payment security",
+   "t": "Self-Defending Transactions: The Future of Instant Payment Security",
    "u": "https://www.linkedin.com/pulse/self-defending-transactions-future-instant-payment-security-awasthi-hjc8c",
    "d": "",
    "rt": "",
    "g": [
     "Fintech & payments"
    ],
-   "s": "",
-   "img": ""
+   "s": "The global banking system spent decades leaning on multi-day settlement delays as a hidden security blanket. Legacy rails like ACH relied on multi-day clearing windows, handing risk and compliance teams a massive buffer ",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHn4ehk_0M58Q/article-cover_image-shrink_720_1280/B56aARm.dQG4AU-/0/1787001825337?e=2147483647&v=beta&t=uELPmQH53FcC5qHFsRC3t979d5fUuwbddJxZ2lKcV18"
   },
   {
    "t": "Future ai data center design",
