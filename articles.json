@@ -537,7 +537,7 @@
    "img": "https://media.licdn.com/dms/image/v2/D5612AQHn4ehk_0M58Q/article-cover_image-shrink_720_1280/B56aARm.dQG4AU-/0/1787001825337?e=2147483647&v=beta&t=uELPmQH53FcC5qHFsRC3t979d5fUuwbddJxZ2lKcV18"
   },
   {
-   "t": "Future ai data center design",
+   "t": "The Future of AI and Data Center Design",
    "u": "https://www.linkedin.com/pulse/future-ai-data-center-design-saksham-awasthi-uiupc",
    "d": "",
    "rt": "",
@@ -545,11 +545,11 @@
     "AI security",
     "Data security"
    ],
-   "s": "",
-   "img": ""
+   "s": "Data centers used to be passive backdrops: multi-million-dollar dumb pipes ultimately subordinate to the software, applications, and cloud environments running within them. That dynamic has inverted.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEh6gR3fieuug/article-cover_image-shrink_720_1280/B56aACSN9kIsAY-/0/1786744725593?e=2147483647&v=beta&t=AuLUputDkxuAmnh_OrAldyXWccCB5WRjgR1JbpfDvI0"
   },
   {
-   "t": "Modernizing payment data integrity beyond iso 20022 security",
+   "t": "Modernizing Payment Data Integrity: Beyond ISO 20022 Compliance to End-to-End Security Telemetry",
    "u": "https://www.linkedin.com/pulse/modernizing-payment-data-integrity-beyond-iso-20022-security-awasthi-tbmlc",
    "d": "",
    "rt": "",
@@ -557,11 +557,11 @@
     "Data security",
     "Fintech & payments"
    ],
-   "s": "",
-   "img": ""
+   "s": "A dangerous assumption surrounds global ISO 20022 migration: if the perimeter gateway accepts ISO 20022, the bank has modernized. Perimeter gateways can validate XML, process pacs.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHBwLZyyuSzNg/article-cover_image-shrink_720_1280/B56Z_0WJxWGQAQ-/0/1786510879584?e=2147483647&v=beta&t=RSjDTlhhMkFDPNzmuzTjscZ7GgwWgFboDSoMYMNmEp0"
   },
   {
-   "t": "Quantum decryption tax preparing enterprise network security",
+   "t": "The Quantum Decryption Tax: Preparing Enterprise Network Security for Post-Quantum Cryptography",
    "u": "https://www.linkedin.com/pulse/quantum-decryption-tax-preparing-enterprise-network-security-awasthi-1ddzc",
    "d": "",
    "rt": "",
@@ -569,22 +569,22 @@
     "Network security",
     "Quantum & crypto"
    ],
-   "s": "",
-   "img": ""
+   "s": "Firewall sizing traditionally relies on standard metrics: Gbps, concurrent sessions, packets per second, threat-prevention throughput, and SSL inspection throughput. Post-quantum cryptography (PQC) introduces a new prima",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFBh9LaVRqAkA/article-cover_image-shrink_720_1280/B56Z_t1mBhJcAQ-/0/1786401680274?e=2147483647&v=beta&t=lBMj1WNmlLa7TgpW1C3lBAOssAQ5ZSXtbvlunvFZwjo"
   },
   {
-   "t": "Why traditional k 12 cybersecurity broken governance flaws",
+   "t": "Why Traditional K-12 Cybersecurity Is Broken: The Governance and Technical Flaws Exposing Our Schools",
    "u": "https://www.linkedin.com/pulse/why-traditional-k-12-cybersecurity-broken-governance-flaws-awasthi-ijrmf",
    "d": "",
    "rt": "",
    "g": [
     "Governance"
    ],
-   "s": "",
-   "img": ""
+   "s": "K-12 cybersecurity has spent years focusing on reactive measures such as phishing simulations, antivirus tools, web filtering, and extra security hardware after an incident. While these steps are important, they miss the",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHrGJLZptYeuQ/article-cover_image-shrink_720_1280/B56Z_UfxOjJkAQ-/0/1785976528324?e=2147483647&v=beta&t=cO3jYEom1GBHq89Kac1f4H4a3jUZGAAv2blJaWEodbs"
   },
   {
-   "t": "Executive blueprint prioritizing digital safety minors",
+   "t": "The Executive Blueprint for Prioritizing Digital Safety for Minors",
    "u": "https://www.linkedin.com/pulse/executive-blueprint-prioritizing-digital-safety-minors-awasthi-rtzec",
    "d": "",
    "rt": "",
@@ -592,11 +592,11 @@
     "Education",
     "Strategy"
    ],
-   "s": "",
-   "img": ""
+   "s": "Once confined to basic infrastructure upkeep like server patching and content filtering, modern school districts now operate as distributed digital enterprises. Managing cloud IdPs, Student Information Systems, payment n",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQFbeFITiGWhtQ/article-cover_image-shrink_720_1280/B56Z_KOqfhJgAQ-/0/1785804273532?e=2147483647&v=beta&t=2DHGF1paTxZeZCN4tDTXMhCg2hKs6MSLAzH6GMabvhk"
   },
   {
-   "t": "Securing autonomous edge why ai agents need llm firewall",
+   "t": "Securing the Autonomous Edge: Why AI Agents Need an LLM Firewall",
    "u": "https://www.linkedin.com/pulse/securing-autonomous-edge-why-ai-agents-need-llm-firewall-awasthi-u2q0c",
    "d": "",
    "rt": "",
@@ -604,11 +604,11 @@
     "AI security",
     "Network security"
    ],
-   "s": "",
-   "img": ""
+   "s": "An autonomous agent isn't just a data conduit; it ingests unstructured text, interprets natural language, accesses enterprise data, retains memory, selects tools, calls APIs, and directly alters system states. In this en",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQHnrRaGt5EbJg/article-cover_image-shrink_720_1280/B56Z.0ImgqHYAU-/0/1785433584514?e=2147483647&v=beta&t=diVpP-8vIUBXWKFEIDEahhmGxkTfxkmcqRLk9WeaQRU"
   },
   {
-   "t": "Future ngfw 20262035 strategic forecast roadmap trust",
+   "t": "The Future of NGFW: 2026–2035 Strategic Forecast - Roadmap for Enterprise Trust Engineering",
    "u": "https://www.linkedin.com/pulse/future-ngfw-20262035-strategic-forecast-roadmap-trust-awasthi-9cnmc",
    "d": "",
    "rt": "",
@@ -616,11 +616,11 @@
     "Network security",
     "Strategy"
    ],
-   "s": "",
-   "img": ""
+   "s": "The global Next-Generation Firewall (NGFW) market is poised for significant expansion over the coming decade. Independent commercial forecasts project the market at $6.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQEaJVD832FwGA/article-cover_image-shrink_720_1280/B56Z.McD7tGUAU-/0/1784767597982?e=2147483647&v=beta&t=c6geaOoxxAHcj3b4RXT-0KcfGBKPPoa-Do3tXit3Z9c"
   },
   {
-   "t": "Economic impact next gen software firewalls",
+   "t": "The Economic Impact of Next-Gen Software Firewalls",
    "u": "https://www.linkedin.com/pulse/economic-impact-next-gen-software-firewalls-saksham-awasthi-ld1xc",
    "d": "",
    "rt": "",
@@ -628,8 +628,8 @@
     "Network security",
     "Strategy"
    ],
-   "s": "",
-   "img": ""
+   "s": "For most of its history, the enterprise firewall was easy to understand: it was a box. Traffic entered, traffic exited, and the firewall applied policy.",
+   "img": "https://media.licdn.com/dms/image/v2/D5612AQGEtJZVmD2Pgg/article-cover_image-shrink_720_1280/B56Z9uTNn.KUAQ-/0/1784261962677?e=2147483647&v=beta&t=EVI2o7og2XyuVaoXzRANuWTTABJSevsYxqdM0EiT1zw"
   },
   {
    "t": "2026 dns threat report how modern actors exploit identity",
