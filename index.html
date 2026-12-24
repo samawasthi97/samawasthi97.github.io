@@ -1546,7 +1546,7 @@ section{scroll-margin-top:64px}
 /* =========================================================
    3D
    ========================================================= */
-(function(){
+function init3D(){
   var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
   if(!window.THREE){document.documentElement.classList.add('no3d');return}
   var T=THREE,SA=window.SA,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,TAU=Math.PI*2;
@@ -1935,7 +1935,9 @@ section{scroll-margin-top:64px}
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-})();
+}
+/* start the 3D scenes after the text has painted */
+requestAnimationFrame(function(){setTimeout(init3D,60)});
 </script>
 
 <script>
