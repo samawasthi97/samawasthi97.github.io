@@ -1,0 +1,15 @@
+# Sam Awasthi
+
+> Solutions and security engineer in Dallas, Texas, working on pre-sales architecture, customer-facing engineering, AI security, identity and data protection. Open to solutions engineering, forward deployed and consulting work.
+
+## Pages
+
+- [Home](https://samawasthi97.com/): overview, experience, expertise, projects and contact form
+- [Resume](https://samawasthi97.com/resume/): roles, dates and credentials
+- [Case studies](https://samawasthi97.com/case-studies/): proof-of-concept write-ups with criteria, method and results
+- [Writing](https://samawasthi97.com/writing/): every published article with a short summary
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/sawasthi97/)
+- [Book a call](https://calendly.com/sam-awasthi-97)
