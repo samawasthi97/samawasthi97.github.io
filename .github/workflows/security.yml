@@ -1,0 +1,35 @@
+name: Refresh content security policy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-articles
+  cancel-in-progress: false
+
+jobs:
+  csp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Recompute script hashes and commit if they changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 scripts/update_csp.py
+          CHANGED=$(git diff --name-only)
+          if [ -z "$CHANGED" ]; then exit 0; fi
+          for F in $CHANGED; do
+            SHA=$(gh api "repos/$REPO/contents/$F" --jq .sha)
+            base64 -w0 "$F" > /tmp/body
+            gh api -X PUT "repos/$REPO/contents/$F" -f message="Update security policy" -F content=@/tmp/body -f sha="$SHA"
+          done
+          gh api -X POST "repos/$REPO/pages/builds" || true

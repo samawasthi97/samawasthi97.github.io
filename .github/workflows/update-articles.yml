@@ -20,7 +20,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Fetch Medium feed and LinkedIn article metadata
         run: |
@@ -137,7 +137,14 @@ jobs:
               return tags[:2] or ["Strategy"]
           
           listed = [l.strip() for l in open("linkedin-articles.txt")] if os.path.exists("linkedin-articles.txt") else []
-          urls = listed + discover()
+          def mine(u):
+              try:
+                  return bool(re.search(r'"author"\s*:\s*\{[^{}]*linkedin\.com/in/sawasthi97', get(u)))
+              except Exception:
+                  return False
+
+          known = {norm(x["u"]) for x in data["linkedin"]}
+          urls = listed + [u for u in discover() if norm(u) not in known and mine(u)]
           if True:
               have = {norm(x["u"]) for x in data["linkedin"]}
               new_items = []
@@ -186,6 +193,14 @@ jobs:
                       e["g"] = classify(e["t"] + " " + e.get("s", ""))
               print("linkedin entries:", len(data["linkedin"]))
 
+          # fetched text is untrusted: keep only https addresses with no quotes or brackets
+          def web(u):
+              return u if re.match(r"^https://[^\s\"'<>`]+$", u or "") else ""
+          for key in ("linkedin", "medium"):
+              data[key] = [e for e in data[key] if web(e.get("u"))]
+              for e in data[key]:
+                  e["img"] = web(e.get("img"))
+
           json.dump(data, open(path, "w"), indent=1, ensure_ascii=False)
           PY
 
@@ -201,6 +216,7 @@ jobs:
           python3 scripts/build_writing.py
           for F in articles.json writing/index.html; do
             SHA=$(gh api "repos/$REPO/contents/$F" --jq .sha)
-            gh api -X PUT "repos/$REPO/contents/$F" -f message="Update articles" -f content="$(base64 -w0 $F)" -f sha="$SHA"
+            base64 -w0 "$F" > /tmp/body
+            gh api -X PUT "repos/$REPO/contents/$F" -f message="Update articles" -F content=@/tmp/body -f sha="$SHA"
           done
           gh api -X POST "repos/$REPO/pages/builds" || true

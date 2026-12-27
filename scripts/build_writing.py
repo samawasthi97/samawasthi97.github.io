@@ -14,7 +14,7 @@ def item(a):
     s = (a.get("s") or "").strip()
     if s and s[-1] not in ".!?…":
         s = s.rsplit(" ", 1)[0] + "…" if len(s) > 180 else s
-    out = '<h3><a href="%s" rel="me noopener" target="_blank">%s</a></h3>' % (e(a["u"]), e(a["t"]))
+    out = '<h3><a href="%s" rel="me noopener" target="_blank">%s</a></h3>' % (e(a["u"] if a["u"].startswith("https://") else "#"), e(a["t"]))
     if meta: out += '<p class="m">%s</p>' % e(meta)
     if s: out += "<p>%s</p>" % e(s)
     return out
@@ -43,4 +43,6 @@ cta = page[page.index('<p style="margin-top:36px">'):page.index("</main>")]
 page = page[:page.index('<main class="w">') + 16] + main + cta + page[page.index("</main>"):]
 os.makedirs(os.path.join(ROOT, "writing"), exist_ok=True)
 open(os.path.join(ROOT, "writing", "index.html"), "w", encoding="utf-8").write(page)
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "update_csp.py")], check=True)
 print("writing page:", sum(len(i) for _, i in groups), "articles")
