@@ -186,5 +186,8 @@
 
   window.samGlitch = { burst, targets };   // manual trigger: samGlitch.burst(el, true)
 
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(init); else window.addEventListener('load', init);
+  // start after load, once the page is idle, so the effect never delays the first paint
+  const start = () => window.requestIdleCallback ? requestIdleCallback(init, { timeout: 1500 }) : setTimeout(init, 500);
+  const ready = () => (document.fonts && document.fonts.ready) ? document.fonts.ready.then(start) : start();
+  if (document.readyState === 'complete') ready(); else window.addEventListener('load', ready);
 })();
