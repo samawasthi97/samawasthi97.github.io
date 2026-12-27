@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://samawasthi97.com/sitemap.xml
+Sitemap: https://samawasthi97.com/smriti-awasthi/sitemap.xml
