@@ -27,6 +27,8 @@
   ].join('');
   document.head.appendChild(st);
 
+  const small = matchMedia('(max-width: 760px)');   // phones: keep the glitch, tone it down
+
   const targets = new Set();
   const visible = new Set();
 
@@ -135,12 +137,12 @@
     build(el);
     el.__busy = true;
     const fs = parseFloat(getComputedStyle(el).fontSize) || 16;
-    const amp = Math.min(34, Math.max(5, fs * 0.22)) * (big ? 1.4 : 1);
+    const amp = Math.min(34, Math.max(5, fs * 0.22)) * (big ? 1.4 : 1) * (small.matches ? 0.45 : 1);
     const dur = big ? 780 : 640, N = 10;                       // ~13-15 fps stutter
     const opt = (delay) => ({ duration: dur, easing: 'steps(1)', delay: delay });
     el.__fx.forEach((l, i) => l.animate(frames(N, amp), opt(Math.round(rnd(0, 70)))));
     el.animate(mainFrames(N, amp), opt(0));
-    if (big || Math.random() < 0.35) tear(el);
+    if (!small.matches && (big || Math.random() < 0.35)) tear(el);
     setTimeout(() => { el.__busy = false; }, dur + 400);
   }
 

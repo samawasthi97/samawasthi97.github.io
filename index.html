@@ -766,6 +766,18 @@ section{scroll-margin-top:64px}
 .roles.tl li:hover .t{color:var(--accent)}
 .roles.tl .d{margin-top:4px}
 .roles.tl .pill{align-self:center}
+/* stop wide carousels from widening the page on touch devices */
+html,body{overflow-x:clip}
+
+/* phones: stack hint, name, sphere and intro so nothing overlaps */
+@media(max-width:760px){
+  .stage{height:auto;display:flex;flex-direction:column}
+  .stage .corner.hint{position:relative;top:auto;left:auto;max-width:none;padding:18px 16px 0;order:0}
+  .stage .hero-id{position:relative;top:auto;left:auto;max-width:none;padding:16px 16px 0;order:1}
+  .stage canvas{position:relative;inset:auto;flex:none;height:min(96vw,420px);order:2}
+  .stage .hero-cap{position:relative;left:auto;right:auto;bottom:auto;max-width:none;padding:0 16px 20px;order:3}
+}
+@media(max-width:380px){.recs-nav{flex-wrap:wrap}.emailcopy{min-width:0;flex-wrap:wrap;justify-content:flex-end}.emailcopy code{min-width:0;overflow-wrap:anywhere}}
 </style>
 
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -791,7 +803,7 @@ section{scroll-margin-top:64px}
 
   <div class="stage" id="heroStage">
     <canvas id="c-hero" aria-hidden="true"></canvas>
-    <span class="corner tl hint">Click a glowing panel to jump to a section</span><div class="hero-id" aria-hidden="true"><div class="hi"><span class="ln">Hi, I'm</span><br><em class="ln">Sam</em><br><span class="ln">Awasthi</span></div></div><div class="hero-cap" aria-hidden="true"><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
+    <span class="corner tl hint">Click a glowing panel to jump to a section</span><script>if(matchMedia('(pointer: coarse)').matches)document.querySelector('.hint').textContent='Tap a glowing panel to jump to a section'</script><div class="hero-id" aria-hidden="true"><div class="hi"><span class="ln">Hi, I'm</span><br><em class="ln">Sam</em><br><span class="ln">Awasthi</span></div></div><div class="hero-cap" aria-hidden="true"><p class="tag">Solutions engineer for security, AI, and identity. I help technical buyers say yes and help teams ship what they sell.</p><p class="mono mute loc">Dallas, TX · 2026</p></div>
     <div id="tip" aria-hidden="true"><span></span></div>
   </div>
 
@@ -1552,7 +1564,7 @@ function init3D(){
   var T=THREE,SA=window.SA,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,TAU=Math.PI*2;
   function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
   var ptr={x:0,y:0,tx:0,ty:0};
-  addEventListener('pointermove',function(e){ptr.tx=(e.clientX/innerWidth)*2-1;ptr.ty=(e.clientY/innerHeight)*2-1},{passive:true});
+  addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;ptr.tx=(e.clientX/innerWidth)*2-1;ptr.ty=(e.clientY/innerHeight)*2-1},{passive:true});
   var ORANGE=0xff5a14;
   function C(h){return new T.Color(h).convertSRGBToLinear()}
   var white=new T.MeshStandardMaterial({color:0xf4f4f2,roughness:.42,metalness:.05});
@@ -1595,8 +1607,8 @@ function init3D(){
     var E={id:id,canvas:canvas,r:r,s:s,cam:cam,wrap:wrap,host:host,vis:true,w:0,h:0,opt:opt,spin:0,hov:0,hovT:0,hot:null,ray:new T.Raycaster(),
       st:{yaw:opt.yaw||0,pitch:0,vx:0,vy:0,dragging:false,px:0,py:0,inside:false,target:null,lastInt:0}};
     E.o=build(wrap,opt,E,s);
-    function size(){var w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;E.w=w;E.h=h;r.setSize(w,h,false);cam.aspect=w/h;
-      if(opt.fitW)cam.position.z=(opt.z||8)*Math.max(1,opt.fitW/cam.aspect);cam.updateProjectionMatrix()}
+    function size(){var w=canvas.clientWidth||host.clientWidth,h=canvas.clientHeight||host.clientHeight;if(!w||!h)return;E.w=w;E.h=h;r.setSize(w,h,false);cam.aspect=w/h;
+      var fit=(id==='c-hero'&&innerWidth<=760)?1.05:opt.fitW;if(fit)cam.position.z=(opt.z||8)*Math.max(1,fit/cam.aspect);cam.updateProjectionMatrix()}
     size();if(window.ResizeObserver)new ResizeObserver(size).observe(host);else addEventListener('resize',size);
     if('IntersectionObserver' in window)new IntersectionObserver(function(en){E.vis=en[0].isIntersecting},{rootMargin:'120px'}).observe(host);
     attach(E);scenes.push(E);return E;
@@ -1665,7 +1677,7 @@ function init3D(){
         r1.rotation.z=t*.12;r2.rotation.z=-t*.09;rings.rotation.y=ptr.x*.15-oa*.6;rings.rotation.x=ptr.y*.1;rings.scale.setScalar(1+oa*.25);
         pts.rotation.y=t*.02+ptr.x*.1;pts.rotation.x=ptr.y*.05;
         if(cur>-1){var pn=null;for(var i=0;i<panels.length;i++)if(panels[i].hi===cur){pn=panels[i];break}
-          if(pn){pn.m.getWorldPosition(pv);pv.project(E.cam);tip.style.transform='translate('+((pv.x+1)/2*E.w).toFixed(1)+'px,'+((1-pv.y)/2*E.h).toFixed(1)+'px)';
+          if(pn){pn.m.getWorldPosition(pv);pv.project(E.cam);tip.style.transform='translate('+(E.canvas.offsetLeft+(pv.x+1)/2*E.w).toFixed(1)+'px,'+(E.canvas.offsetTop+(1-pv.y)/2*E.h).toFixed(1)+'px)';
             if(lastTip!==cur){tipS.innerHTML='<b>0'+(cur+1)+'</b>'+DEST[cur].l+' ↗';lastTip=cur}tip.classList.add('on')}}
         else{tip.classList.remove('on');lastTip=-2}
         E.canvas.style.cursor=E.hot?'pointer':'';
