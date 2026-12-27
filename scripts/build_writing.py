@@ -36,6 +36,7 @@ for attr in ('name="description"', 'property="og:description"'):
     page = re.sub(r'(<meta %s content=")[^"]*' % attr, lambda m: m.group(1) + e(desc), page)
 page = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + e(title), page)
 page = re.sub(r'(<meta property="og:type" content=")[^"]*', lambda m: m.group(1) + "website", page)
+page = page.replace("/share/case-studies.png", "/share/writing.png")
 page = page.replace('href="https://samawasthi97.com/case-studies/"', 'href="%s"' % url)
 page = page.replace('<meta property="og:url" content="https://samawasthi97.com/case-studies/">', '<meta property="og:url" content="%s">' % url)
 page = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">%s</script>' % json.dumps(ld).replace("</", "<\\/"), page, flags=re.S)
