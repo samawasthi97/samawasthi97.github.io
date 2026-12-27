@@ -198,6 +198,9 @@ jobs:
             echo "No new articles."
             exit 0
           fi
-          SHA=$(gh api "repos/$REPO/contents/articles.json" --jq .sha)
-          gh api -X PUT "repos/$REPO/contents/articles.json" -f message="Update articles" -f content="$(base64 -w0 articles.json)" -f sha="$SHA"
+          python3 scripts/build_writing.py
+          for F in articles.json writing/index.html; do
+            SHA=$(gh api "repos/$REPO/contents/$F" --jq .sha)
+            gh api -X PUT "repos/$REPO/contents/$F" -f message="Update articles" -f content="$(base64 -w0 $F)" -f sha="$SHA"
+          done
           gh api -X POST "repos/$REPO/pages/builds" || true
