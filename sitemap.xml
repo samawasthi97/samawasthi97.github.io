@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://samawasthi97.com/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image><image:loc>https://samawasthi97.com/og-image.png</image:loc></image:image>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://samawasthi97.com/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://samawasthi97.com/case-studies/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://samawasthi97.com/case-studies/dlp-proof-of-concept-renewal/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://samawasthi97.com/case-studies/encrypted-device-recovery-bake-off/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://samawasthi97.com/case-studies/pii-detection-dlp-tuning/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://samawasthi97.com/resume/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
