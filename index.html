@@ -1598,7 +1598,7 @@ function init3D(){
   function make(id,build,opt){
     var canvas=$('#'+id);if(!canvas)return null;
     var r;try{r=new T.WebGLRenderer({canvas:canvas,antialias:true,alpha:true})}catch(e){document.documentElement.classList.add('no3d');return null}
-    r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.outputEncoding=T.sRGBEncoding;
+    r.setPixelRatio(Math.min(devicePixelRatio||1,innerWidth<=760?1.5:2));r.outputEncoding=T.sRGBEncoding;
     r.shadowMap.enabled=!!opt.shadow;r.shadowMap.type=T.PCFSoftShadowMap;
     var s=new T.Scene(),cam=new T.PerspectiveCamera(opt.fov||34,1,.1,100);
     cam.position.set(0,opt.cy||.3,opt.z||8);cam.lookAt(0,opt.ly||0,0);
@@ -1923,14 +1923,22 @@ function init3D(){
 
   var hero=make('c-hero',buildCore,{shadow:true,floor:-3.2,z:9.6,cy:.8,ly:-.1,fov:32,fitW:1.5,yaw:0});
   (function(){var E=hero,stage=document.getElementById('heroStage');if(!E||!stage)return;var hid=stage.querySelector('.hero-id'),hi=hid.querySelector('.hi'),cap=stage.querySelector('.hero-cap'),lns=hi.querySelectorAll('.ln');function layout(){var W=stage.clientWidth,H=stage.clientHeight;if(!W||!H)return;if(window.innerWidth<=760){stage.style.removeProperty('--hi-fs');stage.style.removeProperty('--cap-w');E.cam.clearViewOffset();E.cam.updateProjectionMatrix();return}var fs=parseFloat(getComputedStyle(hi).fontSize)||60,em=0;for(var i=0;i<lns.length;i++)em=Math.max(em,lns[i].getBoundingClientRect().width/fs);var pad=parseFloat(getComputedStyle(hid).left)||24,top=hid.offsetTop,capH=cap?cap.offsetHeight:0;var fH=Math.min(170,(H-top-capH-36)/(3*0.94));var D=1.04*Math.min(H,W/1.5),G=Math.max(20,W*0.02);var cen=(W-D)/2,need=pad+em*fH+G,left,f;if(cen>=need){left=cen;f=fH}else{left=Math.min(need,W-D-6);f=Math.min(fH,Math.max(34,(left-G-pad)/em))}var shift=Math.max(0,left-cen);stage.style.setProperty('--hi-fs',f.toFixed(1)+'px');stage.style.setProperty('--cap-w',Math.max(180,left-G-pad).toFixed(0)+'px');if(shift>0.5)E.cam.setViewOffset(W,H,-shift,0,W,H);else E.cam.clearViewOffset();E.cam.updateProjectionMatrix()}layout();if(window.ResizeObserver)new ResizeObserver(layout).observe(stage);addEventListener('resize',layout);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(layout);addEventListener('load',layout);setTimeout(layout,400);setTimeout(layout,1500)})();
-  make('c-eng',buildLattice,{z:7.2,fov:32});
-  make('c-str',buildGraph,{z:7.4,fov:32});
-  make('c-cre',buildKnot,{z:7.6,fov:32});
-  make('c-pod',buildPod,{z:9.4,cy:-.1,ly:-.55,fov:32,fitW:.8});
+  /* lower scenes are built only when the visitor gets near them, to keep first load light */
+  function later(id,build,opt){
+    var c=$('#'+id);if(!c)return;
+    if(!('IntersectionObserver' in window)){make(id,build,opt);return}
+    var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();make(id,build,opt)}},{rootMargin:'300px'});
+    io.observe(c.parentElement);
+  }
+  later('c-eng',buildLattice,{z:7.2,fov:32});
+  later('c-str',buildGraph,{z:7.4,fov:32});
+  later('c-cre',buildKnot,{z:7.6,fov:32});
+  later('c-pod',buildPod,{z:9.4,cy:-.1,ly:-.55,fov:32,fitW:.8});
 
   /* pillar hover boost */
-  [['c-eng'],['c-str'],['c-cre']].forEach(function(a){var E=scenes.filter(function(s){return s.id===a[0]})[0];if(!E)return;var card=E.canvas.closest('.pillar');
-    card.addEventListener('pointerenter',function(){E.hovT=1});card.addEventListener('pointerleave',function(){E.hovT=0});card.addEventListener('focus',function(){E.hovT=1});card.addEventListener('blur',function(){E.hovT=0})});
+  ['c-eng','c-str','c-cre'].forEach(function(id){var c=$('#'+id);if(!c)return;var card=c.closest('.pillar');
+    function hov(v){scenes.forEach(function(s){if(s.id===id)s.hovT=v})}
+    card.addEventListener('pointerenter',function(){hov(1)});card.addEventListener('pointerleave',function(){hov(0)});card.addEventListener('focus',function(){hov(1)});card.addEventListener('blur',function(){hov(0)})});
 
   var heroEl=$('#heroStage');
   function heroP(){var r=heroEl.getBoundingClientRect();return clamp((-r.top+innerHeight*.15)/(r.height*1.1),0,1)}
@@ -1946,6 +1954,8 @@ function init3D(){
   }
   var last=performance.now();
   function frame(now){
+    /* phones draw at about 30 frames a second while idle; full rate while dragging */
+    if(innerWidth<=760&&now-last<30&&!scenes.some(function(s){return s.st.dragging})){requestAnimationFrame(frame);return}
     var dt=Math.min(.05,(now-last)/1000);last=now;
     ptr.x+=(ptr.tx-ptr.x)*.05;ptr.y+=(ptr.ty-ptr.y)*.05;
     for(var i=0;i<scenes.length;i++){var E=scenes[i];if(E.vis&&E.w)step(E,now/1000,dt)}
