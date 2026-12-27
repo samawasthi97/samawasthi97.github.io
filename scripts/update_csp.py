@@ -8,7 +8,7 @@ GUARD = "<script>if(top!==self){try{top.location=self.location.href}catch(e){doc
 
 def csp(page):
     hashes = []
-    for attrs, body in re.findall(r"<script\b([^>]*)>(.*?)</script>", page, re.S):
+    for attrs, body in re.findall(r"<script\b([^>]*)>(.*?)</script\b[^>]*>", page, re.S | re.I):
         if "src=" in attrs or "application/ld+json" in attrs:
             continue
         h = "'sha256-%s'" % base64.b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
